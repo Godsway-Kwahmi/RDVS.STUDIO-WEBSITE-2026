@@ -14,6 +14,87 @@
   </script>
   <title>Contact — RDVS Studios</title>
   <meta name="description" content="Contact RDVS Studios for architecture, interior spatial design, 3D visualization, and turnkey build commissions.">
+  <!-- RDVS-SEO:BEGIN -->
+  <link rel="canonical" href="https://rdvs.studio/contact.html">
+  <meta property="og:site_name" content="RDVS Studios">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact — RDVS Studios">
+  <meta property="og:description" content="Contact RDVS Studios for architecture, interior spatial design, 3D visualization, and turnkey build commissions.">
+  <meta property="og:url" content="https://rdvs.studio/contact.html">
+  <meta property="og:image" content="https://rdvs.studio/assets/images/macord/macord-3.jpg">
+  <meta property="og:image:width" content="2560">
+  <meta property="og:image:height" content="1440">
+  <meta property="og:image:alt" content="Contact">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact — RDVS Studios">
+  <meta name="twitter:description" content="Contact RDVS Studios for architecture, interior spatial design, 3D visualization, and turnkey build commissions.">
+  <meta name="twitter:image" content="https://rdvs.studio/assets/images/macord/macord-3.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
+        "@id": "https://rdvs.studio/#organization",
+        "name": "RDVS Studios",
+        "alternateName": [
+          "RDVS",
+          "RDVS Studio"
+        ],
+        "url": "https://rdvs.studio/",
+        "email": "projects@rdvs.studio",
+        "telephone": "+233505624184",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Adams Street, Pantang West",
+          "addressLocality": "Accra",
+          "addressRegion": "Greater Accra",
+          "addressCountry": "GH"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/rdvs.studio/",
+          "https://x.com/RDVS_DESIGN",
+          "https://www.facebook.com/RDVS.DESIGN/",
+          "https://www.youtube.com/@rdvs.studio"
+        ],
+        "logo": "https://rdvs.studio/assets/favicon/apple-touch-icon.png",
+        "image": "https://rdvs.studio/assets/images/macord/macord-3.jpg"
+      },
+      {
+        "@type": "ContactPage",
+        "@id": "https://rdvs.studio/contact.html#webpage",
+        "url": "https://rdvs.studio/contact.html",
+        "name": "Contact — RDVS Studios",
+        "description": "Contact RDVS Studios for architecture, interior spatial design, 3D visualization, and turnkey build commissions.",
+        "primaryImageOfPage": "https://rdvs.studio/assets/images/macord/macord-3.jpg",
+        "isPartOf": {
+          "@id": "https://rdvs.studio/#website"
+        },
+        "about": {
+          "@id": "https://rdvs.studio/#organization"
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- RDVS-SEO:END -->
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,7 +104,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261122b">
 </head>
 <body>
 
@@ -39,11 +120,9 @@
           <a href="our-process.html" class="nav-link">Our Process</a>
           <a href="work.html" class="nav-link">Work</a>
           <a href="about.html" class="nav-link">About</a>
-          <a href="news.html" class="nav-link">News</a>
           <a href="expertise.html" class="nav-link">Expertise</a>
           <a href="rdvschool.html" class="nav-link nav-school">RDVSchool</a>
           <a href="contact.html" class="nav-link active">Contact</a>
-          <a href="archive.html" class="nav-link nav-archive">Archive</a>
         </nav>
 
         <form class="search-form" action="work.html" method="GET" role="search">
@@ -139,12 +218,76 @@
                 <option value="virtual-reality">Virtual Reality (VR)</option>
 </optgroup>
 <optgroup label="VFX">
+                <option value="vfx">Visual Effects (VFX)</option>
                 <option value="match-moving">Match-moving</option>
                 <option value="tracking">Tracking</option>
-                <option value="vfx">Visual Effects (VFX)</option>
-</optgroup>
+              </optgroup>
               <option value="rdvschool">RDVSchool Masterclasses</option>
             </select>
+          </div>
+
+          <div class="form-group">
+            <label for="location" class="form-label">Project Location <span style="opacity: 0.7;">(optional)</span></label>
+            <input type="text" id="location" name="location" class="form-input" placeholder="e.g. Accra, Kumasi, Lagos, London">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="budget" class="form-label">Estimated Budget <span style="opacity: 0.7;">(optional)</span></label>
+              <select id="budget" name="budget" class="form-select">
+                <option value="" selected>Select range</option>
+                <option value="Under $10,000">Under $10,000</option>
+                <option value="$10,000 – $50,000">$10,000 &ndash; $50,000</option>
+                <option value="$50,000 – $150,000">$50,000 &ndash; $150,000</option>
+                <option value="$150,000 – $500,000">$150,000 &ndash; $500,000</option>
+                <option value="$500,000+">$500,000+</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="timeline" class="form-label">Target Timeline <span style="opacity: 0.7;">(optional)</span></label>
+              <select id="timeline" name="timeline" class="form-select">
+                <option value="" selected>Select timeline</option>
+                <option value="Immediate (within 30 days)">Immediate (within 30 days)</option>
+                <option value="1 – 3 months">1 &ndash; 3 months</option>
+                <option value="3 – 6 months">3 &ndash; 6 months</option>
+                <option value="6+ months / Planning">6+ months / Planning</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="first-call-box">
+            <label class="first-call-toggle" for="requestCall">
+              <input type="checkbox" id="requestCall" name="request_call" value="Yes">
+              <span>
+                Request a Stage 01 First Call (20-min scoping call)
+                <span class="first-call-subnote">Tell us your preferred window and we&rsquo;ll confirm a call or WhatsApp slot.</span>
+              </span>
+            </label>
+
+            <div class="first-call-fields" id="firstCallFields" hidden>
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone or WhatsApp Number</label>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+233 ... or international number">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="callFormat" class="form-label">Call Format</label>
+                  <select id="callFormat" name="call_format" class="form-select">
+                    <option value="Phone / WhatsApp Call" selected>Phone / WhatsApp Call</option>
+                    <option value="Google Meet / Zoom">Google Meet / Zoom</option>
+                    <option value="In-studio (Accra)">In-studio (Accra)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="callWindow" class="form-label">Preferred Day &amp; Time (GMT)</label>
+                  <input type="text" id="callWindow" name="call_window" class="form-input" placeholder="e.g. Tue/Thu 10:00&ndash;12:00 GMT">
+                </div>
+              </div>
+            </div>
           </div>
 
           <div class="form-group">
@@ -160,6 +303,16 @@
 
       <!-- Studio Information -->
       <div style="display: flex; flex-direction: column; gap: 32px;">
+        <div class="contact-direct-actions">
+          <h2>Stage 01 &mdash; First Call</h2>
+          <p>Start with a direct 20-minute scoping call on WhatsApp or telephone to discuss site, budget range, and programme before committing to a proposal.</p>
+          <div class="contact-action-links">
+            <a href="https://wa.me/233505624184?text=Hello%20RDVS%2C%20I%27d%20like%20to%20schedule%20a%20First%20Call%20about%20a%20project." target="_blank" rel="noopener noreferrer">Message on WhatsApp &rarr;</a>
+            <a href="tel:+233505624184">Call +233 50 562 4184 &rarr;</a>
+            <a href="our-process.html">See our 12-stage process &rarr;</a>
+          </div>
+        </div>
+
         <div>
           <h2 style="font-size: 1rem; color: var(--foreground); margin-bottom: 8px;">Studio Location</h2>
           <p style="font-size: 0.9375rem; color: var(--text-secondary); line-height: 1.6;">
@@ -174,7 +327,7 @@
           <p style="font-size: 0.9375rem; color: var(--text-secondary); line-height: 1.6;">
             Commissions: <a href="mailto:projects@rdvs.studio" style="color: var(--foreground);">projects@rdvs.studio</a><br>
             RDVSchool: <a href="mailto:academy@rdvs.studio" style="color: var(--foreground);">academy@rdvs.studio</a><br>
-            Telephone: <a href="tel:+233505624184" style="color: var(--foreground);">050 562 4184</a>
+            Telephone / WhatsApp: <a href="tel:+233505624184" style="color: var(--foreground);">+233 50 562 4184</a>
           </p>
         </div>
 
@@ -212,10 +365,13 @@
           <a href="https://www.youtube.com/@rdvs.studio" target="_blank" rel="noopener noreferrer">YouTube</a>
         </div>
         <div class="footer-links">
-        <a href="work.html">Work</a>
-        <a href="about.html">About</a>
-        <a href="expertise.html">Expertise</a>
-      </div>
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="expertise.html">Expertise</a>
+          <a href="archive.html">Archive</a>
+          <a href="news.html">News</a>
+          <a href="contact.html">Contact</a>
+        </div>
       </div>
     </div>
   </footer>
@@ -224,21 +380,39 @@
     (function () {
       var form = document.getElementById('inquiryForm');
       var sel = document.getElementById('discipline');
+      var requestCallEl = document.getElementById('requestCall');
+      var firstCallFields = document.getElementById('firstCallFields');
       var submitBtn = form ? form.querySelector('button[type="submit"]') : null;
       var successEl = document.getElementById('formSuccess');
       var TO = '48e0aa4a66eb4ff68c80d949f8cda072';
 
-      var want = new URLSearchParams(window.location.search).get('interest');
+      var params = new URLSearchParams(window.location.search);
+      var want = params.get('interest');
       if (want && sel) {
         for (var i = 0; i < sel.options.length; i++) {
           if (sel.options[i].value === want) { sel.selectedIndex = i; break; }
         }
       }
 
+      function syncFirstCallUI() {
+        var checked = !!(requestCallEl && requestCallEl.checked);
+        if (firstCallFields) firstCallFields.hidden = !checked;
+        if (submitBtn) submitBtn.textContent = checked ? 'Request First Call' : 'Send inquiry';
+      }
+
+      if (params.get('mode') === 'call' && requestCallEl) {
+        requestCallEl.checked = true;
+      }
+      if (requestCallEl) {
+        requestCallEl.addEventListener('change', syncFirstCallUI);
+        syncFirstCallUI();
+      }
+
       if (!form) return;
 
       form.addEventListener('submit', function (e) {
         e.preventDefault();
+        var isCall = !!(requestCallEl && requestCallEl.checked);
         var origText = submitBtn ? submitBtn.textContent : 'Send inquiry';
         if (submitBtn) {
           submitBtn.disabled = true;
@@ -246,11 +420,22 @@
         }
 
         var val = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+        var selText = function (id) {
+          var el = document.getElementById(id);
+          return (el && el.selectedIndex > 0) ? el.options[el.selectedIndex].text : '';
+        };
         var picked = (sel && sel.selectedIndex > 0) ? sel.options[sel.selectedIndex].text : '';
         var name = val('name');
         var email = val('email');
+        var location = val('location');
+        var budget = selText('budget');
+        var timeline = selText('timeline');
+        var phone = isCall ? val('phone') : '';
+        var callFormat = isCall ? ((document.getElementById('callFormat') && document.getElementById('callFormat').value) || '') : '';
+        var callWindow = isCall ? val('callWindow') : '';
         var message = val('message');
-        var subject = (picked ? picked + ' inquiry' : 'Website inquiry') + ' from ' + name;
+        var prefix = isCall ? 'First Call Request: ' : '';
+        var subject = prefix + (picked ? picked + ' inquiry' : 'Website inquiry') + ' from ' + name;
 
         var subInput = document.getElementById('formSubject');
         if (subInput) subInput.value = subject;
@@ -264,7 +449,14 @@
           body: JSON.stringify({
             name: name,
             email: email,
-            discipline: picked,
+            discipline: picked || 'General',
+            location: location || 'Not specified',
+            budget: budget || 'Not specified',
+            timeline: timeline || 'Not specified',
+            request_call: isCall ? 'Yes' : 'No',
+            phone: phone || 'Not provided',
+            call_format: callFormat || 'N/A',
+            call_window: callWindow || 'N/A',
             message: message,
             _subject: subject,
             _template: 'table',
@@ -276,11 +468,26 @@
           return res.json();
         })
         .then(function () {
+          if (typeof window.rdvsTrack === 'function') {
+            window.rdvsTrack('generate_lead', {
+              form_type: 'contact_page',
+              service: picked || 'General',
+              budget: budget || 'unspecified',
+              timeline: timeline || 'unspecified',
+              request_call: isCall
+            });
+            if (isCall) {
+              window.rdvsTrack('first_call_requested', {
+                call_format: callFormat || 'unspecified'
+              });
+            }
+          }
           if (successEl) {
             successEl.innerHTML = '<strong>Enquiry sent successfully!</strong> Thank you for reaching out. We will get back to you shortly at <span style="text-decoration: underline;">' + (email || 'your email') + '</span>.';
             successEl.style.display = 'block';
           }
           form.reset();
+          syncFirstCallUI();
         })
         .catch(function () {
           // If fetch fails (adblocker/CORS/offline), submit natively to FormSubmit.co
@@ -289,8 +496,8 @@
         .finally(function () {
           if (submitBtn) {
             submitBtn.disabled = false;
-            submitBtn.textContent = origText;
           }
+          syncFirstCallUI();
         });
       });
     })();
@@ -299,5 +506,6 @@
   <script src="js/sanity-taxonomy.js?v=f86cb24"></script>
 <script src="js/sanity-client.js?v=e15560f"></script>
   <script src="js/sanity-render.js?v=f7a16fd"></script>
+  <script src="js/analytics.js?v=20261122" defer></script>
 </body>
 </html>

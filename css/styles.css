@@ -218,12 +218,8 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  /* Archive is lifted out of the flow to the end of the bar, so it needs a containing block. */
+  /* Container positioning context for out-of-flow .nav-school caption-datum anchor. */
   position: relative;
-  /* Archive's measured 51px at 0.9375rem plus the 24px gap the utility cluster keeps between its own
-     members. scratch/_nav_geometry.py re-measures this in a browser and fails the run if the label is
-     ever renamed or the font-size changes and the number stops being true. */
-  --nav-archive-slot: 75px;
 }
 
 /* Studio Brand Link — strictly "RDVS" */
@@ -249,7 +245,7 @@ button {
   margin-left: auto;
 }
 
-/* Core Navigation Links: RDVSchool, Work, About, News, Expertise, Contact, Archive */
+/* Core Navigation Links: Our Process, Work, About, Expertise, RDVSchool, Contact */
 .primary-nav {
   display: flex;
   align-items: center;
@@ -272,29 +268,16 @@ button {
   color: var(--foreground);
 }
 
-/* The two relocated links, DESKTOP ONLY. Below 993px neither rule exists, so both are ordinary
-   members of the drawer in DOM order and the bar carries only brand + search + toggle + Menu. */
+/* RDVSchool stays pinned on the homepage caption column datum on desktop (> 992px). Below 993px
+   it rejoins normal drawer flow in DOM order. */
 @media (min-width: 993px) {
-  /* The utility group has to own the whole row before the link group inside it can spread.
-     Without this the group is only as wide as its own content, RDVSchool's auto margins have
-     nothing to distribute, and it lands flush against "Work" instead of in the gap. */
   .header-right {
     flex: 1 1 auto;
     justify-content: flex-end;
-    /* Contact, the search field and the toggle give the end of the bar up to Archive -- this is
-       the "shift to the left a bit" the markup asked for. */
-    margin-right: var(--nav-archive-slot);
+    margin-right: 0;
   }
 
   .nav-school {
-    /* Back on its original datum, and off the mercy of how many links the group holds. It used to be
-       centred by auto margins in whatever the rest of the line left behind, which made its x a
-       function of the link set: adding "Our Process" moved it 53px left and broke its alignment with
-       the hero caption. The caption column is `50% - 330px` of this same container (.caption-wrapper,
-       and --hero-caption-inset), so the label is now pinned the same way -- 50% - 329px, which is
-       where the auto margins actually landed it at every width measured from 993 to 1920 (167, 183,
-       221, 311, 391, 631), one pixel right of the caption throughout. Out of the flow, so the link
-       cluster packs exactly as if it were not there. */
     position: absolute;
     left: calc(50% - 329px);
     top: 50%;
@@ -303,27 +286,12 @@ button {
   }
 
   .primary-nav {
-    /* With RDVSchool out of the flow there is no auto margin pushing the links right any more, so
-       they pack against the utility group themselves -- the same x they had before. */
     justify-content: flex-end;
   }
 
   .primary-nav a[href="our-process.html"] {
-    /* Owner markup 2026-11-11, "MOVE 200px LEFT", arrow drawn from the link's own left edge. The pull
-       is 200px wherever the header has room and shrinks rather than colliding with RDVSchool: the
-       slack between the label's right edge and "Work" measures 138px at 1280, 218px at 1440 and 458px
-       at 1920 -- it grows 0.5px per px of viewport, so `50vw - 502px` IS that slack and clamp() holds
-       the pull inside it. At 993px the slack is gone and the link sits back against the cluster.
-       scratch/_nav_geom.cjs measures the result at six widths. */
-    margin-right: clamp(0px, calc(50vw - 502px), 200px);
-  }
-
-  .nav-archive {
-    /* Out of the flow and pinned to the far right END of the bar, after the theme toggle. */
-    position: absolute;
-    right: var(--grid-margin);
-    top: 50%;
-    transform: translateY(-50%);
+    /* Pulls Our Process toward the left without colliding with .nav-school at narrower desktop widths */
+    margin-right: clamp(0px, calc(50vw - 420px), 200px);
   }
 }
 
@@ -2501,6 +2469,132 @@ a.subservice-item:hover {
 .form-submit-btn:hover {
   background: var(--foreground);
   color: var(--background);
+}
+
+.page-sublinks {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+}
+
+.page-sublinks a {
+  color: var(--text-secondary);
+  transition: color var(--transition-speed) var(--transition-ease);
+}
+
+.page-sublinks a:hover,
+.page-sublinks a:focus-visible {
+  color: var(--foreground);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.first-call-box {
+  border: 1px solid var(--border-hairline);
+  background: var(--input-bg);
+  border-radius: 2px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.first-call-toggle {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.9375rem;
+  color: var(--foreground);
+}
+
+.first-call-toggle input[type="checkbox"] {
+  margin-top: 4px;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--brand-blue);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.first-call-subnote {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.first-call-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.first-call-fields[hidden] {
+  display: none;
+}
+
+.contact-direct-actions {
+  border: 1px solid var(--border-hairline);
+  background: var(--input-bg);
+  border-radius: 2px;
+  padding: 20px;
+}
+
+.contact-direct-actions h2 {
+  font-size: 1rem;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.contact-direct-actions p {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+
+.contact-action-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.9375rem;
+}
+
+.contact-action-links a {
+  color: var(--brand-blue);
+  align-self: flex-start;
+}
+
+.contact-action-links a:hover,
+.contact-action-links a:focus-visible {
+  color: var(--brand-blue-hover);
+  text-decoration: underline;
+}
+
+/* Preserve flex/grid/aspect layout when <img> is wrapped in <picture> (hero .slide-picture excluded) */
+.card-media-wrapper picture,
+.project-hero-media picture,
+.gallery-item picture,
+.project-nav-thumb picture,
+.editorial-media picture {
+  display: contents;
 }
 
 /* ==========================================================================

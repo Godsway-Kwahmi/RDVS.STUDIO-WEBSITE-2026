@@ -33,8 +33,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const MAIN_SERVICE_NAMES = {
     'art': 'Art', 'competitions': 'Competitions', 'design': 'Design',
     'turnkey-build': 'Design + Build', 'studio-projects': 'RND',
-    'photography': 'Photography', 'cgi': 'CGI', 'vfx': 'VFX',
-    'vfx-cgi': 'CGI'
+    'photography': 'Photography', 'cgi': 'CGI', 'vfx': 'VFX'
   };
   const SUB_SERVICE_PARENTS = {
     'architecture-planning': 'design', 'art-direction': 'design', 'bim': 'design', 'web-design': 'design',
@@ -46,8 +45,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     '3d-animation': 'cgi', 'architectural-visualization': 'cgi',
     'augmented-reality': 'cgi', 'modeling': 'cgi', 'product-visualization': 'cgi',
     'rendering': 'cgi', 'virtual-reality': 'cgi',
-    'match-moving': 'vfx', 'photogrammetry': 'cgi',
-    'tracking': 'vfx', 'vfx': 'vfx'
+    'match-moving': 'vfx', 'tracking': 'vfx'
   };
 
   // Each slide's pre-fetch caption, so the deck never flashes sub-services before the page
@@ -9773,7 +9771,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   function anchorContainSlide(mediaContainer) {
     mediaContainer.style.removeProperty('--slide-contain-shift');
     const isPortraitContain = mediaContainer.classList.contains('slide-media-contain') ||
-      mediaContainer.querySelector('video.slide-video-contain, video[src*="villa-aggregate"], video.is-portrait-video') !== null;
+      mediaContainer.querySelector('video.slide-video-contain, video[src*="villa-aggregate"], video[data-mp4-src*="villa-aggregate"], video.is-portrait-video') !== null;
     if (!isPortraitContain) return;
     if (mediaContainer.classList.contains('slide-media-boxed')) return;
     // Desktop contain begins at 769px
@@ -9816,6 +9814,94 @@ document.addEventListener('DOMContentLoaded', async () => {
       document.querySelectorAll('.slide-media-contain').forEach(anchorContainSlide);
     });
   });
+
+  const supportsWebp = (() => {
+    try {
+      const c = document.createElement('canvas');
+      return c.toDataURL('image/webp').startsWith('data:image/webp');
+    } catch (e) {
+      return false;
+    }
+  })();
+
+  let supportsAvifCache = null;
+  (function probeAvifSupport() {
+    const img = new Image();
+    img.onload = img.onerror = () => {
+      supportsAvifCache = (img.width > 0 && img.height > 0);
+    };
+    img.src = 'data:image/avif;base64,AAAAIGZ0eXBhdmlmAAAAAGF2aWZtaWYxbWlhZk1BMUIAAADrbWV0YQAAAAAAAAAhaGRscgAAAAAAAAAAcGljdAAAAAAAAAAAAAAAAAAAAAAOcGl0bQAAAAAAAQAAAB5pbG9jAAAAAEQAAAEAAQAAAAEAAAETAAAAIwAAAChpaW5mAAAAAAABAAAAGmluZmUCAAAAAAEAAGF2MDFDb2xvcgAAAABqaXBycAAAAEtpcGNvAAAAFGlzcGUAAAAAAAAAAQAAAAEAAAAQcGl4aQAAAAADCAgIAAAADGF2MUOBAAwAAAAAE2NvbHJuY2x4AAEADQAGgAAAABdpcG1hAAAAAAAAAAEAAQQBAoMEAAAAK21kYXQSAAoIGAAGiAhoNCAyFRPHh4ZlAYYYfhAAAABIWRQ/+8RF4A==';
+  })();
+
+  function resolveVideoPoster(mp4Src, fallbackPoster) {
+    const entry = window.RDVS_VIDEO_POSTERS && window.RDVS_VIDEO_POSTERS[mp4Src];
+    if (!fallbackPoster && entry) {
+      if (supportsAvifCache && entry.avif) return entry.avif;
+      if (supportsWebp && entry.webp) return entry.webp;
+      if (entry.jpg) return entry.jpg;
+    }
+    if (fallbackPoster && supportsWebp && window.RDVS_WEBP_SET && window.RDVS_WEBP_SET.has(fallbackPoster)) {
+      return `${fallbackPoster}.webp`;
+    }
+    return fallbackPoster || '';
+  }
+
+  function buildVideoSourcesHtml(mp4Src) {
+    if (!mp4Src) return '';
+    const hasWebm = window.RDVS_VIDEO_WEBM_SET && window.RDVS_VIDEO_WEBM_SET.has(mp4Src);
+    const webmSrc = hasWebm ? mp4Src.replace(/\.mp4$/i, '.webm') : '';
+    return (webmSrc ? `<source src="${webmSrc}" type="video/webm">` : '') +
+      `<source src="${mp4Src}" type="video/mp4">`;
+  }
+
+  function buildResponsivePictureHtml(deskImg, alt, imgClass, isEager) {
+    const meta = window.RDVS_RESPONSIVE_MEDIA && window.RDVS_RESPONSIVE_MEDIA[deskImg];
+    const setAttr = isEager ? 'srcset' : 'data-srcset';
+    const imgSrcAttr = isEager ? 'src' : 'data-src';
+    const priorityAttrs = isEager
+      ? 'fetchpriority="high" decoding="async"'
+      : 'loading="lazy" decoding="async"';
+
+    if (meta && Array.isArray(meta.widths) && meta.widths.length) {
+      const sizes = '100vw';
+      const avifSet = meta.widths.map((w) => `${deskImg}.${w}w.avif ${w}w`).join(', ');
+      const webpSet = meta.widths.map((w) => `${deskImg}.${w}w.webp ${w}w`).join(', ');
+      const jpgSet = meta.jpg ? meta.widths.map((w) => `${deskImg}.${w}w.jpg ${w}w`).join(', ') : '';
+      const imgRespAttr = jpgSet ? ` ${isEager ? 'srcset' : 'data-srcset'}="${jpgSet}" sizes="${sizes}"` : '';
+      return `
+        <picture class="slide-picture"${isEager ? '' : ' data-defer'}>
+          <source ${setAttr}="${avifSet}" sizes="${sizes}" type="image/avif">
+          <source ${setAttr}="${webpSet}" sizes="${sizes}" type="image/webp">
+          <img ${imgSrcAttr}="${deskImg}"${imgRespAttr} alt="${alt}" class="${imgClass}" ${priorityAttrs}>
+        </picture>
+      `;
+    }
+
+    const webpSource = (window.RDVS_WEBP_SET && window.RDVS_WEBP_SET.has(deskImg))
+      ? `<source ${setAttr}="${deskImg}.webp" type="image/webp">\n                `
+      : '';
+    return `
+      <picture class="slide-picture"${isEager ? '' : ' data-defer'}>
+        ${webpSource}<img ${imgSrcAttr}="${deskImg}" alt="${alt}" class="${imgClass}" ${priorityAttrs}>
+      </picture>
+    `;
+  }
+
+  function warmCandidateUrl(rawUrl) {
+    const meta = window.RDVS_RESPONSIVE_MEDIA && window.RDVS_RESPONSIVE_MEDIA[rawUrl];
+    if (meta && Array.isArray(meta.widths) && meta.widths.length) {
+      const targetW = Math.ceil((window.innerWidth || 1280) * Math.min(2, window.devicePixelRatio || 1));
+      const w = meta.widths.find((cand) => cand >= targetW) || meta.widths[meta.widths.length - 1];
+      if (supportsAvifCache === true && meta.avif) return `${rawUrl}.${w}w.avif`;
+      if (supportsWebp && meta.webp) return `${rawUrl}.${w}w.webp`;
+      if (meta.jpg) return `${rawUrl}.${w}w.jpg`;
+      return rawUrl;
+    }
+    if (supportsWebp && window.RDVS_WEBP_SET && window.RDVS_WEBP_SET.has(rawUrl)) {
+      return `${rawUrl}.webp`;
+    }
+    return rawUrl;
+  }
 
   // Dynamically populate randomized slides into the DOM
   function populateRandomizedSlides() {
@@ -9932,13 +10018,15 @@ document.addEventListener('DOMContentLoaded', async () => {
               mediaContainer.dataset.natH = knownVidH.toString();
 
               const vidSrc = rung ? rung.video : deskVid;
-              const posterSrc = rung ? rung.poster : deskPoster;
+              const posterSrc = resolveVideoPoster(vidSrc, rung ? rung.poster : deskPoster);
               const vidContainClass = isDesktopContain ? ' slide-video-contain' : '';
               const vidPortraitClass = isPortraitOrSquare ? ' is-portrait-video' : '';
               const vidCoverClass = (!isDesktop && isPortraitOrSquare) ? ' slide-video-cover' : '';
 
               mediaContainer.innerHTML = `
-                <video class="slide-video${vidContainClass}${vidPortraitClass}${vidCoverClass}" src="${vidSrc}" poster="${posterSrc}" muted playsinline preload="none"></video>
+                <video class="slide-video${vidContainClass}${vidPortraitClass}${vidCoverClass}" data-mp4-src="${vidSrc}" poster="${posterSrc}" muted playsinline preload="none">
+                  ${buildVideoSourcesHtml(vidSrc)}
+                </video>
               `;
 
               const vidEl = mediaContainer.querySelector('video');
@@ -10038,11 +10126,12 @@ document.addEventListener('DOMContentLoaded', async () => {
             else mediaContainer.style.removeProperty('--slide-desktop-pos');
             if (isContain && proj.containY) mediaContainer.style.setProperty('--slide-contain-y', proj.containY);
             else mediaContainer.style.removeProperty('--slide-contain-y');
-            mediaContainer.innerHTML = `
-              <picture class="slide-picture"${idx === 0 ? '' : ' data-defer'}>
-                <img ${idx === 0 ? 'src' : 'data-src'}="${deskImg}" alt="${proj.title}" class="slide-img${isContain ? ' slide-img-contain' : ''}" ${idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}>
-              </picture>
-            `;
+            mediaContainer.innerHTML = buildResponsivePictureHtml(
+              deskImg,
+              proj.title,
+              `slide-img${isContain ? ' slide-img-contain' : ''}`,
+              idx === 0
+            );
             anchorContainSlide(mediaContainer);
             const containImg = isContain && mediaContainer.querySelector('img');
             // The pass above can only work once the pixels are decoded, and a still that is not slide 1 is
@@ -10422,9 +10511,11 @@ document.addEventListener('DOMContentLoaded', async () => {
         if (isActive && proj && !proj.is360 && proj.renditions) {
           const rung = filmRendition(proj);
           const targetSrc = rung ? rung.video : proj.videoUrl;
-          if (targetSrc && !vid.src.endsWith(targetSrc)) {
-            vid.src = targetSrc;
-            if (rung) vid.poster = rung.poster;
+          if (targetSrc && vid.dataset.mp4Src !== targetSrc) {
+            vid.dataset.mp4Src = targetSrc;
+            vid.innerHTML = buildVideoSourcesHtml(targetSrc);
+            vid.poster = resolveVideoPoster(targetSrc, rung ? rung.poster : (proj.imageUrl || ''));
+            vid.load();
           }
         }
         vid.pause();
@@ -10707,7 +10798,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (!pic) return;                       // slide 1, or a film slide: its poster rides on the <video>
     pic.querySelectorAll('source[data-srcset]').forEach((s) => { s.srcset = s.dataset.srcset; });
     const img = pic.querySelector('img[data-src]');
-    if (img) img.src = img.dataset.src;
+    if (img) {
+      if (img.dataset.srcset) img.srcset = img.dataset.srcset;
+      img.src = img.dataset.src;
+    }
     pic.removeAttribute('data-defer');
   }
 
@@ -10786,7 +10880,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     }, STILL_WARM_CAP_MS);
     image.onload = settle;
     image.onerror = settle;
-    image.src = url;
+    image.src = warmCandidateUrl(url);
   }
 
   function pumpStills() {

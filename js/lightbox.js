@@ -67,7 +67,7 @@
       }
       return Object.assign(base, {
         kind: 'image',
-        src: el.getAttribute('src') || el.getAttribute('data-src'),
+        src: el.currentSrc || el.getAttribute('src') || el.getAttribute('data-src'),
         poster: '',
         alt: el.getAttribute('alt') || `${pageTitle} — View ${idx + 1}`
       });

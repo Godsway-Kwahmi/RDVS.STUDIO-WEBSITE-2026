@@ -57,6 +57,13 @@
       return res.json();
     })
     .then(function () {
+      if (typeof window.rdvsTrack === 'function') {
+        window.rdvsTrack('generate_lead', {
+          form_type: 'project_page',
+          project: pageTitle,
+          service: picked || 'General'
+        });
+      }
       if (success) {
         success.innerHTML = '<strong>Enquiry sent successfully!</strong> Thank you for reaching out. We will get back to you shortly at <span style="text-decoration: underline;">' + (email || 'your email') + '</span>.';
         success.style.display = 'block';

@@ -32,18 +32,21 @@ export type ServiceToken =   | 'art'
   | 'architectural-photography'
   | 'drone-photography'
   | 'principal-photography'
-  | 'vfx-cgi'
+  | 'cgi'
   | '3d-animation'
   | 'architectural-visualization'
-  | 'match-moving'
-  | 'photogrammetry'
+  | 'augmented-reality'
+  | 'modeling'
   | 'product-visualization'
-  | 'tracking'
+  | 'rendering'
   | 'virtual-reality'
+  | 'vfx'
+  | 'match-moving'
+  | 'tracking'
 
 export interface ServiceOption {value: ServiceToken; label: string}
 
-/** The 7 top-level services on work.html's filter bar, in bar order. */
+/** The 8 top-level services on work.html's filter bar, in bar order. */
 export const MAIN_SERVICES: ServiceOption[] = [
   {value: 'art', label: 'Art'},
   {value: 'competitions', label: 'Competitions'},
@@ -51,7 +54,8 @@ export const MAIN_SERVICES: ServiceOption[] = [
   {value: 'turnkey-build', label: 'Design + Build'},
   {value: 'studio-projects', label: 'RND'},
   {value: 'photography', label: 'Photography'},
-  {value: 'vfx-cgi', label: 'VFX + CGI'},
+  {value: 'cgi', label: 'CGI'},
+  {value: 'vfx', label: 'VFX'},
 ]
 
 /** The sub-services, each with the main service its slide caption rolls up to. */
@@ -71,13 +75,15 @@ export const SUB_SERVICES: SubServiceOption[] = [
   {value: 'architectural-photography', label: 'Architectural Photography', parent: 'photography'},
   {value: 'drone-photography', label: 'Drone Photography', parent: 'photography'},
   {value: 'principal-photography', label: 'Principal Photography', parent: 'photography'},
-  {value: '3d-animation', label: '3D Animation', parent: 'vfx-cgi'},
-  {value: 'architectural-visualization', label: 'Architectural Visualization', parent: 'vfx-cgi'},
-  {value: 'match-moving', label: 'Match-moving', parent: 'vfx-cgi'},
-  {value: 'photogrammetry', label: 'Photogrammetry', parent: 'vfx-cgi'},
-  {value: 'product-visualization', label: 'Product Visualization', parent: 'vfx-cgi'},
-  {value: 'tracking', label: 'Tracking', parent: 'vfx-cgi'},
-  {value: 'virtual-reality', label: 'Virtual Reality (VR)', parent: 'vfx-cgi'},
+  {value: '3d-animation', label: '3D Animation', parent: 'cgi'},
+  {value: 'architectural-visualization', label: 'Architectural Visualization', parent: 'cgi'},
+  {value: 'augmented-reality', label: 'Augmented Reality (AR)', parent: 'cgi'},
+  {value: 'modeling', label: 'Modeling', parent: 'cgi'},
+  {value: 'product-visualization', label: 'Product Visualization', parent: 'cgi'},
+  {value: 'rendering', label: 'Rendering', parent: 'cgi'},
+  {value: 'virtual-reality', label: 'Virtual Reality (VR)', parent: 'cgi'},
+  {value: 'match-moving', label: 'Match-moving', parent: 'vfx'},
+  {value: 'tracking', label: 'Tracking', parent: 'vfx'},
 ]
 
 /** All 28 filter tokens, in bar order — what a project may be tagged with. */

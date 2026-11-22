@@ -26,14 +26,17 @@ window.RDVSSanityTaxonomy = (function () {
     "architectural-photography": "Architectural Photography",
     "drone-photography": "Drone Photography",
     "principal-photography": "Principal Photography",
-    "vfx-cgi": "VFX + CGI",
+    "cgi": "CGI",
     "3d-animation": "3D Animation",
     "architectural-visualization": "Architectural Visualization",
-    "match-moving": "Match-moving",
-    "photogrammetry": "Photogrammetry",
+    "augmented-reality": "Augmented Reality (AR)",
+    "modeling": "Modeling",
     "product-visualization": "Product Visualization",
-    "tracking": "Tracking",
+    "rendering": "Rendering",
     "virtual-reality": "Virtual Reality (VR)",
+    "vfx": "VFX",
+    "match-moving": "Match-moving",
+    "tracking": "Tracking",
   };
   var SERVICE_PARENTS = {
     "architecture-planning": "design",
@@ -50,15 +53,17 @@ window.RDVSSanityTaxonomy = (function () {
     "architectural-photography": "photography",
     "drone-photography": "photography",
     "principal-photography": "photography",
-    "3d-animation": "vfx-cgi",
-    "architectural-visualization": "vfx-cgi",
-    "match-moving": "vfx-cgi",
-    "photogrammetry": "vfx-cgi",
-    "product-visualization": "vfx-cgi",
-    "tracking": "vfx-cgi",
-    "virtual-reality": "vfx-cgi",
+    "3d-animation": "cgi",
+    "architectural-visualization": "cgi",
+    "augmented-reality": "cgi",
+    "modeling": "cgi",
+    "product-visualization": "cgi",
+    "rendering": "cgi",
+    "virtual-reality": "cgi",
+    "match-moving": "vfx",
+    "tracking": "vfx",
   };
-  var MAIN_SERVICES = ["art", "competitions", "design", "turnkey-build", "studio-projects", "photography", "vfx-cgi"];
+  var MAIN_SERVICES = ["art", "competitions", "design", "turnkey-build", "studio-projects", "photography", "cgi", "vfx"];
   function label(token) { return SERVICE_LABELS[token] || token || ''; }
   function labels(tokens) {
     return (tokens || []).filter(Boolean).map(label);
