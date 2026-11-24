@@ -84,11 +84,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -136,7 +137,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -146,8 +147,9 @@
 
     <div class="project-hero-media hero-fit-wide" style="aspect-ratio: 3800/1217;">
       <picture>
-<source srcset="assets/images/palazzo/palazzo-1.jpg.webp" type="image/webp">
-<img src="assets/images/palazzo/palazzo-1.jpg" alt="Palazzo at dusk, seen across the road: a two-storey glazed office block lit warm inside beside a taller black-framed retail pavilion, a planted wall uplit at the centre, cars parked along the front and red and white light trails streaking the foreground under sunset cloud" class="project-hero-img">
+<source srcset="assets/images/palazzo/palazzo-1.jpg.640w.avif 640w, assets/images/palazzo/palazzo-1.jpg.1280w.avif 1280w, assets/images/palazzo/palazzo-1.jpg.1920w.avif 1920w, assets/images/palazzo/palazzo-1.jpg.2560w.avif 2560w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/palazzo/palazzo-1.jpg.640w.webp 640w, assets/images/palazzo/palazzo-1.jpg.1280w.webp 1280w, assets/images/palazzo/palazzo-1.jpg.1920w.webp 1920w, assets/images/palazzo/palazzo-1.jpg.2560w.webp 2560w" sizes="100vw" type="image/webp">
+<img src="assets/images/palazzo/palazzo-1.jpg" alt="Palazzo at dusk, seen across the road: a two-storey glazed office block lit warm inside beside a taller black-framed retail pavilion, a planted wall uplit at the centre, cars parked along the front and red and white light trails streaking the foreground under sunset cloud" class="project-hero-img" width="2560" height="820" srcset="assets/images/palazzo/palazzo-1.jpg.640w.jpg 640w, assets/images/palazzo/palazzo-1.jpg.1280w.jpg 1280w, assets/images/palazzo/palazzo-1.jpg.1920w.jpg 1920w, assets/images/palazzo/palazzo-1.jpg.2560w.jpg 2560w" sizes="100vw">
       </picture>
     </div>
 
@@ -198,18 +200,28 @@
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/palazzo/palazzo-1.jpg.webp" type="image/webp">
-<img width="3800" height="1217" src="assets/images/palazzo/palazzo-1.jpg" alt="Palazzo at dusk, seen across the road: a two-storey glazed office block lit warm inside beside a taller black-framed retail pavilion, a planted wall uplit at the centre, cars parked along the front and red and white light trails streaking the foreground under sunset cloud" class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/palazzo/palazzo-1.jpg.640w.avif 640w, assets/images/palazzo/palazzo-1.jpg.1280w.avif 1280w, assets/images/palazzo/palazzo-1.jpg.1920w.avif 1920w, assets/images/palazzo/palazzo-1.jpg.2560w.avif 2560w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/palazzo/palazzo-1.jpg.640w.webp 640w, assets/images/palazzo/palazzo-1.jpg.1280w.webp 1280w, assets/images/palazzo/palazzo-1.jpg.1920w.webp 1920w, assets/images/palazzo/palazzo-1.jpg.2560w.webp 2560w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="3800" height="1217" src="assets/images/palazzo/palazzo-1.jpg" alt="Palazzo at dusk, seen across the road: a two-storey glazed office block lit warm inside beside a taller black-framed retail pavilion, a planted wall uplit at the centre, cars parked along the front and red and white light trails streaking the foreground under sunset cloud" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/palazzo/palazzo-1.jpg.640w.jpg 640w, assets/images/palazzo/palazzo-1.jpg.1280w.jpg 1280w, assets/images/palazzo/palazzo-1.jpg.1920w.jpg 1920w, assets/images/palazzo/palazzo-1.jpg.2560w.jpg 2560w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1278" height="1217" src="assets/images/palazzo/palazzo-2.jpg" alt="Palazzo offices at dusk: two glazed storeys banded in dark fascia, desks, partitions and yellow accents lit inside, a white saloon and two dark cars parked in front and an uplit hedge at the right under pink cloud" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/palazzo/palazzo-2.jpg.webp" type="image/webp">
+<img width="1278" height="1217" src="assets/images/palazzo/palazzo-2.jpg" alt="Palazzo offices at dusk: two glazed storeys banded in dark fascia, desks, partitions and yellow accents lit inside, a white saloon and two dark cars parked in front and an uplit hedge at the right under pink cloud" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1277" height="1217" src="assets/images/palazzo/palazzo-3.jpg" alt="Palazzo entrance at night: a brick fin rising through the flat roofline over a white canopy and glazed lobby, a shelved office glowing above, an uplit planted wall at the left and three cars parked in front with starburst lights under a deep blue sky" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/palazzo/palazzo-3.jpg.webp" type="image/webp">
+<img width="1277" height="1217" src="assets/images/palazzo/palazzo-3.jpg" alt="Palazzo entrance at night: a brick fin rising through the flat roofline over a white canopy and glazed lobby, a shelved office glowing above, an uplit planted wall at the left and three cars parked in front with starburst lights under a deep blue sky" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1245" height="1217" src="assets/images/palazzo/palazzo-4.jpg" alt="Palazzo retail pavilion at night: a black-framed cube of full-height glazed bays glowing warm above a recessed storefront, stocked supermarket aisles visible through the glass, a fin-clad wall at the left and traffic light trails across the foreground" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/palazzo/palazzo-4.jpg.webp" type="image/webp">
+<img width="1245" height="1217" src="assets/images/palazzo/palazzo-4.jpg" alt="Palazzo retail pavilion at night: a black-framed cube of full-height glazed bays glowing warm above a recessed storefront, stocked supermarket aisles visible through the glass, a fin-clad wall at the left and traffic light trails across the foreground" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 

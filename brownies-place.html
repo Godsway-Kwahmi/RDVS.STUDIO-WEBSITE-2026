@@ -87,11 +87,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -139,7 +140,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -149,8 +150,9 @@
 
     <div class="project-hero-media hero-fit-wide" style="aspect-ratio: 2400/1440;">
       <picture>
-<source srcset="assets/images/brownies-place/brownies-place-12.jpg.webp" type="image/webp">
-<img src="assets/images/brownies-place/brownies-place-12.jpg" alt="Detail render of three tall ceramic bottles, two cream and one teal blue, grouped on a low sideboard with a timber drawer and grey body, a window of soft-focus green leaves behind them and a palm frond and dark chair edge in the foreground." class="project-hero-img">
+<source srcset="assets/images/brownies-place/brownies-place-12.jpg.640w.avif 640w, assets/images/brownies-place/brownies-place-12.jpg.1280w.avif 1280w, assets/images/brownies-place/brownies-place-12.jpg.1920w.avif 1920w, assets/images/brownies-place/brownies-place-12.jpg.2400w.avif 2400w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/brownies-place/brownies-place-12.jpg.640w.webp 640w, assets/images/brownies-place/brownies-place-12.jpg.1280w.webp 1280w, assets/images/brownies-place/brownies-place-12.jpg.1920w.webp 1920w, assets/images/brownies-place/brownies-place-12.jpg.2400w.webp 2400w" sizes="100vw" type="image/webp">
+<img src="assets/images/brownies-place/brownies-place-12.jpg" alt="Detail render of three tall ceramic bottles, two cream and one teal blue, grouped on a low sideboard with a timber drawer and grey body, a window of soft-focus green leaves behind them and a palm frond and dark chair edge in the foreground." class="project-hero-img" width="2400" height="1440" srcset="assets/images/brownies-place/brownies-place-12.jpg.640w.jpg 640w, assets/images/brownies-place/brownies-place-12.jpg.1280w.jpg 1280w, assets/images/brownies-place/brownies-place-12.jpg.1920w.jpg 1920w, assets/images/brownies-place/brownies-place-12.jpg.2400w.jpg 2400w" sizes="100vw">
       </picture>
     </div>
 
@@ -204,8 +206,9 @@
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/brownies-place/brownies-place-12.jpg.webp" type="image/webp">
-<img width="2400" height="1440" src="assets/images/brownies-place/brownies-place-12.jpg" alt="Detail render of three tall ceramic bottles, two cream and one teal blue, grouped on a low sideboard with a timber drawer and grey body, a window of soft-focus green leaves behind them and a palm frond and dark chair edge in the foreground." class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/brownies-place/brownies-place-12.jpg.640w.avif 640w, assets/images/brownies-place/brownies-place-12.jpg.1280w.avif 1280w, assets/images/brownies-place/brownies-place-12.jpg.1920w.avif 1920w, assets/images/brownies-place/brownies-place-12.jpg.2400w.avif 2400w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/brownies-place/brownies-place-12.jpg.640w.webp 640w, assets/images/brownies-place/brownies-place-12.jpg.1280w.webp 1280w, assets/images/brownies-place/brownies-place-12.jpg.1920w.webp 1920w, assets/images/brownies-place/brownies-place-12.jpg.2400w.webp 2400w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="2400" height="1440" src="assets/images/brownies-place/brownies-place-12.jpg" alt="Detail render of three tall ceramic bottles, two cream and one teal blue, grouped on a low sideboard with a timber drawer and grey body, a window of soft-focus green leaves behind them and a palm frond and dark chair edge in the foreground." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/brownies-place/brownies-place-12.jpg.640w.jpg 640w, assets/images/brownies-place/brownies-place-12.jpg.1280w.jpg 1280w, assets/images/brownies-place/brownies-place-12.jpg.1920w.jpg 1920w, assets/images/brownies-place/brownies-place-12.jpg.2400w.jpg 2400w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
@@ -227,80 +230,146 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-2.jpg" alt="Render of a white bedroom: double bed in white linens with a beige throw over a black-and-white striped runner, oak sideboard with a framed botanical print above, sheer curtains, arched floor lamp and a plant on the nightstand." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-2.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-2.jpg" alt="Render of a white bedroom: double bed in white linens with a beige throw over a black-and-white striped runner, oak sideboard with a framed botanical print above, sheer curtains, arched floor lamp and a plant on the nightstand." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-3.jpg" alt="Render of the same dining space from a wider angle: oak trestle table and dark chairs centred under a white pendant, beige sofa and arc lamp at the left, grey plank floor, two windows onto tall hedges and prints hung near the entrance door." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-3.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-3.jpg" alt="Render of the same dining space from a wider angle: oak trestle table and dark chairs centred under a white pendant, beige sofa and arc lamp at the left, grey plank floor, two windows onto tall hedges and prints hung near the entrance door." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="1120" src="assets/images/brownies-place/brownies-place-4.jpg" alt="Render of a living room focused on a deep red recessed niche behind a wall-mounted television, low white console, black wire-mesh armchair, white-topped coffee table on a dark shag rug and a tall white floor vase beside full-height curtained glazing." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-4.jpg.webp" type="image/webp">
+<img width="1400" height="1120" src="assets/images/brownies-place/brownies-place-4.jpg" alt="Render of a living room focused on a deep red recessed niche behind a wall-mounted television, low white console, black wire-mesh armchair, white-topped coffee table on a dark shag rug and a tall white floor vase beside full-height curtained glazing." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-7.jpg" alt="Render of an open-plan lounge: cream L-shaped sofa and black wire armchair around a white coffee table on a grey shag rug, slim black side tables, floor lamp, dining table visible beyond, tall windows with hedges and a palm frond at the frame edge." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-7.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-7.jpg" alt="Render of an open-plan lounge: cream L-shaped sofa and black wire armchair around a white coffee table on a grey shag rug, slim black side tables, floor lamp, dining table visible beyond, tall windows with hedges and a palm frond at the frame edge." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="1260" src="assets/images/brownies-place/brownies-place-8.jpg" alt="Render of the kitchen seen over a marble-effect island fitted with a stainless sink: white gloss base units, dark timber shelves holding white dishes, stainless fridge, gas hob and extractor, and a window looking out to greenery under recessed ceiling lights." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-8.jpg.webp" type="image/webp">
+<img width="1400" height="1260" src="assets/images/brownies-place/brownies-place-8.jpg" alt="Render of the kitchen seen over a marble-effect island fitted with a stainless sink: white gloss base units, dark timber shelves holding white dishes, stainless fridge, gas hob and extractor, and a window looking out to greenery under recessed ceiling lights." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-13.jpg" alt="Render of a bedroom with two tall windows and sheer curtains opening to a balcony railing and hedges: white-bedded double with a brown throw and black cushions, striped black-and-white rug, bedside table with a shade lamp, white armchair at the edge." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-13.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-13.jpg" alt="Render of a bedroom with two tall windows and sheer curtains opening to a balcony railing and hedges: white-bedded double with a brown throw and black cushions, striped black-and-white rug, bedside table with a shade lamp, white armchair at the edge." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="1400" src="assets/images/brownies-place/brownies-place-14.jpg" alt="Render of the bathroom from the opposite corner: glass-enclosed shower with dark grey walls and a chrome shower column, white tiled side wall, wall-hung toilet, woven basket and round mat on a pale stone floor, edge of a white vanity at the left." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-14.jpg.webp" type="image/webp">
+<img width="1400" height="1400" src="assets/images/brownies-place/brownies-place-14.jpg" alt="Render of the bathroom from the opposite corner: glass-enclosed shower with dark grey walls and a chrome shower column, white tiled side wall, wall-hung toilet, woven basket and round mat on a pale stone floor, edge of a white vanity at the left." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-19.jpg" alt="Evening render of the dining room: pendant light glowing over the oak table and dark chairs, blue dusk beyond the window, framed prints on the wall, arc lamp and potted palm at the left, and long shadows across the plank floor." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-19.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-19.jpg" alt="Evening render of the dining room: pendant light glowing over the oak table and dark chairs, blue dusk beyond the window, framed prints on the wall, arc lamp and potted palm at the left, and long shadows across the plank floor." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-20.jpg" alt="Night render of the bedroom: lit table lamp on a white nightstand, white bedding with a mustard throw, black-and-white striped rug and a timber chair at the foot, dusk blue beyond the curtained glazed door and its balcony railing." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-20.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-20.jpg" alt="Night render of the bedroom: lit table lamp on a white nightstand, white bedding with a mustard throw, black-and-white striped rug and a timber chair at the foot, dusk blue beyond the curtained glazed door and its balcony railing." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="1466" src="assets/images/brownies-place/brownies-place-25.jpg" alt="Dusk exterior render of the two-storey house: white and grey rendered volumes with a timber-slatted panel, cantilevered upper floor over metal balcony railings, warm light in the windows, a dark car on the paved drive and planting along the front." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-25.jpg.webp" type="image/webp">
+<img width="1400" height="1466" src="assets/images/brownies-place/brownies-place-25.jpg" alt="Dusk exterior render of the two-storey house: white and grey rendered volumes with a timber-slatted panel, cantilevered upper floor over metal balcony railings, warm light in the windows, a dark car on the paved drive and planting along the front." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-26.jpg" alt="Night detail render: yellow and deep blue glass bottles grouped on the timber-fronted sideboard, a dark window reflecting dusk blue behind them, and a palm frond catching the light at the left of the frame." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-26.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-26.jpg" alt="Night detail render: yellow and deep blue glass bottles grouped on the timber-fronted sideboard, a dark window reflecting dusk blue behind them, and a palm frond catching the light at the left of the frame." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="1307" src="assets/images/brownies-place/brownies-place-28.jpg" alt="Render of the kitchen from the tall pantry end: full-height white gloss units, low run with marble-effect worktop and splashback, dark timber open shelving and wall cabinets, stainless oven, hob and hood, window with blinds and pale floor tiles." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-28.jpg.webp" type="image/webp">
+<img width="1400" height="1307" src="assets/images/brownies-place/brownies-place-28.jpg" alt="Render of the kitchen from the tall pantry end: full-height white gloss units, low run with marble-effect worktop and splashback, dark timber open shelving and wall cabinets, stainless oven, hob and hood, window with blinds and pale floor tiles." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-29.jpg" alt="Render of the dining room in a darker scheme: black trestle table with red-cushioned chairs under a white dome pendant, grey plank floor, two tall windows onto clipped hedges, framed botanical prints on the white wall and a potted palm at the left." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-29.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-29.jpg" alt="Render of the dining room in a darker scheme: black trestle table with red-cushioned chairs under a white dome pendant, grey plank floor, two tall windows onto clipped hedges, framed botanical prints on the white wall and a potted palm at the left." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="1307" src="assets/images/brownies-place/brownies-place-30.jpg" alt="Render across the kitchen island: a marble-effect top with an inset stainless sink in the foreground, white gloss cabinets and dark timber shelving beyond, gas hob and extractor, window with greenery and recessed downlights over the pale floor." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-30.jpg.webp" type="image/webp">
+<img width="1400" height="1307" src="assets/images/brownies-place/brownies-place-30.jpg" alt="Render across the kitchen island: a marble-effect top with an inset stainless sink in the foreground, white gloss cabinets and dark timber shelving beyond, gas hob and extractor, window with greenery and recessed downlights over the pale floor." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-31.jpg" alt="Daylight render of the dining area opening into the lounge: black trestle table with red-cushioned chairs, white pendant above, beige sofa and arc lamp at the left, grey plank floor and tall windows framing hedges, prints hung beside the doorway." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-31.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-31.jpg" alt="Daylight render of the dining area opening into the lounge: black trestle table with red-cushioned chairs, white pendant above, beige sofa and arc lamp at the left, grey plank floor and tall windows framing hedges, prints hung beside the doorway." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/brownies-place/brownies-place-32.jpg" alt="Evening render of the same dining area: pendant and wall lights warm against blue dusk in the windows, red-cushioned chairs casting long purple shadows on the plank floor, sofa and arc lamp at the left, prints glowing on the right wall." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-32.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/brownies-place/brownies-place-32.jpg" alt="Evening render of the same dining area: pendant and wall lights warm against blue dusk in the windows, red-cushioned chairs casting long purple shadows on the plank floor, sofa and arc lamp at the left, prints glowing on the right wall." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="1307" src="assets/images/brownies-place/brownies-place-33.jpg" alt="Evening render of the kitchen: white gloss units and dark timber shelving under warm downlights, a striped mat on the pale tile floor, and a window with blinds opening to a deep blue dusk sky." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-33.jpg.webp" type="image/webp">
+<img width="1400" height="1307" src="assets/images/brownies-place/brownies-place-33.jpg" alt="Evening render of the kitchen: white gloss units and dark timber shelving under warm downlights, a striped mat on the pale tile floor, and a window with blinds opening to a deep blue dusk sky." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="896" src="assets/images/brownies-place/brownies-place-35.jpg" alt="Brochure mockup: two copies of the booklet stacked at an offset on a pale grey ground, so the dining room cover image and the brown BROWNIE&rsquo;S PLACE title read twice, with soft shadows under the corner of the lower copy." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-35.jpg.webp" type="image/webp">
+<img width="1400" height="896" src="assets/images/brownies-place/brownies-place-35.jpg" alt="Brochure mockup: two copies of the booklet stacked at an offset on a pale grey ground, so the dining room cover image and the brown BROWNIE&rsquo;S PLACE title read twice, with soft shadows under the corner of the lower copy." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="896" src="assets/images/brownies-place/brownies-place-36.jpg" alt="Open brochure spread mockup: left page headed INTRODUCTION with body copy above an image of the lounge and its red feature panel, right page headed Contents with a short list and a line of rotated text down the outer edge." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-36.jpg.webp" type="image/webp">
+<img width="1400" height="896" src="assets/images/brownies-place/brownies-place-36.jpg" alt="Open brochure spread mockup: left page headed INTRODUCTION with body copy above an image of the lounge and its red feature panel, right page headed Contents with a short list and a line of rotated text down the outer edge." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="896" src="assets/images/brownies-place/brownies-place-37.jpg" alt="Brochure spread mockup: left page headed LOCATION with an introductory paragraph and a small legend list, right page a street map of the surrounding area with route lines and a central marker, ghosted numerals at the outer bottom corners." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-37.jpg.webp" type="image/webp">
+<img width="1400" height="896" src="assets/images/brownies-place/brownies-place-37.jpg" alt="Brochure spread mockup: left page headed LOCATION with an introductory paragraph and a small legend list, right page a street map of the surrounding area with route lines and a central marker, ghosted numerals at the outer bottom corners." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="896" src="assets/images/brownies-place/brownies-place-38.jpg" alt="Brochure spread mockup: left page carries a three-line heading beginning THE DESIGN above body copy and a small interior image, right page a full-bleed view of the dining room with red-cushioned chairs, both pages on a plain grey background." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-38.jpg.webp" type="image/webp">
+<img width="1400" height="896" src="assets/images/brownies-place/brownies-place-38.jpg" alt="Brochure spread mockup: left page carries a three-line heading beginning THE DESIGN above body copy and a small interior image, right page a full-bleed view of the dining room with red-cushioned chairs, both pages on a plain grey background." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="896" src="assets/images/brownies-place/brownies-place-39.jpg" alt="Brochure mockup of the booklet standing and part folded so cover and inner panels fan open: the brown BROWNIE&rsquo;S PLACE title on the cover, an interior dining image on one panel and a hedge-and-palm view on another." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/brownies-place/brownies-place-39.jpg.webp" type="image/webp">
+<img width="1400" height="896" src="assets/images/brownies-place/brownies-place-39.jpg" alt="Brochure mockup of the booklet standing and part folded so cover and inner panels fan open: the brown BROWNIE&rsquo;S PLACE title on the cover, an interior dining image on one panel and a hedge-and-palm view on another." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="dela-anyaa.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/dela-anyaa.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="dela-anyaa.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/dela-anyaa.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="dela-anyaa.html" class="project-nav-link">&larr; Previous: Dela Anyaa</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="aelius.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/aelius.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="aelius.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/aelius.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="aelius.html" class="project-nav-link">Next: Aelius Consult Brand System &rarr;</a>
       </span>
     </nav>

@@ -80,11 +80,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -132,7 +133,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -197,8 +198,9 @@
       
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/dyv/dyv-dawn.jpg.webp" type="image/webp">
-<img width="2130" height="2663" src="assets/images/dyv/dyv-dawn.jpg" alt="Digital Youth Village (DYV) exterior at dawn" class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/dyv/dyv-dawn.jpg.640w.avif 640w, assets/images/dyv/dyv-dawn.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/dyv/dyv-dawn.jpg.640w.webp 640w, assets/images/dyv/dyv-dawn.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="2130" height="2663" src="assets/images/dyv/dyv-dawn.jpg" alt="Digital Youth Village (DYV) exterior at dawn" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/dyv/dyv-dawn.jpg.640w.jpg 640w, assets/images/dyv/dyv-dawn.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
@@ -235,11 +237,11 @@
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="elo-tv.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/elo-tv.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="elo-tv.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/elo-tv.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></a>
         <a href="elo-tv.html" class="project-nav-link">&larr; Previous: ELO TV</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="glow-in-the-dark.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/glow-in-the-dark.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="glow-in-the-dark.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/glow-in-the-dark.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="glow-in-the-dark.html" class="project-nav-link">Next: Glow in the Dark &rarr;</a>
       </span>
     </nav>

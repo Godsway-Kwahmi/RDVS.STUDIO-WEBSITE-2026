@@ -83,11 +83,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -135,7 +136,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -144,7 +145,11 @@
     </header>
 
     <div class="project-hero-media">
-      <img src="assets/images/haustalks/haustalks-desktop.jpg" alt="Haustalks structural-engineer plate — the red speech-bubble monogram blown up behind a dark steel space frame, headline and body copy stacked in the left column" class="project-hero-img">
+      <picture>
+<source srcset="assets/images/haustalks/haustalks-desktop.jpg.640w.avif 640w, assets/images/haustalks/haustalks-desktop.jpg.1280w.avif 1280w, assets/images/haustalks/haustalks-desktop.jpg.1600w.avif 1600w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/haustalks/haustalks-desktop.jpg.640w.webp 640w, assets/images/haustalks/haustalks-desktop.jpg.1280w.webp 1280w, assets/images/haustalks/haustalks-desktop.jpg.1600w.webp 1600w" sizes="100vw" type="image/webp">
+<img src="assets/images/haustalks/haustalks-desktop.jpg" alt="Haustalks structural-engineer plate — the red speech-bubble monogram blown up behind a dark steel space frame, headline and body copy stacked in the left column" class="project-hero-img" width="1600" height="1000" srcset="assets/images/haustalks/haustalks-desktop.jpg.640w.jpg 640w, assets/images/haustalks/haustalks-desktop.jpg.1280w.jpg 1280w, assets/images/haustalks/haustalks-desktop.jpg.1600w.jpg 1600w" sizes="100vw">
+      </picture>
     </div>
 
     <div class="project-content-grid">
@@ -204,20 +209,26 @@
       </div>
       
       <div class="gallery-item">
-        <img width="1920" height="1080" src="assets/images/haustalks/haustalks-1.jpg" alt="Structural engineer plate: the red bubble behind a dark steel space frame with red-rimmed, red-and-white banded struts crossing it, and the campaign copy in a left column" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/haustalks/haustalks-1.jpg.webp" type="image/webp">
+<img width="1920" height="1080" src="assets/images/haustalks/haustalks-1.jpg" alt="Structural engineer plate: the red bubble behind a dark steel space frame with red-rimmed, red-and-white banded struts crossing it, and the campaign copy in a left column" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="1080" src="assets/images/haustalks/haustalks-2.jpg" alt="Quantity surveyor plate: the bubble assembled from a row of full-height finish samples — glass, mirror, oak laminate and marble — lit from behind so red light spills across the floor" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/haustalks/haustalks-2.jpg.webp" type="image/webp">
+<img width="1920" height="1080" src="assets/images/haustalks/haustalks-2.jpg" alt="Quantity surveyor plate: the bubble assembled from a row of full-height finish samples — glass, mirror, oak laminate and marble — lit from behind so red light spills across the floor" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="hfa.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/hfa.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="hfa.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/hfa.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="hfa.html" class="project-nav-link">&larr; Previous: HFA</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="margin.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/margin.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="margin.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/margin.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="margin.html" class="project-nav-link">Next: Margin &rarr;</a>
       </span>
     </nav>

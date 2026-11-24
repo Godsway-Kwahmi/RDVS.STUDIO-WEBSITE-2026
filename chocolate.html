@@ -87,11 +87,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -139,7 +140,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -148,7 +149,11 @@
     </header>
 
     <div class="project-hero-media">
-      <img src="assets/images/chocolate/chocolate-15.jpg" alt="The metal Chocolate C badge pinned to a black jacket, a hand pointing it out against the contrast stitching" class="project-hero-img">
+      <picture>
+<source srcset="assets/images/chocolate/chocolate-15.jpg.640w.avif 640w, assets/images/chocolate/chocolate-15.jpg.800w.avif 800w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/chocolate/chocolate-15.jpg.640w.webp 640w, assets/images/chocolate/chocolate-15.jpg.800w.webp 800w" sizes="100vw" type="image/webp">
+<img src="assets/images/chocolate/chocolate-15.jpg" alt="The metal Chocolate C badge pinned to a black jacket, a hand pointing it out against the contrast stitching" class="project-hero-img" width="800" height="539" srcset="assets/images/chocolate/chocolate-15.jpg.640w.jpg 640w, assets/images/chocolate/chocolate-15.jpg.800w.jpg 800w" sizes="100vw">
+      </picture>
     </div>
 
     <div class="project-content-grid">
@@ -200,13 +205,23 @@
         <p class="gallery-section-subtitle">The badge produced as metal hardware on the house's footwear and leatherwear</p>
       </div>
       <div class="gallery-item">
-        <img width="640" height="621" src="assets/images/chocolate/chocolate-13.jpg" alt="Leather slippers carrying the metal Chocolate badge" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-13.jpg.webp" type="image/webp">
+<img width="640" height="621" src="assets/images/chocolate/chocolate-13.jpg" alt="Leather slippers carrying the metal Chocolate badge" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="2048" height="1520" src="assets/images/chocolate/chocolate-14.jpg" alt="Suede slippers carrying the metal Chocolate badge" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-14.jpg.webp" type="image/webp">
+<img width="2048" height="1520" src="assets/images/chocolate/chocolate-14.jpg" alt="Suede slippers carrying the metal Chocolate badge" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="800" height="539" src="assets/images/chocolate/chocolate-15.jpg" alt="Chocolate badge pinned to a leather garment" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-15.jpg.640w.avif 640w, assets/images/chocolate/chocolate-15.jpg.800w.avif 800w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/chocolate/chocolate-15.jpg.640w.webp 640w, assets/images/chocolate/chocolate-15.jpg.800w.webp 800w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="800" height="539" src="assets/images/chocolate/chocolate-15.jpg" alt="Chocolate badge pinned to a leather garment" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/chocolate/chocolate-15.jpg.640w.jpg 640w, assets/images/chocolate/chocolate-15.jpg.800w.jpg 800w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
       </div>
 
       <!-- Primary Mark & Logotype -->
@@ -215,13 +230,22 @@
         <p class="gallery-section-subtitle">Dripping C monogram, dress-form construction, and the paired script wordmark</p>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="2716" src="assets/images/chocolate/chocolate-1.jpg" alt="Chocolate C monogram in graduated brown with a drip detail" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-1.jpg.webp" type="image/webp">
+<img width="1920" height="2716" src="assets/images/chocolate/chocolate-1.jpg" alt="Chocolate C monogram in graduated brown with a drip detail" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="1357" src="assets/images/chocolate/chocolate-2.jpg" alt="Chocolate primary logotype in colour, and reversed on white and brown" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-2.jpg.webp" type="image/webp">
+<img width="1920" height="1357" src="assets/images/chocolate/chocolate-2.jpg" alt="Chocolate primary logotype in colour, and reversed on white and brown" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="1357" src="assets/images/chocolate/chocolate-3.jpg" alt="Chocolate logotype with dress-form mark above the script wordmark" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-3.jpg.webp" type="image/webp">
+<img width="1920" height="1357" src="assets/images/chocolate/chocolate-3.jpg" alt="Chocolate logotype with dress-form mark above the script wordmark" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <!-- Winged Badge -->
@@ -230,16 +254,28 @@
         <p class="gallery-section-subtitle">Seal variant for small-format and hardware applications</p>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="1357" src="assets/images/chocolate/chocolate-4.jpg" alt="Winged Chocolate badge with C monogram in magenta" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-4.jpg.webp" type="image/webp">
+<img width="1920" height="1357" src="assets/images/chocolate/chocolate-4.jpg" alt="Winged Chocolate badge with C monogram in magenta" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="1357" src="assets/images/chocolate/chocolate-5.jpg" alt="Winged Chocolate badge with C monogram in purple" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-5.jpg.webp" type="image/webp">
+<img width="1920" height="1357" src="assets/images/chocolate/chocolate-5.jpg" alt="Winged Chocolate badge with C monogram in purple" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="2716" src="assets/images/chocolate/chocolate-6.jpg" alt="Winged Chocolate badge in brown on white" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-6.jpg.webp" type="image/webp">
+<img width="1920" height="2716" src="assets/images/chocolate/chocolate-6.jpg" alt="Winged Chocolate badge in brown on white" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="2716" src="assets/images/chocolate/chocolate-7.jpg" alt="Winged Chocolate badge with CHOCOLATE wordmark" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-7.jpg.webp" type="image/webp">
+<img width="1920" height="2716" src="assets/images/chocolate/chocolate-7.jpg" alt="Winged Chocolate badge with CHOCOLATE wordmark" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <!-- Screen & Logotype Variations -->
@@ -248,10 +284,16 @@
         <p class="gallery-section-subtitle">Desktop wallpaper and the logotype set in its positive and reversed forms</p>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="1356" src="assets/images/chocolate/chocolate-8.jpg" alt="Chocolate desktop wallpaper shown on a laptop screen" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-8.jpg.webp" type="image/webp">
+<img width="1920" height="1356" src="assets/images/chocolate/chocolate-8.jpg" alt="Chocolate desktop wallpaper shown on a laptop screen" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="1357" src="assets/images/chocolate/chocolate-9.jpg" alt="Chocolate logotype variation: brown on white and white on brown" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-9.jpg.webp" type="image/webp">
+<img width="1920" height="1357" src="assets/images/chocolate/chocolate-9.jpg" alt="Chocolate logotype variation: brown on white and white on brown" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <!-- Corporate Typeface -->
@@ -260,10 +302,16 @@
         <p class="gallery-section-subtitle">Script alphabet, numerals and the identity's reversed lockup</p>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="1356" src="assets/images/chocolate/chocolate-10.jpg" alt="Chocolate corporate typeface specimen showing script alphabet and numerals" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-10.jpg.webp" type="image/webp">
+<img width="1920" height="1356" src="assets/images/chocolate/chocolate-10.jpg" alt="Chocolate corporate typeface specimen showing script alphabet and numerals" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1920" height="1357" src="assets/images/chocolate/chocolate-11.jpg" alt="Chocolate corporate identity lockup reversed in white on brown" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-11.jpg.webp" type="image/webp">
+<img width="1920" height="1357" src="assets/images/chocolate/chocolate-11.jpg" alt="Chocolate corporate identity lockup reversed in white on brown" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <!-- Stationery -->
@@ -272,7 +320,10 @@
         <p class="gallery-section-subtitle">Business cards and letterhead with the brand colour ramp</p>
       </div>
       <div class="gallery-item gallery-item-full">
-        <img width="1920" height="1356" src="assets/images/chocolate/chocolate-12.jpg" alt="Chocolate corporate stationery: business cards and letterhead" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/chocolate/chocolate-12.jpg.webp" type="image/webp">
+<img width="1920" height="1356" src="assets/images/chocolate/chocolate-12.jpg" alt="Chocolate corporate stationery: business cards and letterhead" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 

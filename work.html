@@ -62,11 +62,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <!-- Studio Brand Link: strictly "RDVS" -->
@@ -119,7 +120,7 @@
     </div>
   </header>
 
-  <main class="page-container">
+  <main id="main-content" class="page-container" tabindex="-1">
     <header class="page-header">
       <h1 class="page-title">Work</h1>
       <p class="page-subtitle">A curated set of our works from over the years.</p>
@@ -226,8 +227,9 @@
          data-category="interior-design cgi graphic-design architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/yah-kumasi-mall/yah-kumasi-mall-5.jpg.webp" type="image/webp">
-<img src="assets/images/yah-kumasi-mall/yah-kumasi-mall-5.jpg" alt="Yah! - the black dragon mural close-up: scaled body and curling fins filling a cream wall, shot between two out-of-focus pink columns" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/yah-kumasi-mall/yah-kumasi-mall-5.jpg.640w.avif 640w, assets/images/yah-kumasi-mall/yah-kumasi-mall-5.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/yah-kumasi-mall/yah-kumasi-mall-5.jpg.640w.webp 640w, assets/images/yah-kumasi-mall/yah-kumasi-mall-5.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/yah-kumasi-mall/yah-kumasi-mall-5.jpg" alt="Yah! - the black dragon mural close-up: scaled body and curling fins filling a cream wall, shot between two out-of-focus pink columns" class="card-img" loading="lazy" decoding="async" width="1400" height="788" srcset="assets/images/yah-kumasi-mall/yah-kumasi-mall-5.jpg.640w.jpg 640w, assets/images/yah-kumasi-mall/yah-kumasi-mall-5.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -255,8 +257,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/cantonments/west-cantonments-16.jpg.webp" type="image/webp">
-<img src="assets/images/cantonments/west-cantonments-16.jpg" alt="West Cantonments Residence" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/cantonments/west-cantonments-16.jpg.640w.avif 640w, assets/images/cantonments/west-cantonments-16.jpg.1280w.avif 1280w, assets/images/cantonments/west-cantonments-16.jpg.1920w.avif 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/cantonments/west-cantonments-16.jpg.640w.webp 640w, assets/images/cantonments/west-cantonments-16.jpg.1280w.webp 1280w, assets/images/cantonments/west-cantonments-16.jpg.1920w.webp 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/cantonments/west-cantonments-16.jpg" alt="West Cantonments Residence" class="card-img" loading="lazy" decoding="async" width="1920" height="1043" srcset="assets/images/cantonments/west-cantonments-16.jpg.640w.jpg 640w, assets/images/cantonments/west-cantonments-16.jpg.1280w.jpg 1280w, assets/images/cantonments/west-cantonments-16.jpg.1920w.jpg 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -282,9 +285,10 @@
          data-location="Accra, Ghana" 
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
-          <video src="assets/videos/villa-aggregate/villa-aggregate-film.mp4?v=1a1bd3d805c" class="card-img" poster="assets/images/aggregate/villa-aggregate-1.jpg" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/aggregate/villa-aggregate-1.jpg" muted autoplay loop playsinline
                  preload="metadata" aria-label="Villa Aggregate — the walkthrough film of the villa">
-            <source src="assets/videos/villa-aggregate/villa-aggregate-film.mp4?v=1a1bd3d805c" type="video/mp4">
+            <source src="assets/videos/villa-aggregate/villa-aggregate-loop-720p.webm" type="video/webm">
+            <source src="assets/videos/villa-aggregate/villa-aggregate-loop-720p.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
         </div>
@@ -311,9 +315,10 @@
          data-location="Accra, Ghana" 
          data-category="motion-design graphic-design">
         <div class="card-media-wrapper">
-          <video src="assets/videos/trumpet-africa-ident/trumpet-africa.mp4" class="card-img" poster="assets/images/trumpet-africa-ident/trumpet-africa-sunset-01.png" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/trumpet-africa-ident/trumpet-africa-sunset-01.png" muted autoplay loop playsinline
                  preload="metadata" aria-label="Trumpet Africa Productions Ident — the Sunset Edition 30-second ident: the camera glides from misty hills over countryside down to a compound and a bonfire storytelling circle, then resolves on the Trumpet Africa logo">
-            <source src="assets/videos/trumpet-africa-ident/trumpet-africa.mp4" type="video/mp4">
+            <source src="assets/videos/trumpet-africa-ident/trumpet-africa-loop-720p.webm" type="video/webm">
+            <source src="assets/videos/trumpet-africa-ident/trumpet-africa-loop-720p.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
         </div>
@@ -341,8 +346,9 @@
          data-category="interior-design cgi architectural-visualization 3d-animation">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/cascades/E1msdaCXEAEFx84.jpg.webp" type="image/webp">
-<img src="assets/images/cascades/E1msdaCXEAEFx84.jpg" alt="Tower Cascades" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/cascades/E1msdaCXEAEFx84.jpg.640w.avif 640w, assets/images/cascades/E1msdaCXEAEFx84.jpg.1280w.avif 1280w, assets/images/cascades/E1msdaCXEAEFx84.jpg.1920w.avif 1920w, assets/images/cascades/E1msdaCXEAEFx84.jpg.2048w.avif 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/cascades/E1msdaCXEAEFx84.jpg.640w.webp 640w, assets/images/cascades/E1msdaCXEAEFx84.jpg.1280w.webp 1280w, assets/images/cascades/E1msdaCXEAEFx84.jpg.1920w.webp 1920w, assets/images/cascades/E1msdaCXEAEFx84.jpg.2048w.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/cascades/E1msdaCXEAEFx84.jpg" alt="Tower Cascades" class="card-img" loading="lazy" decoding="async" width="2048" height="1092" srcset="assets/images/cascades/E1msdaCXEAEFx84.jpg.640w.jpg 640w, assets/images/cascades/E1msdaCXEAEFx84.jpg.1280w.jpg 1280w, assets/images/cascades/E1msdaCXEAEFx84.jpg.1920w.jpg 1920w, assets/images/cascades/E1msdaCXEAEFx84.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -400,7 +406,7 @@
           <picture>
 <source srcset="assets/images/the-saddle/the-saddle-1.jpg.640w.avif 640w, assets/images/the-saddle/the-saddle-1.jpg.1280w.avif 1280w, assets/images/the-saddle/the-saddle-1.jpg.1920w.avif 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
 <source srcset="assets/images/the-saddle/the-saddle-1.jpg.640w.webp 640w, assets/images/the-saddle/the-saddle-1.jpg.1280w.webp 1280w, assets/images/the-saddle/the-saddle-1.jpg.1920w.webp 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
-<img src="assets/images/the-saddle/the-saddle-1.jpg" alt="The Saddle - hillside pavilions in monochrome: low houses and their reflections in a still pond below a wooded ridge" class="card-img" loading="lazy" decoding="async" srcset="assets/images/the-saddle/the-saddle-1.jpg.640w.jpg 640w, assets/images/the-saddle/the-saddle-1.jpg.1280w.jpg 1280w, assets/images/the-saddle/the-saddle-1.jpg.1920w.jpg 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+<img src="assets/images/the-saddle/the-saddle-1.jpg" alt="The Saddle - hillside pavilions in monochrome: low houses and their reflections in a still pond below a wooded ridge" class="card-img" loading="lazy" decoding="async" width="1920" height="1298" srcset="assets/images/the-saddle/the-saddle-1.jpg.640w.jpg 640w, assets/images/the-saddle/the-saddle-1.jpg.1280w.jpg 1280w, assets/images/the-saddle/the-saddle-1.jpg.1920w.jpg 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -427,8 +433,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/hamlet/hamlet-estate.jpg.webp" type="image/webp">
-<img src="assets/images/hamlet/hamlet-estate.jpg" alt="The Hamlet" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/hamlet/hamlet-estate.jpg.640w.avif 640w, assets/images/hamlet/hamlet-estate.jpg.1280w.avif 1280w, assets/images/hamlet/hamlet-estate.jpg.1600w.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/hamlet/hamlet-estate.jpg.640w.webp 640w, assets/images/hamlet/hamlet-estate.jpg.1280w.webp 1280w, assets/images/hamlet/hamlet-estate.jpg.1600w.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/hamlet/hamlet-estate.jpg" alt="The Hamlet" class="card-img" loading="lazy" decoding="async" width="1600" height="2000" srcset="assets/images/hamlet/hamlet-estate.jpg.640w.jpg 640w, assets/images/hamlet/hamlet-estate.jpg.1280w.jpg 1280w, assets/images/hamlet/hamlet-estate.jpg.1600w.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -456,8 +463,9 @@
          data-category="interior-design cgi">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/asante-interior-design-presentation/asante-interior-design-presentation-3.jpg.webp" type="image/webp">
-<img src="assets/images/asante-interior-design-presentation/asante-interior-design-presentation-3.jpg" alt="TAI - the entrance hall: a full-height crystal chandelier dropped into a circular ceiling cove, book-matched marble floor, brass-clad piers either side of the stair and glass partitions reflecting the double-height space" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/asante-interior-design-presentation/asante-interior-design-presentation-3.jpg.640w.avif 640w, assets/images/asante-interior-design-presentation/asante-interior-design-presentation-3.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/asante-interior-design-presentation/asante-interior-design-presentation-3.jpg.640w.webp 640w, assets/images/asante-interior-design-presentation/asante-interior-design-presentation-3.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/asante-interior-design-presentation/asante-interior-design-presentation-3.jpg" alt="TAI - the entrance hall: a full-height crystal chandelier dropped into a circular ceiling cove, book-matched marble floor, brass-clad piers either side of the stair and glass partitions reflecting the double-height space" class="card-img" loading="lazy" decoding="async" width="2000" height="2406" srcset="assets/images/asante-interior-design-presentation/asante-interior-design-presentation-3.jpg.640w.jpg 640w, assets/images/asante-interior-design-presentation/asante-interior-design-presentation-3.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -484,8 +492,9 @@
          data-category="interior-design graphic-design bim architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/swipe/swipe-16.jpg.webp" type="image/webp">
-<img src="assets/images/swipe/swipe-16.jpg" alt="Swipe - the fitted-out head office photographed after handover: black desks and mesh task chairs on a polished timber floor, glazed meeting rooms and white columns on the left, full-height blinds down the window wall, and the studio's caption line across the top" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/swipe/swipe-16.jpg.640w.avif 640w, assets/images/swipe/swipe-16.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/swipe/swipe-16.jpg.640w.webp 640w, assets/images/swipe/swipe-16.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/swipe/swipe-16.jpg" alt="Swipe - the fitted-out head office photographed after handover: black desks and mesh task chairs on a polished timber floor, glazed meeting rooms and white columns on the left, full-height blinds down the window wall, and the studio's caption line across the top" class="card-img" loading="lazy" decoding="async" width="1600" height="2000" srcset="assets/images/swipe/swipe-16.jpg.640w.jpg 640w, assets/images/swipe/swipe-16.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -513,8 +522,9 @@
          data-category="interior-design architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/stellar-bar/stellar-bar-1-desktop.jpg.webp" type="image/webp">
-<img src="assets/images/stellar-bar/stellar-bar-1-desktop.jpg" alt="Stellar Bar - the lounge seen across dark timber banquettes and candle-lit tables toward the brick-piered back bar, under bands of warm ceiling light" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/stellar-bar/stellar-bar-1-desktop.jpg.640w.avif 640w, assets/images/stellar-bar/stellar-bar-1-desktop.jpg.1280w.avif 1280w, assets/images/stellar-bar/stellar-bar-1-desktop.jpg.1600w.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/stellar-bar/stellar-bar-1-desktop.jpg.640w.webp 640w, assets/images/stellar-bar/stellar-bar-1-desktop.jpg.1280w.webp 1280w, assets/images/stellar-bar/stellar-bar-1-desktop.jpg.1600w.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/stellar-bar/stellar-bar-1-desktop.jpg" alt="Stellar Bar - the lounge seen across dark timber banquettes and candle-lit tables toward the brick-piered back bar, under bands of warm ceiling light" class="card-img" loading="lazy" decoding="async" width="1600" height="900" srcset="assets/images/stellar-bar/stellar-bar-1-desktop.jpg.640w.jpg 640w, assets/images/stellar-bar/stellar-bar-1-desktop.jpg.1280w.jpg 1280w, assets/images/stellar-bar/stellar-bar-1-desktop.jpg.1600w.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -542,8 +552,9 @@
          data-category="graphic-design">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/stark-glaube/stark-glaube-2.jpg.webp" type="image/webp">
-<img src="assets/images/stark-glaube/stark-glaube-2.jpg" alt="STARK GLAUBE" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/stark-glaube/stark-glaube-2.jpg.640w.avif 640w, assets/images/stark-glaube/stark-glaube-2.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/stark-glaube/stark-glaube-2.jpg.640w.webp 640w, assets/images/stark-glaube/stark-glaube-2.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/stark-glaube/stark-glaube-2.jpg" alt="STARK GLAUBE" class="card-img" loading="lazy" decoding="async" width="1920" height="1357" srcset="assets/images/stark-glaube/stark-glaube-2.jpg.640w.jpg 640w, assets/images/stark-glaube/stark-glaube-2.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -572,7 +583,7 @@
           <picture>
 <source srcset="assets/images/stanchart-hq/stanchart-hq-1.jpg.640w.avif 640w, assets/images/stanchart-hq/stanchart-hq-1.jpg.1280w.avif 1280w, assets/images/stanchart-hq/stanchart-hq-1.jpg.1920w.avif 1920w, assets/images/stanchart-hq/stanchart-hq-1.jpg.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
 <source srcset="assets/images/stanchart-hq/stanchart-hq-1.jpg.640w.webp 640w, assets/images/stanchart-hq/stanchart-hq-1.jpg.1280w.webp 1280w, assets/images/stanchart-hq/stanchart-hq-1.jpg.1920w.webp 1920w, assets/images/stanchart-hq/stanchart-hq-1.jpg.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
-<img src="assets/images/stanchart-hq/stanchart-hq-1.jpg" alt="Stanchart HQ - the folded glass tower at dusk, lit from within, over a junction of long-exposure traffic trails" class="card-img" loading="lazy" decoding="async" srcset="assets/images/stanchart-hq/stanchart-hq-1.jpg.640w.jpg 640w, assets/images/stanchart-hq/stanchart-hq-1.jpg.1280w.jpg 1280w, assets/images/stanchart-hq/stanchart-hq-1.jpg.1920w.jpg 1920w, assets/images/stanchart-hq/stanchart-hq-1.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+<img src="assets/images/stanchart-hq/stanchart-hq-1.jpg" alt="Stanchart HQ - the folded glass tower at dusk, lit from within, over a junction of long-exposure traffic trails" class="card-img" loading="lazy" decoding="async" width="2560" height="3027" srcset="assets/images/stanchart-hq/stanchart-hq-1.jpg.640w.jpg 640w, assets/images/stanchart-hq/stanchart-hq-1.jpg.1280w.jpg 1280w, assets/images/stanchart-hq/stanchart-hq-1.jpg.1920w.jpg 1920w, assets/images/stanchart-hq/stanchart-hq-1.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -599,8 +610,9 @@
          data-category="art graphic-design interior-design architectural-photography architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/smsgh/smsgh-1.jpg.webp" type="image/webp">
-<img src="assets/images/smsgh/smsgh-1.jpg" alt="Visualization of the reception: full-height orange wall, dark desk with a white sms logo behind it, multicolour striped carpet, low black benches at the window and recessed ceiling panels over a cove-lit glass partition." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/smsgh/smsgh-1.jpg.640w.avif 640w, assets/images/smsgh/smsgh-1.jpg.1280w.avif 1280w, assets/images/smsgh/smsgh-1.jpg.1368w.avif 1368w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/smsgh/smsgh-1.jpg.640w.webp 640w, assets/images/smsgh/smsgh-1.jpg.1280w.webp 1280w, assets/images/smsgh/smsgh-1.jpg.1368w.webp 1368w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/smsgh/smsgh-1.jpg" alt="Visualization of the reception: full-height orange wall, dark desk with a white sms logo behind it, multicolour striped carpet, low black benches at the window and recessed ceiling panels over a cove-lit glass partition." class="card-img" loading="lazy" decoding="async" width="1368" height="988" srcset="assets/images/smsgh/smsgh-1.jpg.640w.jpg 640w, assets/images/smsgh/smsgh-1.jpg.1280w.jpg 1280w, assets/images/smsgh/smsgh-1.jpg.1368w.jpg 1368w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -627,8 +639,9 @@
          data-category="cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/senya-resort/senya-resort-1.jpg.webp" type="image/webp">
-<img src="assets/images/senya-resort/senya-resort-1.jpg" alt="Senya Resort" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/senya-resort/senya-resort-1.jpg.640w.avif 640w, assets/images/senya-resort/senya-resort-1.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/senya-resort/senya-resort-1.jpg.640w.webp 640w, assets/images/senya-resort/senya-resort-1.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/senya-resort/senya-resort-1.jpg" alt="Senya Resort" class="card-img" loading="lazy" decoding="async" width="2400" height="1353" srcset="assets/images/senya-resort/senya-resort-1.jpg.640w.jpg 640w, assets/images/senya-resort/senya-resort-1.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -657,7 +670,7 @@
           <picture>
 <source srcset="assets/images/purc/purc-facade.jpg.640w.avif 640w, assets/images/purc/purc-facade.jpg.1280w.avif 1280w, assets/images/purc/purc-facade.jpg.1600w.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
 <source srcset="assets/images/purc/purc-facade.jpg.640w.webp 640w, assets/images/purc/purc-facade.jpg.1280w.webp 1280w, assets/images/purc/purc-facade.jpg.1600w.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
-<img src="assets/images/purc/purc-facade.jpg" alt="PURC — the lit oval glass core and its stepped office bands, in monochrome" class="card-img" loading="lazy" decoding="async" srcset="assets/images/purc/purc-facade.jpg.640w.jpg 640w, assets/images/purc/purc-facade.jpg.1280w.jpg 1280w, assets/images/purc/purc-facade.jpg.1600w.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+<img src="assets/images/purc/purc-facade.jpg" alt="PURC — the lit oval glass core and its stepped office bands, in monochrome" class="card-img" loading="lazy" decoding="async" width="1600" height="2000" srcset="assets/images/purc/purc-facade.jpg.640w.jpg 640w, assets/images/purc/purc-facade.jpg.1280w.jpg 1280w, assets/images/purc/purc-facade.jpg.1600w.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -684,8 +697,9 @@
          data-category="architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.webp" type="image/webp">
-<img src="assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg" alt="Protea Hotel - Airport" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.640w.avif 640w, assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.1280w.avif 1280w, assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.1920w.avif 1920w, assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.2048w.avif 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.640w.webp 640w, assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.1280w.webp 1280w, assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.1920w.webp 1920w, assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.2048w.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg" alt="Protea Hotel - Airport" class="card-img" loading="lazy" decoding="async" width="2048" height="1493" srcset="assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.640w.jpg 640w, assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.1280w.jpg 1280w, assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.1920w.jpg 1920w, assets/images/protea-hotel-airport/E7iCvERX0AENu7d.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -712,8 +726,9 @@
          data-category="competitions interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/ppa-ghana-competition/ppa-ghana-competition-3.png.webp" type="image/webp">
-<img src="assets/images/ppa-ghana-competition/ppa-ghana-competition-3.png" alt="The same symmetrical front elevation at dusk: the twin wings and their deep roof screens read as dark silhouettes against an amber and grey sunset sky, the glazed faces reflecting the last light, and the recessed central link and entrance lit from within above a line of trees." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/ppa-ghana-competition/ppa-ghana-competition-3.png.640w.avif 640w, assets/images/ppa-ghana-competition/ppa-ghana-competition-3.png.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/ppa-ghana-competition/ppa-ghana-competition-3.png.640w.webp 640w, assets/images/ppa-ghana-competition/ppa-ghana-competition-3.png.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/ppa-ghana-competition/ppa-ghana-competition-3.png" alt="The same symmetrical front elevation at dusk: the twin wings and their deep roof screens read as dark silhouettes against an amber and grey sunset sky, the glazed faces reflecting the last light, and the recessed central link and entrance lit from within above a line of trees." class="card-img" loading="lazy" decoding="async" width="2560" height="1446">
           </picture>
         </div>
         <div class="card-meta">
@@ -740,8 +755,9 @@
          data-category="architecture-planning interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.webp" type="image/webp">
-<img src="assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg" alt="Poconos Bar + Grill" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.640w.avif 640w, assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.1280w.avif 1280w, assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.1920w.avif 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.640w.webp 640w, assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.1280w.webp 1280w, assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.1920w.webp 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg" alt="Poconos Bar + Grill" class="card-img" loading="lazy" decoding="async" width="1920" height="1080" srcset="assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.640w.jpg 640w, assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.1280w.jpg 1280w, assets/images/poconos-bar-grill/poconos-bar-grill-1.jpg.1920w.jpg 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -769,8 +785,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/petrus/petrus-1.jpg.webp" type="image/webp">
-<img src="assets/images/petrus/petrus-1.jpg" alt="Petrus bedroom: a low platform bed in greige linen against a wide oak headboard panel, brass dome lamp on a dark nightstand, a writing desk at right and full-height windows in sheer grey drapes." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/petrus/petrus-1.jpg.640w.avif 640w, assets/images/petrus/petrus-1.jpg.1280w.avif 1280w, assets/images/petrus/petrus-1.jpg.1920w.avif 1920w, assets/images/petrus/petrus-1.jpg.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/petrus/petrus-1.jpg.640w.webp 640w, assets/images/petrus/petrus-1.jpg.1280w.webp 1280w, assets/images/petrus/petrus-1.jpg.1920w.webp 1920w, assets/images/petrus/petrus-1.jpg.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/petrus/petrus-1.jpg" alt="Petrus bedroom: a low platform bed in greige linen against a wide oak headboard panel, brass dome lamp on a dark nightstand, a writing desk at right and full-height windows in sheer grey drapes." class="card-img" loading="lazy" decoding="async" width="2560" height="1707" srcset="assets/images/petrus/petrus-1.jpg.640w.jpg 640w, assets/images/petrus/petrus-1.jpg.1280w.jpg 1280w, assets/images/petrus/petrus-1.jpg.1920w.jpg 1920w, assets/images/petrus/petrus-1.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -799,8 +816,9 @@
          data-category="architectural-visualization bim">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/npa/npa-1.jpg.webp" type="image/webp">
-<img src="assets/images/npa/npa-1.jpg" alt="NPA - open-plan office: white bench desks with black acoustic screens, the laser-cut eagle panel and a grey sofa with blue and yellow cushions" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/npa/npa-1.jpg.640w.avif 640w, assets/images/npa/npa-1.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/npa/npa-1.jpg.640w.webp 640w, assets/images/npa/npa-1.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/npa/npa-1.jpg" alt="NPA - open-plan office: white bench desks with black acoustic screens, the laser-cut eagle panel and a grey sofa with blue and yellow cushions" class="card-img" loading="lazy" decoding="async" width="2400" height="2496" srcset="assets/images/npa/npa-1.jpg.640w.jpg 640w, assets/images/npa/npa-1.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -828,8 +846,9 @@
          data-category="architecture-planning interior-design">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/naadei-villas/naadei-villas-12.jpg.webp" type="image/webp">
-<img src="assets/images/naadei-villas/naadei-villas-12.jpg" alt="Naadei Villas" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/naadei-villas/naadei-villas-12.jpg.640w.avif 640w, assets/images/naadei-villas/naadei-villas-12.jpg.1280w.avif 1280w, assets/images/naadei-villas/naadei-villas-12.jpg.1920w.avif 1920w, assets/images/naadei-villas/naadei-villas-12.jpg.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/naadei-villas/naadei-villas-12.jpg.640w.webp 640w, assets/images/naadei-villas/naadei-villas-12.jpg.1280w.webp 1280w, assets/images/naadei-villas/naadei-villas-12.jpg.1920w.webp 1920w, assets/images/naadei-villas/naadei-villas-12.jpg.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/naadei-villas/naadei-villas-12.jpg" alt="Naadei Villas" class="card-img" loading="lazy" decoding="async" width="2560" height="1366" srcset="assets/images/naadei-villas/naadei-villas-12.jpg.640w.jpg 640w, assets/images/naadei-villas/naadei-villas-12.jpg.1280w.jpg 1280w, assets/images/naadei-villas/naadei-villas-12.jpg.1920w.jpg 1920w, assets/images/naadei-villas/naadei-villas-12.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -856,8 +875,9 @@
          data-category="graphic-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/mtn-hq/mtn-hq-1.jpg.webp" type="image/webp">
-<img src="assets/images/mtn-hq/mtn-hq-1.jpg" alt="MTN HQ" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/mtn-hq/mtn-hq-1.jpg.640w.avif 640w, assets/images/mtn-hq/mtn-hq-1.jpg.1280w.avif 1280w, assets/images/mtn-hq/mtn-hq-1.jpg.1920w.avif 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/mtn-hq/mtn-hq-1.jpg.640w.webp 640w, assets/images/mtn-hq/mtn-hq-1.jpg.1280w.webp 1280w, assets/images/mtn-hq/mtn-hq-1.jpg.1920w.webp 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/mtn-hq/mtn-hq-1.jpg" alt="MTN HQ" class="card-img" loading="lazy" decoding="async" width="1920" height="1822" srcset="assets/images/mtn-hq/mtn-hq-1.jpg.640w.jpg 640w, assets/images/mtn-hq/mtn-hq-1.jpg.1280w.jpg 1280w, assets/images/mtn-hq/mtn-hq-1.jpg.1920w.jpg 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -884,8 +904,9 @@
          data-category="interior-design cgi graphic-design industrial-design architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/moty/moty-7.jpg.webp" type="image/webp">
-<img src="assets/images/moty/moty-7.jpg" alt="MOTY - tall view across the children&rsquo;s store under a flock of suspended white origami birds, with a red central display island of folded clothing and the yellow TOYS and CLOTHES signage behind" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/moty/moty-7.jpg.640w.avif 640w, assets/images/moty/moty-7.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/moty/moty-7.jpg.640w.webp 640w, assets/images/moty/moty-7.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/moty/moty-7.jpg" alt="MOTY - tall view across the children&rsquo;s store under a flock of suspended white origami birds, with a red central display island of folded clothing and the yellow TOYS and CLOTHES signage behind" class="card-img" loading="lazy" decoding="async" width="1661" height="2560" srcset="assets/images/moty/moty-7.jpg.640w.jpg 640w, assets/images/moty/moty-7.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -914,8 +935,9 @@
          data-category="industrial-design cgi product-visualization studio-projects">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/mig/mig-mlky-1.jpg.webp" type="image/webp">
-<img src="assets/images/mig/mig-mlky-1.jpg" alt="MLKY-FLR: a tall reeded floor column glowing warm just under a dark cap and falling to black at its base." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/mig/mig-mlky-1.jpg.640w.avif 640w, assets/images/mig/mig-mlky-1.jpg.1080w.avif 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/mig/mig-mlky-1.jpg.640w.webp 640w, assets/images/mig/mig-mlky-1.jpg.1080w.webp 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/mig/mig-mlky-1.jpg" alt="MLKY-FLR: a tall reeded floor column glowing warm just under a dark cap and falling to black at its base." class="card-img" loading="lazy" decoding="async" width="1080" height="1080" srcset="assets/images/mig/mig-mlky-1.jpg.640w.jpg 640w, assets/images/mig/mig-mlky-1.jpg.1080w.jpg 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -942,8 +964,9 @@
          data-category="architecture-planning interior-design industrial-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/macord/macord-5.jpg.webp" type="image/webp">
-<img src="assets/images/macord/macord-5.jpg" alt="Macord International School" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/macord/macord-5.jpg.640w.avif 640w, assets/images/macord/macord-5.jpg.1280w.avif 1280w, assets/images/macord/macord-5.jpg.1920w.avif 1920w, assets/images/macord/macord-5.jpg.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/macord/macord-5.jpg.640w.webp 640w, assets/images/macord/macord-5.jpg.1280w.webp 1280w, assets/images/macord/macord-5.jpg.1920w.webp 1920w, assets/images/macord/macord-5.jpg.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/macord/macord-5.jpg" alt="Macord International School" class="card-img" loading="lazy" decoding="async" width="2560" height="1536" srcset="assets/images/macord/macord-5.jpg.640w.jpg 640w, assets/images/macord/macord-5.jpg.1280w.jpg 1280w, assets/images/macord/macord-5.jpg.1920w.jpg 1920w, assets/images/macord/macord-5.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -970,8 +993,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/link-drive/link-drive-7.jpg.webp" type="image/webp">
-<img src="assets/images/link-drive/link-drive-7.jpg" alt="Link Drive Rd. - formal living room with two white sofas on a striped rug beneath ornate ceiling mouldings and a ring pendant, a white fireplace with mirror and a red leather chair behind" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/link-drive/link-drive-7.jpg.640w.avif 640w, assets/images/link-drive/link-drive-7.jpg.1200w.avif 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/link-drive/link-drive-7.jpg.640w.webp 640w, assets/images/link-drive/link-drive-7.jpg.1200w.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/link-drive/link-drive-7.jpg" alt="Link Drive Rd. - formal living room with two white sofas on a striped rug beneath ornate ceiling mouldings and a ring pendant, a white fireplace with mirror and a red leather chair behind" class="card-img" loading="lazy" decoding="async" width="1200" height="800" srcset="assets/images/link-drive/link-drive-7.jpg.640w.jpg 640w, assets/images/link-drive/link-drive-7.jpg.1200w.jpg 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -999,8 +1023,9 @@
          data-category="cgi architectural-visualization design industrial-design">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.webp" type="image/webp">
-<img src="assets/images/lamu/FtIUHJPXoA4P9Sk.jpg" alt="Lamu two-tone joinery: the mitred corner where a clear-oak shelf meets a dark walnut end panel, the open compartment behind catching a black leg and a ceiling light." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.640w.avif 640w, assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.1280w.avif 1280w, assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.1920w.avif 1920w, assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.2048w.avif 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.640w.webp 640w, assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.1280w.webp 1280w, assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.1920w.webp 1920w, assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.2048w.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/lamu/FtIUHJPXoA4P9Sk.jpg" alt="Lamu two-tone joinery: the mitred corner where a clear-oak shelf meets a dark walnut end panel, the open compartment behind catching a black leg and a ceiling light." class="card-img" loading="lazy" decoding="async" width="2048" height="1152" srcset="assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.640w.jpg 640w, assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.1280w.jpg 1280w, assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.1920w.jpg 1920w, assets/images/lamu/FtIUHJPXoA4P9Sk.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1027,8 +1052,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/la-beach-towers/la-beach-towers-16.jpg.webp" type="image/webp">
-<img src="assets/images/la-beach-towers/la-beach-towers-16.jpg" alt="LA BEACH TOWERS" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/la-beach-towers/la-beach-towers-16.jpg.640w.avif 640w, assets/images/la-beach-towers/la-beach-towers-16.jpg.1280w.avif 1280w, assets/images/la-beach-towers/la-beach-towers-16.jpg.1920w.avif 1920w, assets/images/la-beach-towers/la-beach-towers-16.jpg.2400w.avif 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/la-beach-towers/la-beach-towers-16.jpg.640w.webp 640w, assets/images/la-beach-towers/la-beach-towers-16.jpg.1280w.webp 1280w, assets/images/la-beach-towers/la-beach-towers-16.jpg.1920w.webp 1920w, assets/images/la-beach-towers/la-beach-towers-16.jpg.2400w.webp 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/la-beach-towers/la-beach-towers-16.jpg" alt="LA BEACH TOWERS" class="card-img" loading="lazy" decoding="async" width="2400" height="960" srcset="assets/images/la-beach-towers/la-beach-towers-16.jpg.640w.jpg 640w, assets/images/la-beach-towers/la-beach-towers-16.jpg.1280w.jpg 1280w, assets/images/la-beach-towers/la-beach-towers-16.jpg.1920w.jpg 1920w, assets/images/la-beach-towers/la-beach-towers-16.jpg.2400w.jpg 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1055,8 +1081,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/kuma-residence/FRJmffPWYAECYZw.jpg.webp" type="image/webp">
-<img src="assets/images/kuma-residence/FRJmffPWYAECYZw.jpg" alt="Kuma Residence in monochrome from the other side: a dark glass-topped dining table with pale chairs under a linear pendant, a white stair volume to the left and the lounge beyond beneath the slatted timber ceiling" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/kuma-residence/FRJmffPWYAECYZw.jpg.640w.avif 640w, assets/images/kuma-residence/FRJmffPWYAECYZw.jpg.1024w.avif 1024w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/kuma-residence/FRJmffPWYAECYZw.jpg.640w.webp 640w, assets/images/kuma-residence/FRJmffPWYAECYZw.jpg.1024w.webp 1024w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/kuma-residence/FRJmffPWYAECYZw.jpg" alt="Kuma Residence in monochrome from the other side: a dark glass-topped dining table with pale chairs under a linear pendant, a white stair volume to the left and the lounge beyond beneath the slatted timber ceiling" class="card-img" loading="lazy" decoding="async" width="1024" height="465" srcset="assets/images/kuma-residence/FRJmffPWYAECYZw.jpg.640w.jpg 640w, assets/images/kuma-residence/FRJmffPWYAECYZw.jpg.1024w.jpg 1024w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1082,8 +1109,9 @@
          data-category="cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/kdmrd/kdmrd-3.jpg.webp" type="image/webp">
-<img src="assets/images/kdmrd/kdmrd-3.jpg" alt="KDMRD - the red perforated-brick cube by day, its glazed balcony stacks facing the street where cars are parked, with palms and a loader at the gate to the left" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/kdmrd/kdmrd-3.jpg.640w.avif 640w, assets/images/kdmrd/kdmrd-3.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/kdmrd/kdmrd-3.jpg.640w.webp 640w, assets/images/kdmrd/kdmrd-3.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/kdmrd/kdmrd-3.jpg" alt="KDMRD - the red perforated-brick cube by day, its glazed balcony stacks facing the street where cars are parked, with palms and a loader at the gate to the left" class="card-img" loading="lazy" decoding="async" width="1400" height="1055" srcset="assets/images/kdmrd/kdmrd-3.jpg.640w.jpg 640w, assets/images/kdmrd/kdmrd-3.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1110,8 +1138,9 @@
          data-category="cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/jhk-investment/jhk-investment-1.png.webp" type="image/webp">
-<img src="assets/images/jhk-investment/jhk-investment-1.png" alt="JHK at dusk: a crisp white two-storey villa with tall slit windows and a glazed ground floor, its interior light spilling onto a lawn washed by garden uplights under a deep blue evening sky" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/jhk-investment/jhk-investment-1.png.640w.avif 640w, assets/images/jhk-investment/jhk-investment-1.png.1280w.avif 1280w, assets/images/jhk-investment/jhk-investment-1.png.1920w.avif 1920w, assets/images/jhk-investment/jhk-investment-1.png.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/jhk-investment/jhk-investment-1.png.640w.webp 640w, assets/images/jhk-investment/jhk-investment-1.png.1280w.webp 1280w, assets/images/jhk-investment/jhk-investment-1.png.1920w.webp 1920w, assets/images/jhk-investment/jhk-investment-1.png.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/jhk-investment/jhk-investment-1.png" alt="JHK at dusk: a crisp white two-storey villa with tall slit windows and a glazed ground floor, its interior light spilling onto a lawn washed by garden uplights under a deep blue evening sky" class="card-img" loading="lazy" decoding="async" width="2560" height="1929">
           </picture>
         </div>
         <div class="card-meta">
@@ -1138,8 +1167,9 @@
          data-category="interior-design industrial-design">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/imperial-square/imperial-square-1.jpg.webp" type="image/webp">
-<img src="assets/images/imperial-square/imperial-square-1.jpg" alt="Imperial Square" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/imperial-square/imperial-square-1.jpg.640w.avif 640w, assets/images/imperial-square/imperial-square-1.jpg.1280w.avif 1280w, assets/images/imperial-square/imperial-square-1.jpg.1920w.avif 1920w, assets/images/imperial-square/imperial-square-1.jpg.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/imperial-square/imperial-square-1.jpg.640w.webp 640w, assets/images/imperial-square/imperial-square-1.jpg.1280w.webp 1280w, assets/images/imperial-square/imperial-square-1.jpg.1920w.webp 1920w, assets/images/imperial-square/imperial-square-1.jpg.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/imperial-square/imperial-square-1.jpg" alt="Imperial Square" class="card-img" loading="lazy" decoding="async" width="2560" height="2520" srcset="assets/images/imperial-square/imperial-square-1.jpg.640w.jpg 640w, assets/images/imperial-square/imperial-square-1.jpg.1280w.jpg 1280w, assets/images/imperial-square/imperial-square-1.jpg.1920w.jpg 1920w, assets/images/imperial-square/imperial-square-1.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1166,8 +1196,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/hubtel/hubtel-nairobi-2.jpg.webp" type="image/webp">
-<img src="assets/images/hubtel/hubtel-nairobi-2.jpg" alt="Hubtel Nairobi" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/hubtel/hubtel-nairobi-2.jpg.640w.avif 640w, assets/images/hubtel/hubtel-nairobi-2.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/hubtel/hubtel-nairobi-2.jpg.640w.webp 640w, assets/images/hubtel/hubtel-nairobi-2.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/hubtel/hubtel-nairobi-2.jpg" alt="Hubtel Nairobi" class="card-img" loading="lazy" decoding="async" width="1532" height="2048" srcset="assets/images/hubtel/hubtel-nairobi-2.jpg.640w.jpg 640w, assets/images/hubtel/hubtel-nairobi-2.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1194,8 +1225,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/hot-gossip/hot-gossip-1.png.webp" type="image/webp">
-<img src="assets/images/hot-gossip/hot-gossip-1.png" alt="Lounge with a wall of backlit pink discs above a pale curved sofa" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/hot-gossip/hot-gossip-1.png.640w.avif 640w, assets/images/hot-gossip/hot-gossip-1.png.1280w.avif 1280w, assets/images/hot-gossip/hot-gossip-1.png.1920w.avif 1920w, assets/images/hot-gossip/hot-gossip-1.png.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/hot-gossip/hot-gossip-1.png.640w.webp 640w, assets/images/hot-gossip/hot-gossip-1.png.1280w.webp 1280w, assets/images/hot-gossip/hot-gossip-1.png.1920w.webp 1920w, assets/images/hot-gossip/hot-gossip-1.png.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/hot-gossip/hot-gossip-1.png" alt="Lounge with a wall of backlit pink discs above a pale curved sofa" class="card-img" loading="lazy" decoding="async" width="2560" height="1280">
           </picture>
         </div>
         <div class="card-meta">
@@ -1221,9 +1253,10 @@
          data-location="Accra, Ghana" 
          data-category="vfx motion-design 3d-animation">
         <div class="card-media-wrapper">
-          <video src="assets/videos/hfc-tvc/hfc-commercial.mp4" class="card-img" poster="assets/images/hfc-tvc/hfc-tvc-1.jpg" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/hfc-tvc/hfc-tvc-1.jpg" muted autoplay loop playsinline
                  preload="metadata" aria-label="HFC TVC — the 2-second broadcast clip held with the project">
-            <source src="assets/videos/hfc-tvc/hfc-commercial.mp4" type="video/mp4">
+            <source src="assets/videos/hfc-tvc/hfc-commercial-loop-720p.webm" type="video/webm">
+            <source src="assets/videos/hfc-tvc/hfc-commercial-loop-720p.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
         </div>
@@ -1252,8 +1285,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/hfa/hfa-6.jpg.webp" type="image/webp">
-<img src="assets/images/hfa/hfa-6.jpg" alt="Apartment living and dining zone seen through an opening: a grey sofa before a dark feature wall with a timber cabinet above, a white dining set to the left" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/hfa/hfa-6.jpg.640w.avif 640w, assets/images/hfa/hfa-6.jpg.1280w.avif 1280w, assets/images/hfa/hfa-6.jpg.1920w.avif 1920w, assets/images/hfa/hfa-6.jpg.2400w.avif 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/hfa/hfa-6.jpg.640w.webp 640w, assets/images/hfa/hfa-6.jpg.1280w.webp 1280w, assets/images/hfa/hfa-6.jpg.1920w.webp 1920w, assets/images/hfa/hfa-6.jpg.2400w.webp 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/hfa/hfa-6.jpg" alt="Apartment living and dining zone seen through an opening: a grey sofa before a dark feature wall with a timber cabinet above, a white dining set to the left" class="card-img" loading="lazy" decoding="async" width="2400" height="1440" srcset="assets/images/hfa/hfa-6.jpg.640w.jpg 640w, assets/images/hfa/hfa-6.jpg.1280w.jpg 1280w, assets/images/hfa/hfa-6.jpg.1920w.jpg 1920w, assets/images/hfa/hfa-6.jpg.2400w.jpg 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1279,7 +1313,7 @@
          data-location="Accra, Ghana" 
          data-category="graphic-design cgi motion-design architectural-visualization">
         <div class="card-media-wrapper">
-          <img src="assets/images/glow-in-the-dark/glow-in-the-dark-teaser.gif" alt="Glow in the Dark — looping neon sign teaser: dead tubing against a black wall, then the green script and yellow circle striking up" class="card-img" loading="lazy">
+          <img src="assets/images/glow-in-the-dark/glow-in-the-dark-teaser.gif" alt="Glow in the Dark — looping neon sign teaser: dead tubing against a black wall, then the green script and yellow circle striking up" class="card-img" loading="lazy" width="600" height="359">
         </div>
         <div class="card-meta">
           <div class="card-meta-main">
@@ -1305,8 +1339,9 @@
          data-category="industrial-design cgi">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/gh-phot-awards/gh-phot-awards-5.jpg.webp" type="image/webp">
-<img src="assets/images/gh-phot-awards/gh-phot-awards-5.jpg" alt="Gh Photography Awards - seen through the lens itself: the barrel faced head-on with its aperture blades at the centre, cyan light picking out the inner ring and radial blur streaking out behind it, and the curved AWARDS lettering wrapping the right-hand side of the mount" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/gh-phot-awards/gh-phot-awards-5.jpg.640w.avif 640w, assets/images/gh-phot-awards/gh-phot-awards-5.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/gh-phot-awards/gh-phot-awards-5.jpg.640w.webp 640w, assets/images/gh-phot-awards/gh-phot-awards-5.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/gh-phot-awards/gh-phot-awards-5.jpg" alt="Gh Photography Awards - seen through the lens itself: the barrel faced head-on with its aperture blades at the centre, cyan light picking out the inner ring and radial blur streaking out behind it, and the curved AWARDS lettering wrapping the right-hand side of the mount" class="card-img" loading="lazy" decoding="async" width="1400" height="788" srcset="assets/images/gh-phot-awards/gh-phot-awards-5.jpg.640w.jpg 640w, assets/images/gh-phot-awards/gh-phot-awards-5.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1332,9 +1367,9 @@
          data-location="Accra, Ghana" 
          data-category="architecture-planning">
         <div class="card-media-wrapper">
-          <video src="assets/videos/funko-ridge/funko-kitchen.mp4" class="card-img" poster="assets/images/funko-ridge/funko-kitchen-frame.jpg" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/funko-ridge/funko-kitchen-frame.jpg" muted autoplay loop playsinline
                  preload="metadata" aria-label="Funko Ridge Residence — a frame from the kitchen film: the pale stone island with a square vase of white calla lilies and three upholstered stools, black ring pendants overhead, and the steel range, wall ovens and tall fridge running along the right">
-            <source src="assets/videos/funko-ridge/funko-kitchen.mp4" type="video/mp4">
+            <source src="assets/videos/funko-ridge/funko-kitchen-loop-720p.mp4" type="video/mp4">
           </video>
         </div>
         <div class="card-meta">
@@ -1361,8 +1396,9 @@
          data-category="cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/fule/fule-residence-1.jpg.webp" type="image/webp">
-<img src="assets/images/fule/fule-residence-1.jpg" alt="Fule - top-down view of the double-height living room: charcoal L-shaped sofa on a grey rug, white chairs by the garden doors, timber slat wall, stone-clad wall with a dark artwork and a glazed balustrade over a planter of yellow and orange flowers" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/fule/fule-residence-1.jpg.640w.avif 640w, assets/images/fule/fule-residence-1.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/fule/fule-residence-1.jpg.640w.webp 640w, assets/images/fule/fule-residence-1.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/fule/fule-residence-1.jpg" alt="Fule - top-down view of the double-height living room: charcoal L-shaped sofa on a grey rug, white chairs by the garden doors, timber slat wall, stone-clad wall with a dark artwork and a glazed balustrade over a planter of yellow and orange flowers" class="card-img" loading="lazy" decoding="async" width="1600" height="2000" srcset="assets/images/fule/fule-residence-1.jpg.640w.jpg 640w, assets/images/fule/fule-residence-1.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1389,8 +1425,9 @@
          data-category="architecture-planning industrial-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/frontier-filling-station/frontier-filling-station-1.jpg.webp" type="image/webp">
-<img src="assets/images/frontier-filling-station/frontier-filling-station-1.jpg" alt="FRONTIER FILLING STATION" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/frontier-filling-station/frontier-filling-station-1.jpg.640w.avif 640w, assets/images/frontier-filling-station/frontier-filling-station-1.jpg.1280w.avif 1280w, assets/images/frontier-filling-station/frontier-filling-station-1.jpg.1920w.avif 1920w, assets/images/frontier-filling-station/frontier-filling-station-1.jpg.2048w.avif 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/frontier-filling-station/frontier-filling-station-1.jpg.640w.webp 640w, assets/images/frontier-filling-station/frontier-filling-station-1.jpg.1280w.webp 1280w, assets/images/frontier-filling-station/frontier-filling-station-1.jpg.1920w.webp 1920w, assets/images/frontier-filling-station/frontier-filling-station-1.jpg.2048w.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/frontier-filling-station/frontier-filling-station-1.jpg" alt="FRONTIER FILLING STATION" class="card-img" loading="lazy" decoding="async" width="2048" height="1024" srcset="assets/images/frontier-filling-station/frontier-filling-station-1.jpg.640w.jpg 640w, assets/images/frontier-filling-station/frontier-filling-station-1.jpg.1280w.jpg 1280w, assets/images/frontier-filling-station/frontier-filling-station-1.jpg.1920w.jpg 1920w, assets/images/frontier-filling-station/frontier-filling-station-1.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1418,8 +1455,9 @@
          data-category="cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/ert/ert-3.jpg.webp" type="image/webp">
-<img src="assets/images/ert/ert-3.jpg" alt="ERT corner house at dusk: the white cubic volume with its concrete chimney and full-height glazing, a timber Townhouses sign wall uplit at the left and an SUV under the carport." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/ert/ert-3.jpg.640w.avif 640w, assets/images/ert/ert-3.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/ert/ert-3.jpg.640w.webp 640w, assets/images/ert/ert-3.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/ert/ert-3.jpg" alt="ERT corner house at dusk: the white cubic volume with its concrete chimney and full-height glazing, a timber Townhouses sign wall uplit at the left and an SUV under the carport." class="card-img" loading="lazy" decoding="async" width="2512" height="2560" srcset="assets/images/ert/ert-3.jpg.640w.jpg 640w, assets/images/ert/ert-3.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1448,7 +1486,7 @@
           <picture>
 <source srcset="assets/images/enda-whm/enda-whm-3.jpg.640w.avif 640w, assets/images/enda-whm/enda-whm-3.jpg.1280w.avif 1280w, assets/images/enda-whm/enda-whm-3.jpg.1920w.avif 1920w, assets/images/enda-whm/enda-whm-3.jpg.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
 <source srcset="assets/images/enda-whm/enda-whm-3.jpg.640w.webp 640w, assets/images/enda-whm/enda-whm-3.jpg.1280w.webp 1280w, assets/images/enda-whm/enda-whm-3.jpg.1920w.webp 1920w, assets/images/enda-whm/enda-whm-3.jpg.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
-<img src="assets/images/enda-whm/enda-whm-3.jpg" alt="Enda WHM banquette wall: the same elevation of backlit bamboo culms over the brick dado, leather bench seating, oak tables with condiment caddies and planted crates in the foreground." class="card-img" loading="lazy" decoding="async" srcset="assets/images/enda-whm/enda-whm-3.jpg.640w.jpg 640w, assets/images/enda-whm/enda-whm-3.jpg.1280w.jpg 1280w, assets/images/enda-whm/enda-whm-3.jpg.1920w.jpg 1920w, assets/images/enda-whm/enda-whm-3.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+<img src="assets/images/enda-whm/enda-whm-3.jpg" alt="Enda WHM banquette wall: the same elevation of backlit bamboo culms over the brick dado, leather bench seating, oak tables with condiment caddies and planted crates in the foreground." class="card-img" loading="lazy" decoding="async" width="2560" height="1408" srcset="assets/images/enda-whm/enda-whm-3.jpg.640w.jpg 640w, assets/images/enda-whm/enda-whm-3.jpg.1280w.jpg 1280w, assets/images/enda-whm/enda-whm-3.jpg.1920w.jpg 1920w, assets/images/enda-whm/enda-whm-3.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1475,8 +1513,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/empire-tower/EtJStmkW4AIP-3M.jpg.webp" type="image/webp">
-<img src="assets/images/empire-tower/EtJStmkW4AIP-3M.jpg" alt="Empire Tower - the master bedroom: a cream bed with dark satin cushions on a patterned rug under a tiered crystal chandelier, copper-lined panelling behind the headboard and full-height glass onto the balcony" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/empire-tower/EtJStmkW4AIP-3M.jpg.640w.avif 640w, assets/images/empire-tower/EtJStmkW4AIP-3M.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/empire-tower/EtJStmkW4AIP-3M.jpg.640w.webp 640w, assets/images/empire-tower/EtJStmkW4AIP-3M.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/empire-tower/EtJStmkW4AIP-3M.jpg" alt="Empire Tower - the master bedroom: a cream bed with dark satin cushions on a patterned rug under a tiered crystal chandelier, copper-lined panelling behind the headboard and full-height glass onto the balcony" class="card-img" loading="lazy" decoding="async" width="2048" height="1331" srcset="assets/images/empire-tower/EtJStmkW4AIP-3M.jpg.640w.jpg 640w, assets/images/empire-tower/EtJStmkW4AIP-3M.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1502,8 +1541,9 @@
          data-location="Accra, Ghana" 
          data-category="graphic-design motion-design">
         <div class="card-media-wrapper">
-          <video src="assets/videos/elo-tv/elo-tv-logo-16x9-v2.mp4" class="card-img" poster="assets/images/elo-tv/elo-tv-logo-frame.jpg" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/elo-tv/elo-tv-logo-frame.jpg" muted autoplay loop playsinline
                  preload="metadata" aria-label="ELO TV &mdash; the eight-second ident: a bloom of light opens the top bar of the slanted E, the three bars unfold onto a presenter in red, and the red tv chip resolves its letters">
+            <source src="assets/videos/elo-tv/elo-tv-logo-16x9-v2.webm" type="video/webm">
             <source src="assets/videos/elo-tv/elo-tv-logo-16x9-v2.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
@@ -1532,8 +1572,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/ela-b/ela-b-9.jpg.webp" type="image/webp">
-<img src="assets/images/ela-b/ela-b-9.jpg" alt="Ela B - Render of the kitchen from the entrance side: a full-height pale veneer partition with a dark door, the galley run beyond with black counters, and a glimpse of the living room and blue chair through the opening." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/ela-b/ela-b-9.jpg.640w.avif 640w, assets/images/ela-b/ela-b-9.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/ela-b/ela-b-9.jpg.640w.webp 640w, assets/images/ela-b/ela-b-9.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/ela-b/ela-b-9.jpg" alt="Ela B - Render of the kitchen from the entrance side: a full-height pale veneer partition with a dark door, the galley run beyond with black counters, and a glimpse of the living room and blue chair through the opening." class="card-img" loading="lazy" decoding="async" width="1400" height="933" srcset="assets/images/ela-b/ela-b-9.jpg.640w.jpg 640w, assets/images/ela-b/ela-b-9.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1560,8 +1601,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/el-dor/el-dor-12.jpg.webp" type="image/webp">
-<img src="assets/images/el-dor/el-dor-12.jpg" alt="El Dor - the dark hotel bedroom: a low bed against a curved black ribbed wall under cove light, magenta satin cushions and a cream throw on a white shag rug, ring-based lamps either side and a mirrored wardrobe beyond" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/el-dor/el-dor-12.jpg.640w.avif 640w, assets/images/el-dor/el-dor-12.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/el-dor/el-dor-12.jpg.640w.webp 640w, assets/images/el-dor/el-dor-12.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/el-dor/el-dor-12.jpg" alt="El Dor - the dark hotel bedroom: a low bed against a curved black ribbed wall under cove light, magenta satin cushions and a cream throw on a white shag rug, ring-based lamps either side and a mirrored wardrobe beyond" class="card-img" loading="lazy" decoding="async" width="2560" height="1441" srcset="assets/images/el-dor/el-dor-12.jpg.640w.jpg 640w, assets/images/el-dor/el-dor-12.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1588,8 +1630,9 @@
          data-category="architecture-planning interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/ehr/ehr-18.jpg.webp" type="image/webp">
-<img src="assets/images/ehr/ehr-18.jpg" alt="EHR - dusk garden of a dark timber-clad villa: lit stone steps climbing to a glowing pool beside a timber fence, the glazed living room lit beyond, a woman crossing to it on stepping stones" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/ehr/ehr-18.jpg.640w.avif 640w, assets/images/ehr/ehr-18.jpg.1280w.avif 1280w, assets/images/ehr/ehr-18.jpg.1920w.avif 1920w, assets/images/ehr/ehr-18.jpg.2400w.avif 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/ehr/ehr-18.jpg.640w.webp 640w, assets/images/ehr/ehr-18.jpg.1280w.webp 1280w, assets/images/ehr/ehr-18.jpg.1920w.webp 1920w, assets/images/ehr/ehr-18.jpg.2400w.webp 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/ehr/ehr-18.jpg" alt="EHR - dusk garden of a dark timber-clad villa: lit stone steps climbing to a glowing pool beside a timber fence, the glazed living room lit beyond, a woman crossing to it on stepping stones" class="card-img" loading="lazy" decoding="async" width="2400" height="1320" srcset="assets/images/ehr/ehr-18.jpg.640w.jpg 640w, assets/images/ehr/ehr-18.jpg.1280w.jpg 1280w, assets/images/ehr/ehr-18.jpg.1920w.jpg 1920w, assets/images/ehr/ehr-18.jpg.2400w.jpg 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1615,8 +1658,9 @@
          data-category="interior-design cgi architectural-visualization motion-design">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/dyv/dyv-dawn.jpg.webp" type="image/webp">
-<img src="assets/images/dyv/dyv-dawn.jpg" alt="DYV" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/dyv/dyv-dawn.jpg.640w.avif 640w, assets/images/dyv/dyv-dawn.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/dyv/dyv-dawn.jpg.640w.webp 640w, assets/images/dyv/dyv-dawn.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/dyv/dyv-dawn.jpg" alt="DYV" class="card-img" loading="lazy" decoding="async" width="2048" height="2560" srcset="assets/images/dyv/dyv-dawn.jpg.640w.jpg 640w, assets/images/dyv/dyv-dawn.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1642,9 +1686,10 @@
          data-location="Accra, Ghana" 
          data-category="cgi architectural-visualization studio-projects">
         <div class="card-media-wrapper">
-          <video src="assets/videos/d-e-t-a-i-l-s/details-film.mp4" class="card-img" poster="assets/images/d-e-t-a-i-l-s/details-film-title.jpg" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/d-e-t-a-i-l-s/details-film-title.jpg" muted autoplay loop playsinline
                  preload="metadata" aria-label="Details — a frame from the film: the word DETAILS in thin white capitals spaced across the shot, the model motorcycle in hard focus at the left and a run of candles going soft at the right">
-            <source src="assets/videos/d-e-t-a-i-l-s/details-film.mp4" type="video/mp4">
+            <source src="assets/videos/d-e-t-a-i-l-s/details-film-loop-720p.webm" type="video/webm">
+            <source src="assets/videos/d-e-t-a-i-l-s/details-film-loop-720p.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
         </div>
@@ -1672,8 +1717,9 @@
          data-category="graphic-design">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/dela-anyaa/dela-anyaa-8.jpg.webp" type="image/webp">
-<img src="assets/images/dela-anyaa/dela-anyaa-8.jpg" alt="Dela Anyaa - the chrome calligraphic mark on black" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/dela-anyaa/dela-anyaa-8.jpg.640w.avif 640w, assets/images/dela-anyaa/dela-anyaa-8.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/dela-anyaa/dela-anyaa-8.jpg.640w.webp 640w, assets/images/dela-anyaa/dela-anyaa-8.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/dela-anyaa/dela-anyaa-8.jpg" alt="Dela Anyaa - the chrome calligraphic mark on black" class="card-img" loading="lazy" decoding="async" width="2560" height="1810" srcset="assets/images/dela-anyaa/dela-anyaa-8.jpg.640w.jpg 640w, assets/images/dela-anyaa/dela-anyaa-8.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1700,8 +1746,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/csm/csm-1.jpg.webp" type="image/webp">
-<img src="assets/images/csm/csm-1.jpg" alt="CSM - the open office: workstation run and glass meeting table before an orange photo-collage wall" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/csm/csm-1.jpg.640w.avif 640w, assets/images/csm/csm-1.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/csm/csm-1.jpg.640w.webp 640w, assets/images/csm/csm-1.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/csm/csm-1.jpg" alt="CSM - the open office: workstation run and glass meeting table before an orange photo-collage wall" class="card-img" loading="lazy" decoding="async" width="1962" height="1701" srcset="assets/images/csm/csm-1.jpg.640w.jpg 640w, assets/images/csm/csm-1.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1728,8 +1775,9 @@
          data-category="interior-design industrial-design graphic-design cgi architectural-visualization art virtual-reality">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.webp" type="image/webp">
-<img src="assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg" alt="Enda at Accra Mall: low timber tables set against brown leather banquettes beneath a row of pink paper lanterns, backed by a red brick dado and a backlit bamboo screen carrying a silhouetted illustration" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.640w.avif 640w, assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.1280w.avif 1280w, assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.1920w.avif 1920w, assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.640w.webp 640w, assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.1280w.webp 1280w, assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.1920w.webp 1920w, assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg" alt="Enda at Accra Mall: low timber tables set against brown leather banquettes beneath a row of pink paper lanterns, backed by a red brick dado and a backlit bamboo screen carrying a silhouetted illustration" class="card-img" loading="lazy" decoding="async" width="2560" height="2048" srcset="assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.640w.jpg 640w, assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.1280w.jpg 1280w, assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.1920w.jpg 1920w, assets/images/enda-accra-mall/enda-accra-mall-1-desktop.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1755,9 +1803,10 @@
          data-location="Nigeria" 
          data-category="motion-design 3d-animation cgi">
         <div class="card-media-wrapper">
-          <video src="assets/videos/ceeander/ceeander-motion.mp4" class="card-img" poster="assets/images/ceeander/ceeander-cover.jpg" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/ceeander/ceeander-cover.jpg" muted autoplay loop playsinline
                  preload="metadata" aria-label="Ceeander Ident — the ident animation itself: the masked-figure storyboard that runs through neon-lit eyes and a red streak of light to the Ceeander Entertainment logo resolve">
-            <source src="assets/videos/ceeander/ceeander-motion.mp4" type="video/mp4">
+            <source src="assets/videos/ceeander/ceeander-motion-loop-720p.webm" type="video/webm">
+            <source src="assets/videos/ceeander/ceeander-motion-loop-720p.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
         </div>
@@ -1783,9 +1832,9 @@
          data-client="RDVS Studios" 
          data-category="studio-projects 3d-animation">
         <div class="card-media-wrapper">
-          <video src="assets/videos/caustics-rnd/caustics-rnd-film.mp4" class="card-img" poster="assets/images/caustics-rnd/caustics-rnd-film-frame.jpg" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/caustics-rnd/caustics-rnd-film-frame.jpg" muted autoplay loop playsinline
                  preload="metadata" aria-label="Caustics RnD — a frame from the film: caustic light rippling through the water and across the pale floor of a pool, with palm shadows thrown over the white wall and the loungers at the water&rsquo;s edge">
-            <source src="assets/videos/caustics-rnd/caustics-rnd-film.mp4" type="video/mp4">
+            <source src="assets/videos/caustics-rnd/caustics-rnd-film-loop-720p.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
         </div>
@@ -1813,8 +1862,9 @@
          data-category="interior-design cgi graphic-design architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/brownies-place/brownies-place-12.jpg.webp" type="image/webp">
-<img src="assets/images/brownies-place/brownies-place-12.jpg" alt="Brownie&rsquo;s Place - detail render of three tall ceramic bottles, two cream and one teal blue, grouped on a low sideboard with a timber drawer and grey body, a window of soft-focus green leaves behind them and a palm frond and dark chair edge in the foreground." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/brownies-place/brownies-place-12.jpg.640w.avif 640w, assets/images/brownies-place/brownies-place-12.jpg.1280w.avif 1280w, assets/images/brownies-place/brownies-place-12.jpg.1920w.avif 1920w, assets/images/brownies-place/brownies-place-12.jpg.2400w.avif 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/brownies-place/brownies-place-12.jpg.640w.webp 640w, assets/images/brownies-place/brownies-place-12.jpg.1280w.webp 1280w, assets/images/brownies-place/brownies-place-12.jpg.1920w.webp 1920w, assets/images/brownies-place/brownies-place-12.jpg.2400w.webp 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/brownies-place/brownies-place-12.jpg" alt="Brownie&rsquo;s Place - detail render of three tall ceramic bottles, two cream and one teal blue, grouped on a low sideboard with a timber drawer and grey body, a window of soft-focus green leaves behind them and a palm frond and dark chair edge in the foreground." class="card-img" loading="lazy" decoding="async" width="2400" height="1440" srcset="assets/images/brownies-place/brownies-place-12.jpg.640w.jpg 640w, assets/images/brownies-place/brownies-place-12.jpg.1280w.jpg 1280w, assets/images/brownies-place/brownies-place-12.jpg.1920w.jpg 1920w, assets/images/brownies-place/brownies-place-12.jpg.2400w.jpg 2400w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1841,8 +1891,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/bfa/bfa-6.jpg.webp" type="image/webp">
-<img src="assets/images/bfa/bfa-6.jpg" alt="BFA - the sitting corner: a wall-mounted screen over a pink-and-white two-tone wall, a low pink table with remotes on a white shag rug, a cream armchair and tripod lamp to the right and a plant in the foreground" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/bfa/bfa-6.jpg.640w.avif 640w, assets/images/bfa/bfa-6.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/bfa/bfa-6.jpg.640w.webp 640w, assets/images/bfa/bfa-6.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/bfa/bfa-6.jpg" alt="BFA - the sitting corner: a wall-mounted screen over a pink-and-white two-tone wall, a low pink table with remotes on a white shag rug, a cream armchair and tripod lamp to the right and a plant in the foreground" class="card-img" loading="lazy" decoding="async" width="2400" height="1440" srcset="assets/images/bfa/bfa-6.jpg.640w.jpg 640w, assets/images/bfa/bfa-6.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1869,8 +1920,9 @@
          data-category="cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/baobab-hotel-exteriors/618151819_18415893631143823_4928026731099591493_n.jpg.webp" type="image/webp">
-<img src="assets/images/baobab-hotel-exteriors/618151819_18415893631143823_4928026731099591493_n.jpg" alt="Baobab Hotel - Exteriors" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/baobab-hotel-exteriors/618151819_18415893631143823_4928026731099591493_n.jpg.640w.avif 640w, assets/images/baobab-hotel-exteriors/618151819_18415893631143823_4928026731099591493_n.jpg.1080w.avif 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/baobab-hotel-exteriors/618151819_18415893631143823_4928026731099591493_n.jpg.640w.webp 640w, assets/images/baobab-hotel-exteriors/618151819_18415893631143823_4928026731099591493_n.jpg.1080w.webp 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/baobab-hotel-exteriors/618151819_18415893631143823_4928026731099591493_n.jpg" alt="Baobab Hotel - Exteriors" class="card-img" loading="lazy" decoding="async" width="1080" height="1350" srcset="assets/images/baobab-hotel-exteriors/618151819_18415893631143823_4928026731099591493_n.jpg.640w.jpg 640w, assets/images/baobab-hotel-exteriors/618151819_18415893631143823_4928026731099591493_n.jpg.1080w.jpg 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1901,8 +1953,9 @@
          data-category="interior-design architectural-visualization graphic-design industrial-design turnkey-build">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/afg/afg-17.jpg.webp" type="image/webp">
-<img src="assets/images/afg/afg-17.jpg" alt="AFG Offices" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/afg/afg-17.jpg.640w.avif 640w, assets/images/afg/afg-17.jpg.1280w.avif 1280w, assets/images/afg/afg-17.jpg.1600w.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/afg/afg-17.jpg.640w.webp 640w, assets/images/afg/afg-17.jpg.1280w.webp 1280w, assets/images/afg/afg-17.jpg.1600w.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/afg/afg-17.jpg" alt="AFG Offices" class="card-img" loading="lazy" decoding="async" width="1600" height="1067" srcset="assets/images/afg/afg-17.jpg.640w.jpg 640w, assets/images/afg/afg-17.jpg.1280w.jpg 1280w, assets/images/afg/afg-17.jpg.1600w.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1929,8 +1982,9 @@
          data-category="graphic-design web-design">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/aelius/aelius-brand.jpg.webp" type="image/webp">
-<img src="assets/images/aelius/aelius-brand.jpg" alt="Aelius Consult Brand System" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/aelius/aelius-brand.jpg.640w.avif 640w, assets/images/aelius/aelius-brand.jpg.1280w.avif 1280w, assets/images/aelius/aelius-brand.jpg.1600w.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/aelius/aelius-brand.jpg.640w.webp 640w, assets/images/aelius/aelius-brand.jpg.1280w.webp 1280w, assets/images/aelius/aelius-brand.jpg.1600w.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/aelius/aelius-brand.jpg" alt="Aelius Consult Brand System" class="card-img" loading="lazy" decoding="async" width="1600" height="2000" srcset="assets/images/aelius/aelius-brand.jpg.640w.jpg 640w, assets/images/aelius/aelius-brand.jpg.1280w.jpg 1280w, assets/images/aelius/aelius-brand.jpg.1600w.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -1960,8 +2014,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.webp" type="image/webp">
-<img src="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png" alt="Visualization of a glass-fronted meeting room: mesh task chairs around a table, a red and orange geometric brand graphic with chevrons on the rear wall, and a full-height glazed partition reflecting the daylight from the window wall beyond." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.640w.avif 640w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1280w.avif 1280w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1920w.avif 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.640w.webp 640w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1280w.webp 1280w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1920w.webp 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png" alt="Visualization of a glass-fronted meeting room: mesh task chairs around a table, a red and orange geometric brand graphic with chevrons on the rear wall, and a full-height glazed partition reflecting the daylight from the window wall beyond." class="card-img" loading="lazy" decoding="async" width="1920" height="1152">
           </picture>
         </div>
         <div class="card-meta">
@@ -1988,8 +2043,9 @@
          data-category="interior-design cgi architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/abl-reception/abl-reception-1.jpg.webp" type="image/webp">
-<img src="assets/images/abl-reception/abl-reception-1.jpg" alt="ABL Reception" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/abl-reception/abl-reception-1.jpg.640w.avif 640w, assets/images/abl-reception/abl-reception-1.jpg.1280w.avif 1280w, assets/images/abl-reception/abl-reception-1.jpg.1920w.avif 1920w, assets/images/abl-reception/abl-reception-1.jpg.2000w.avif 2000w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/abl-reception/abl-reception-1.jpg.640w.webp 640w, assets/images/abl-reception/abl-reception-1.jpg.1280w.webp 1280w, assets/images/abl-reception/abl-reception-1.jpg.1920w.webp 1920w, assets/images/abl-reception/abl-reception-1.jpg.2000w.webp 2000w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/abl-reception/abl-reception-1.jpg" alt="ABL Reception" class="card-img" loading="lazy" decoding="async" width="2000" height="1311" srcset="assets/images/abl-reception/abl-reception-1.jpg.640w.jpg 640w, assets/images/abl-reception/abl-reception-1.jpg.1280w.jpg 1280w, assets/images/abl-reception/abl-reception-1.jpg.1920w.jpg 1920w, assets/images/abl-reception/abl-reception-1.jpg.2000w.jpg 2000w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2016,8 +2072,9 @@
          data-category="interior-design graphic-design turnkey-build">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/5aap/5aap-1.jpg.webp" type="image/webp">
-<img src="assets/images/5aap/5aap-1.jpg" alt="5AAP" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/5aap/5aap-1.jpg.640w.avif 640w, assets/images/5aap/5aap-1.jpg.1280w.avif 1280w, assets/images/5aap/5aap-1.jpg.1920w.avif 1920w, assets/images/5aap/5aap-1.jpg.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/5aap/5aap-1.jpg.640w.webp 640w, assets/images/5aap/5aap-1.jpg.1280w.webp 1280w, assets/images/5aap/5aap-1.jpg.1920w.webp 1920w, assets/images/5aap/5aap-1.jpg.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/5aap/5aap-1.jpg" alt="5AAP" class="card-img" loading="lazy" decoding="async" width="2560" height="1920" srcset="assets/images/5aap/5aap-1.jpg.640w.jpg 640w, assets/images/5aap/5aap-1.jpg.1280w.jpg 1280w, assets/images/5aap/5aap-1.jpg.1920w.jpg 1920w, assets/images/5aap/5aap-1.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2044,8 +2101,9 @@
          data-category="architecture-planning interior-design 3d-animation cgi virtual-reality">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/barham/barham-residence.jpg.webp" type="image/webp">
-<img src="assets/images/barham/barham-residence.jpg" alt="41 Barham" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/barham/barham-residence.jpg.640w.avif 640w, assets/images/barham/barham-residence.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/barham/barham-residence.jpg.640w.webp 640w, assets/images/barham/barham-residence.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/barham/barham-residence.jpg" alt="41 Barham" class="card-img" loading="lazy" decoding="async" width="1600" height="2000" srcset="assets/images/barham/barham-residence.jpg.640w.jpg 640w, assets/images/barham/barham-residence.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2072,8 +2130,9 @@
          data-category="interior-design turnkey-build graphic-design architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/3aap/3aap-3.jpg.webp" type="image/webp">
-<img src="assets/images/3aap/3aap-3.jpg" alt="3AAP - the side passage between the building and the stone boundary wall, black doors and louvres banded with yellow and grey" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/3aap/3aap-3.jpg.640w.avif 640w, assets/images/3aap/3aap-3.jpg.809w.avif 809w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/3aap/3aap-3.jpg.640w.webp 640w, assets/images/3aap/3aap-3.jpg.809w.webp 809w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/3aap/3aap-3.jpg" alt="3AAP - the side passage between the building and the stone boundary wall, black doors and louvres banded with yellow and grey" class="card-img" loading="lazy" decoding="async" width="809" height="1011" srcset="assets/images/3aap/3aap-3.jpg.640w.jpg 640w, assets/images/3aap/3aap-3.jpg.809w.jpg 809w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2129,8 +2188,9 @@
          data-category="cgi 3d-animation architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/1981/1981-6.jpg.webp" type="image/webp">
-<img src="assets/images/1981/1981-6.jpg" alt="1981 - the retail shop read down its centre axis, bench on the carpet runner and the lit brand panel at the head of the room" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/1981/1981-6.jpg.640w.avif 640w, assets/images/1981/1981-6.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/1981/1981-6.jpg.640w.webp 640w, assets/images/1981/1981-6.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/1981/1981-6.jpg" alt="1981 - the retail shop read down its centre axis, bench on the carpet runner and the lit brand panel at the head of the room" class="card-img" loading="lazy" decoding="async" width="2560" height="1302" srcset="assets/images/1981/1981-6.jpg.640w.jpg 640w, assets/images/1981/1981-6.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2157,8 +2217,9 @@
          data-category="interior-design cgi">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/1957/1957-thumb.jpg.webp" type="image/webp">
-<img src="assets/images/1957/1957-thumb.jpg" alt="1957 Apartments and Retail Living Room Interior" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/1957/1957-thumb.jpg.640w.avif 640w, assets/images/1957/1957-thumb.jpg.1024w.avif 1024w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/1957/1957-thumb.jpg.640w.webp 640w, assets/images/1957/1957-thumb.jpg.1024w.webp 1024w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/1957/1957-thumb.jpg" alt="1957 Apartments and Retail Living Room Interior" class="card-img" loading="lazy" decoding="async" width="1024" height="1024" srcset="assets/images/1957/1957-thumb.jpg.640w.jpg 640w, assets/images/1957/1957-thumb.jpg.1024w.jpg 1024w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2185,8 +2246,9 @@
          data-category="interior-design architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/a-a/G09Bw1sWAAATy5h.jpg.webp" type="image/webp">
-<img src="assets/images/a-a/G09Bw1sWAAATy5h.jpg" alt="A-A - Master bathroom and walk-in closet remodeling in Volta Region" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/a-a/G09Bw1sWAAATy5h.jpg.640w.avif 640w, assets/images/a-a/G09Bw1sWAAATy5h.jpg.1280w.avif 1280w, assets/images/a-a/G09Bw1sWAAATy5h.jpg.1638w.avif 1638w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/a-a/G09Bw1sWAAATy5h.jpg.640w.webp 640w, assets/images/a-a/G09Bw1sWAAATy5h.jpg.1280w.webp 1280w, assets/images/a-a/G09Bw1sWAAATy5h.jpg.1638w.webp 1638w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/a-a/G09Bw1sWAAATy5h.jpg" alt="A-A - Master bathroom and walk-in closet remodeling in Volta Region" class="card-img" loading="lazy" decoding="async" width="1638" height="2048" srcset="assets/images/a-a/G09Bw1sWAAATy5h.jpg.640w.jpg 640w, assets/images/a-a/G09Bw1sWAAATy5h.jpg.1280w.jpg 1280w, assets/images/a-a/G09Bw1sWAAATy5h.jpg.1638w.jpg 1638w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2212,9 +2274,10 @@
          data-location="Accra, Ghana" 
          data-category="architectural-visualization">
         <div class="card-media-wrapper">
-          <video src="assets/videos/ackon-desk/ackon-desk-film.mp4" class="card-img" poster="assets/images/ackon-desk/GUD2uA9WoAAj5rO.jpg" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/ackon-desk/GUD2uA9WoAAj5rO.jpg" muted autoplay loop playsinline
                  preload="metadata" aria-label="Ackon Desk — the walkthrough film of the rendered desk">
-            <source src="assets/videos/ackon-desk/ackon-desk-film.mp4" type="video/mp4">
+            <source src="assets/videos/ackon-desk/ackon-desk-film-loop-720p.webm" type="video/webm">
+            <source src="assets/videos/ackon-desk/ackon-desk-film-loop-720p.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
         </div>
@@ -2241,8 +2304,9 @@
          data-location="Accra, Ghana" 
          data-category="architectural-visualization 3d-animation">
         <div class="card-media-wrapper">
-          <video src="assets/videos/ahero/ahero-film.mp4" class="card-img" poster="assets/images/ahero/F9WX-jyXcAApIqO.jpg" muted autoplay loop playsinline preload="metadata" aria-label="Ahero - the film RDVS Studios cut for the FK Living mirror collection: sculptural mirrors with undulating timber frames in styled interiors">
-            <source src="assets/videos/ahero/ahero-film.mp4" type="video/mp4">
+          <video class="card-img" poster="assets/images/ahero/F9WX-jyXcAApIqO.jpg" muted autoplay loop playsinline preload="metadata" aria-label="Ahero - the film RDVS Studios cut for the FK Living mirror collection: sculptural mirrors with undulating timber frames in styled interiors">
+            <source src="assets/videos/ahero/ahero-film-loop-720p.webm" type="video/webm">
+            <source src="assets/videos/ahero/ahero-film-loop-720p.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
         </div>
@@ -2270,8 +2334,9 @@
          data-category="interior-design architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/avalon/GuZ9BhbW8AAjMjv.jpg.webp" type="image/webp">
-<img src="assets/images/avalon/GuZ9BhbW8AAjMjv.jpg" alt="Avalon - the dining corner at dusk: a glass-topped table with mixed grey and cream chairs before a blue-to-orange gradient wall panel, blossom in a vase on the table, a disc pendant above and a glass side table with a bowl in the foreground" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/avalon/GuZ9BhbW8AAjMjv.jpg.640w.avif 640w, assets/images/avalon/GuZ9BhbW8AAjMjv.jpg.1249w.avif 1249w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/avalon/GuZ9BhbW8AAjMjv.jpg.640w.webp 640w, assets/images/avalon/GuZ9BhbW8AAjMjv.jpg.1249w.webp 1249w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/avalon/GuZ9BhbW8AAjMjv.jpg" alt="Avalon - the dining corner at dusk: a glass-topped table with mixed grey and cream chairs before a blue-to-orange gradient wall panel, blossom in a vase on the table, a disc pendant above and a glass side table with a bowl in the foreground" class="card-img" loading="lazy" decoding="async" width="1249" height="1252" srcset="assets/images/avalon/GuZ9BhbW8AAjMjv.jpg.640w.jpg 640w, assets/images/avalon/GuZ9BhbW8AAjMjv.jpg.1249w.jpg 1249w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2298,8 +2363,9 @@
          data-category="architecture-planning architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/giffard-park/EiLEUZFWsAIF0yi.jpg.webp" type="image/webp">
-<img src="assets/images/giffard-park/EiLEUZFWsAIF0yi.jpg" alt="Giffard Park - Contemporary townhouse development along Giffard Road, Accra" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/giffard-park/EiLEUZFWsAIF0yi.jpg.640w.avif 640w, assets/images/giffard-park/EiLEUZFWsAIF0yi.jpg.1024w.avif 1024w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/giffard-park/EiLEUZFWsAIF0yi.jpg.640w.webp 640w, assets/images/giffard-park/EiLEUZFWsAIF0yi.jpg.1024w.webp 1024w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/giffard-park/EiLEUZFWsAIF0yi.jpg" alt="Giffard Park - Contemporary townhouse development along Giffard Road, Accra" class="card-img" loading="lazy" decoding="async" width="1024" height="556" srcset="assets/images/giffard-park/EiLEUZFWsAIF0yi.jpg.640w.jpg 640w, assets/images/giffard-park/EiLEUZFWsAIF0yi.jpg.1024w.jpg 1024w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2326,8 +2392,9 @@
          data-category="architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/hola/F1kFHsaX0AAGtWn.jpg.webp" type="image/webp">
-<img src="assets/images/hola/F1kFHsaX0AAGtWn.jpg" alt="Hola - the oak nightstand seen from above beside the grey sofa, its colour-wheel panel and black lamp on top and a shelf of design books below" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/hola/F1kFHsaX0AAGtWn.jpg.640w.avif 640w, assets/images/hola/F1kFHsaX0AAGtWn.jpg.1280w.avif 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/hola/F1kFHsaX0AAGtWn.jpg.640w.webp 640w, assets/images/hola/F1kFHsaX0AAGtWn.jpg.1280w.webp 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/hola/F1kFHsaX0AAGtWn.jpg" alt="Hola - the oak nightstand seen from above beside the grey sofa, its colour-wheel panel and black lamp on top and a shelf of design books below" class="card-img" loading="lazy" decoding="async" width="2048" height="2048" srcset="assets/images/hola/F1kFHsaX0AAGtWn.jpg.640w.jpg 640w, assets/images/hola/F1kFHsaX0AAGtWn.jpg.1280w.jpg 1280w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2354,8 +2421,9 @@
          data-category="interior-design architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/margin/margin-bank.jpg.webp" type="image/webp">
-<img src="assets/images/margin/margin-bank.jpg" alt="Margin - office corridor on a checkered carpet of blue, grey and white tiles, with a curved ribbed-timber planter of green shrubs beside a full-height glass partition wall" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/margin/margin-bank.jpg.640w.avif 640w, assets/images/margin/margin-bank.jpg.1280w.avif 1280w, assets/images/margin/margin-bank.jpg.1600w.avif 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/margin/margin-bank.jpg.640w.webp 640w, assets/images/margin/margin-bank.jpg.1280w.webp 1280w, assets/images/margin/margin-bank.jpg.1600w.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/margin/margin-bank.jpg" alt="Margin - office corridor on a checkered carpet of blue, grey and white tiles, with a curved ribbed-timber planter of green shrubs beside a full-height glass partition wall" class="card-img" loading="lazy" decoding="async" width="1600" height="2000" srcset="assets/images/margin/margin-bank.jpg.640w.jpg 640w, assets/images/margin/margin-bank.jpg.1280w.jpg 1280w, assets/images/margin/margin-bank.jpg.1600w.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2413,7 +2481,7 @@
           <picture>
 <source srcset="assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.640w.avif 640w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.1280w.avif 1280w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.1920w.avif 1920w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.2048w.avif 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
 <source srcset="assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.640w.webp 640w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.1280w.webp 1280w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.1920w.webp 1920w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.2048w.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
-<img src="assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg" alt="The Fitzgerald - Boutique event sanctuary and meeting lounge in East Cantonments" class="card-img" loading="lazy" decoding="async" srcset="assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.640w.jpg 640w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.1280w.jpg 1280w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.1920w.jpg 1920w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+<img src="assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg" alt="The Fitzgerald - Boutique event sanctuary and meeting lounge in East Cantonments" class="card-img" loading="lazy" decoding="async" width="2048" height="1152" srcset="assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.640w.jpg 640w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.1280w.jpg 1280w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.1920w.jpg 1920w, assets/images/the-fitzgerald/Eud0gaBUYAABir9.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2440,8 +2508,9 @@
          data-category="interior-design architectural-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/ttd/GBzvEEhXsAAX3ll.jpg.webp" type="image/webp">
-<img src="assets/images/ttd/GBzvEEhXsAAX3ll.jpg" alt="TTD - D - TWO residential interior architecture in East Legon Hills" class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/ttd/GBzvEEhXsAAX3ll.jpg.640w.avif 640w, assets/images/ttd/GBzvEEhXsAAX3ll.jpg.1080w.avif 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/ttd/GBzvEEhXsAAX3ll.jpg.640w.webp 640w, assets/images/ttd/GBzvEEhXsAAX3ll.jpg.1080w.webp 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/ttd/GBzvEEhXsAAX3ll.jpg" alt="TTD - D - TWO residential interior architecture in East Legon Hills" class="card-img" loading="lazy" decoding="async" width="1080" height="608" srcset="assets/images/ttd/GBzvEEhXsAAX3ll.jpg.640w.jpg 640w, assets/images/ttd/GBzvEEhXsAAX3ll.jpg.1080w.jpg 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2469,7 +2538,7 @@
           <picture>
 <source srcset="assets/images/mig/mig-1h-1.jpg.640w.avif 640w, assets/images/mig/mig-1h-1.jpg.1123w.avif 1123w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
 <source srcset="assets/images/mig/mig-1h-1.jpg.640w.webp 640w, assets/images/mig/mig-1h-1.jpg.1123w.webp 1123w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
-<img src="assets/images/mig/mig-1h-1.jpg" alt="1H as a tall run in a dark-stained finish: open bays and closed volumes around a curved screen, styled with books and pale vases on black." class="card-img" loading="lazy" decoding="async" srcset="assets/images/mig/mig-1h-1.jpg.640w.jpg 640w, assets/images/mig/mig-1h-1.jpg.1123w.jpg 1123w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+<img src="assets/images/mig/mig-1h-1.jpg" alt="1H as a tall run in a dark-stained finish: open bays and closed volumes around a curved screen, styled with books and pale vases on black." class="card-img" loading="lazy" decoding="async" width="1123" height="1077" srcset="assets/images/mig/mig-1h-1.jpg.640w.jpg 640w, assets/images/mig/mig-1h-1.jpg.1123w.jpg 1123w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2495,8 +2564,9 @@
          data-category="industrial-design product-visualization studio-projects">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/mig/mig-hg-desk-1.jpg.webp" type="image/webp">
-<img src="assets/images/mig/mig-hg-desk-1.jpg" alt="Black-stained desk with trestle legs in a studio, the MIG mark printed on the returned edge of the top." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/mig/mig-hg-desk-1.jpg.640w.avif 640w, assets/images/mig/mig-hg-desk-1.jpg.1280w.avif 1280w, assets/images/mig/mig-hg-desk-1.jpg.1920w.avif 1920w, assets/images/mig/mig-hg-desk-1.jpg.2048w.avif 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/mig/mig-hg-desk-1.jpg.640w.webp 640w, assets/images/mig/mig-hg-desk-1.jpg.1280w.webp 1280w, assets/images/mig/mig-hg-desk-1.jpg.1920w.webp 1920w, assets/images/mig/mig-hg-desk-1.jpg.2048w.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/mig/mig-hg-desk-1.jpg" alt="Black-stained desk with trestle legs in a studio, the MIG mark printed on the returned edge of the top." class="card-img" loading="lazy" decoding="async" width="2048" height="1152" srcset="assets/images/mig/mig-hg-desk-1.jpg.640w.jpg 640w, assets/images/mig/mig-hg-desk-1.jpg.1280w.jpg 1280w, assets/images/mig/mig-hg-desk-1.jpg.1920w.jpg 1920w, assets/images/mig/mig-hg-desk-1.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2521,9 +2591,10 @@
          data-client="RDVS Studios" 
          data-category="industrial-design product-visualization studio-projects">
         <div class="card-media-wrapper">
-          <video src="assets/videos/line-e-float-i/line-e-float-i-film.mp4" class="card-img" poster="assets/images/mig/mig-line-e-float-i-6.jpg" muted autoplay loop playsinline
+          <video class="card-img" poster="assets/images/mig/mig-line-e-float-i-6.jpg" muted autoplay loop playsinline
                  preload="metadata" aria-label="LINE E FLOAT I &mdash; the film: the white set in a living-and-dining room, opening on the console and pulling back to the whole wall.">
-            <source src="assets/videos/line-e-float-i/line-e-float-i-film.mp4" type="video/mp4">
+            <source src="assets/videos/line-e-float-i/line-e-float-i-film-loop-720p.webm" type="video/webm">
+            <source src="assets/videos/line-e-float-i/line-e-float-i-film-loop-720p.mp4" type="video/mp4">
             Your browser does not support the embedded film.
           </video>
         </div>
@@ -2550,8 +2621,9 @@
          data-category="industrial-design product-visualization">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/mig/mig-mound-1.jpg.webp" type="image/webp">
-<img src="assets/images/mig/mig-mound-1.jpg" alt="Labelled MOUND plate: a shallow grey tray carrying fruit and a wristwatch." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/mig/mig-mound-1.jpg.640w.avif 640w, assets/images/mig/mig-mound-1.jpg.1280w.avif 1280w, assets/images/mig/mig-mound-1.jpg.1920w.avif 1920w, assets/images/mig/mig-mound-1.jpg.2560w.avif 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/mig/mig-mound-1.jpg.640w.webp 640w, assets/images/mig/mig-mound-1.jpg.1280w.webp 1280w, assets/images/mig/mig-mound-1.jpg.1920w.webp 1920w, assets/images/mig/mig-mound-1.jpg.2560w.webp 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/mig/mig-mound-1.jpg" alt="Labelled MOUND plate: a shallow grey tray carrying fruit and a wristwatch." class="card-img" loading="lazy" decoding="async" width="2560" height="1440" srcset="assets/images/mig/mig-mound-1.jpg.640w.jpg 640w, assets/images/mig/mig-mound-1.jpg.1280w.jpg 1280w, assets/images/mig/mig-mound-1.jpg.1920w.jpg 1920w, assets/images/mig/mig-mound-1.jpg.2560w.jpg 2560w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2577,8 +2649,9 @@
          data-category="industrial-design product-visualization studio-projects">
         <div class="card-media-wrapper">
           <picture>
-<source srcset="assets/images/mig/mig-s-age-1.jpg.webp" type="image/webp">
-<img src="assets/images/mig/mig-s-age-1.jpg" alt="Labelled S-AGE plate: a curved white reception desk with two screens and a vase of greenery." class="card-img" loading="lazy" decoding="async">
+<source srcset="assets/images/mig/mig-s-age-1.jpg.640w.avif 640w, assets/images/mig/mig-s-age-1.jpg.1280w.avif 1280w, assets/images/mig/mig-s-age-1.jpg.1920w.avif 1920w, assets/images/mig/mig-s-age-1.jpg.2048w.avif 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/mig/mig-s-age-1.jpg.640w.webp 640w, assets/images/mig/mig-s-age-1.jpg.1280w.webp 1280w, assets/images/mig/mig-s-age-1.jpg.1920w.webp 1920w, assets/images/mig/mig-s-age-1.jpg.2048w.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/mig/mig-s-age-1.jpg" alt="Labelled S-AGE plate: a curved white reception desk with two screens and a vase of greenery." class="card-img" loading="lazy" decoding="async" width="2048" height="1152" srcset="assets/images/mig/mig-s-age-1.jpg.640w.jpg 640w, assets/images/mig/mig-s-age-1.jpg.1280w.jpg 1280w, assets/images/mig/mig-s-age-1.jpg.1920w.jpg 1920w, assets/images/mig/mig-s-age-1.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">
@@ -2606,7 +2679,7 @@
           <picture>
 <source srcset="assets/images/mig/mig-sp001-1.jpg.640w.avif 640w, assets/images/mig/mig-sp001-1.jpg.1280w.avif 1280w, assets/images/mig/mig-sp001-1.jpg.1920w.avif 1920w, assets/images/mig/mig-sp001-1.jpg.2048w.avif 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
 <source srcset="assets/images/mig/mig-sp001-1.jpg.640w.webp 640w, assets/images/mig/mig-sp001-1.jpg.1280w.webp 1280w, assets/images/mig/mig-sp001-1.jpg.1920w.webp 1920w, assets/images/mig/mig-sp001-1.jpg.2048w.webp 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
-<img src="assets/images/mig/mig-sp001-1.jpg" alt="Labelled SP001 plate: the sleeping pod lit from above on black." class="card-img" loading="lazy" decoding="async" srcset="assets/images/mig/mig-sp001-1.jpg.640w.jpg 640w, assets/images/mig/mig-sp001-1.jpg.1280w.jpg 1280w, assets/images/mig/mig-sp001-1.jpg.1920w.jpg 1920w, assets/images/mig/mig-sp001-1.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+<img src="assets/images/mig/mig-sp001-1.jpg" alt="Labelled SP001 plate: the sleeping pod lit from above on black." class="card-img" loading="lazy" decoding="async" width="2048" height="1152" srcset="assets/images/mig/mig-sp001-1.jpg.640w.jpg 640w, assets/images/mig/mig-sp001-1.jpg.1280w.jpg 1280w, assets/images/mig/mig-sp001-1.jpg.1920w.jpg 1920w, assets/images/mig/mig-sp001-1.jpg.2048w.jpg 2048w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
           </picture>
         </div>
         <div class="card-meta">

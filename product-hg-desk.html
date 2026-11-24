@@ -78,11 +78,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -130,7 +131,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -140,8 +141,9 @@
 
     <div class="project-hero-media hero-fit-wide" style="aspect-ratio: 2048/1152;">
       <picture>
-<source srcset="assets/images/mig/mig-hg-desk-1.jpg.webp" type="image/webp">
-<img width="2048" height="1152" src="assets/images/mig/mig-hg-desk-1.jpg" alt="Black-stained desk with trestle legs in a studio, the MIG mark printed on the returned edge of the top." class="project-hero-img">
+<source srcset="assets/images/mig/mig-hg-desk-1.jpg.640w.avif 640w, assets/images/mig/mig-hg-desk-1.jpg.1280w.avif 1280w, assets/images/mig/mig-hg-desk-1.jpg.1920w.avif 1920w, assets/images/mig/mig-hg-desk-1.jpg.2048w.avif 2048w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/mig/mig-hg-desk-1.jpg.640w.webp 640w, assets/images/mig/mig-hg-desk-1.jpg.1280w.webp 1280w, assets/images/mig/mig-hg-desk-1.jpg.1920w.webp 1920w, assets/images/mig/mig-hg-desk-1.jpg.2048w.webp 2048w" sizes="100vw" type="image/webp">
+<img width="2048" height="1152" src="assets/images/mig/mig-hg-desk-1.jpg" alt="Black-stained desk with trestle legs in a studio, the MIG mark printed on the returned edge of the top." class="project-hero-img" srcset="assets/images/mig/mig-hg-desk-1.jpg.640w.jpg 640w, assets/images/mig/mig-hg-desk-1.jpg.1280w.jpg 1280w, assets/images/mig/mig-hg-desk-1.jpg.1920w.jpg 1920w, assets/images/mig/mig-hg-desk-1.jpg.2048w.jpg 2048w" sizes="100vw">
       </picture>
     </div>
 
@@ -198,8 +200,9 @@
     <section class="project-gallery-grid" aria-label="Product plates and films">
       <div class="gallery-item gallery-item-full">
         <picture>
-<source srcset="assets/images/mig/mig-hg-desk-1.jpg.webp" type="image/webp">
-<img width="2048" height="1152" src="assets/images/mig/mig-hg-desk-1.jpg" alt="Black-stained desk with trestle legs in a studio, the MIG mark printed on the returned edge of the top." class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/mig/mig-hg-desk-1.jpg.640w.avif 640w, assets/images/mig/mig-hg-desk-1.jpg.1280w.avif 1280w, assets/images/mig/mig-hg-desk-1.jpg.1920w.avif 1920w, assets/images/mig/mig-hg-desk-1.jpg.2048w.avif 2048w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/mig/mig-hg-desk-1.jpg.640w.webp 640w, assets/images/mig/mig-hg-desk-1.jpg.1280w.webp 1280w, assets/images/mig/mig-hg-desk-1.jpg.1920w.webp 1920w, assets/images/mig/mig-hg-desk-1.jpg.2048w.webp 2048w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="2048" height="1152" src="assets/images/mig/mig-hg-desk-1.jpg" alt="Black-stained desk with trestle legs in a studio, the MIG mark printed on the returned edge of the top." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/mig/mig-hg-desk-1.jpg.640w.jpg 640w, assets/images/mig/mig-hg-desk-1.jpg.1280w.jpg 1280w, assets/images/mig/mig-hg-desk-1.jpg.1920w.jpg 1920w, assets/images/mig/mig-hg-desk-1.jpg.2048w.jpg 2048w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
@@ -221,11 +224,11 @@
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="product-sp001.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/product-sp001.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="product-sp001.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/product-sp001.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="product-sp001.html" class="project-nav-link">&larr; Previous: SP001</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="product-line-e-float-i.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/product-line-e-float-i.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="product-line-e-float-i.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/product-line-e-float-i.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="product-line-e-float-i.html" class="project-nav-link">Next: LINE E FLOAT I &rarr;</a>
       </span>
     </nav>

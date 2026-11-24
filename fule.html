@@ -87,11 +87,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -139,7 +140,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -149,8 +150,9 @@
 
     <div class="project-hero-media">
       <picture>
-<source srcset="assets/images/fule/fule-6.jpg.webp" type="image/webp">
-<img src="assets/images/fule/fule-6.jpg" alt="Overhead render into the sitting room: a dark grey L-shaped sofa around a low white table, a relief-carved feature wall at the right, and a sunken planted bed of orange flowers beside a glass balustrade." class="project-hero-img">
+<source srcset="assets/images/fule/fule-6.jpg.640w.avif 640w, assets/images/fule/fule-6.jpg.1280w.avif 1280w, assets/images/fule/fule-6.jpg.1500w.avif 1500w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/fule/fule-6.jpg.640w.webp 640w, assets/images/fule/fule-6.jpg.1280w.webp 1280w, assets/images/fule/fule-6.jpg.1500w.webp 1500w" sizes="100vw" type="image/webp">
+<img src="assets/images/fule/fule-6.jpg" alt="Overhead render into the sitting room: a dark grey L-shaped sofa around a low white table, a relief-carved feature wall at the right, and a sunken planted bed of orange flowers beside a glass balustrade." class="project-hero-img" width="1500" height="1500" srcset="assets/images/fule/fule-6.jpg.640w.jpg 640w, assets/images/fule/fule-6.jpg.1280w.jpg 1280w, assets/images/fule/fule-6.jpg.1500w.jpg 1500w" sizes="100vw">
       </picture>
     </div>
 
@@ -203,41 +205,63 @@
 
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
-        <img width="1366" height="986" src="assets/images/fule/fule-5.jpg" alt="Bedroom render: a low bed with brown linen on a grey rug, a full oak panel behind the headboard, pale plank flooring, a floor lamp and chair by the window, and cove light washing the ceiling." class="gallery-img" loading="lazy">
-      </div>
-      <div class="gallery-item">
         <picture>
-<source srcset="assets/images/fule/fule-6.jpg.webp" type="image/webp">
-<img width="1500" height="1500" src="assets/images/fule/fule-6.jpg" alt="Overhead render into the sitting room: a dark grey L-shaped sofa around a low white table, a relief-carved feature wall at the right, and a sunken planted bed of orange flowers beside a glass balustrade." class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/fule/fule-5.jpg.webp" type="image/webp">
+<img width="1366" height="986" src="assets/images/fule/fule-5.jpg" alt="Bedroom render: a low bed with brown linen on a grey rug, a full oak panel behind the headboard, pale plank flooring, a floor lamp and chair by the window, and cove light washing the ceiling." class="gallery-img" loading="lazy" decoding="async">
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1370" height="1004" src="assets/images/fule/fule-7.jpg" alt="Kitchen render: handleless pale cabinets with a run of timber-fronted uppers and frosted glass panels, a patterned splashback, a tall stainless fridge at the right and two white stools at the island." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/fule/fule-6.jpg.640w.avif 640w, assets/images/fule/fule-6.jpg.1280w.avif 1280w, assets/images/fule/fule-6.jpg.1500w.avif 1500w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/fule/fule-6.jpg.640w.webp 640w, assets/images/fule/fule-6.jpg.1280w.webp 1280w, assets/images/fule/fule-6.jpg.1500w.webp 1500w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1500" height="1500" src="assets/images/fule/fule-6.jpg" alt="Overhead render into the sitting room: a dark grey L-shaped sofa around a low white table, a relief-carved feature wall at the right, and a sunken planted bed of orange flowers beside a glass balustrade." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/fule/fule-6.jpg.640w.jpg 640w, assets/images/fule/fule-6.jpg.1280w.jpg 1280w, assets/images/fule/fule-6.jpg.1500w.jpg 1500w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1362" height="1362" src="assets/images/fule/fule-8.jpg" alt="Double-height living room render: a glazed roof lantern over a dark grey sectional, white coffee table and grey rug, moulded white chairs in the foreground, brick wall at the left and oak panelling with framed art." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/fule/fule-7.jpg.webp" type="image/webp">
+<img width="1370" height="1004" src="assets/images/fule/fule-7.jpg" alt="Kitchen render: handleless pale cabinets with a run of timber-fronted uppers and frosted glass panels, a patterned splashback, a tall stainless fridge at the right and two white stools at the island." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1368" height="1025" src="assets/images/fule/fule-1.jpg" alt="Courtyard render: square stepping pads set in grass lead to a white outdoor dining set under an open timber pergola, with ivy trained up a boundary wall at the left and cylindrical lights mounted on it." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/fule/fule-8.jpg.webp" type="image/webp">
+<img width="1362" height="1362" src="assets/images/fule/fule-8.jpg" alt="Double-height living room render: a glazed roof lantern over a dark grey sectional, white coffee table and grey rug, moulded white chairs in the foreground, brick wall at the left and oak panelling with framed art." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1364" height="871" src="assets/images/fule/fule-2.jpg" alt="Angled view from the road of the white two-storey duplex behind a low wall topped with timber slats and a black metal gate, driveway apron in the foreground, a street lamp and trees at either side." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/fule/fule-1.jpg.webp" type="image/webp">
+<img width="1368" height="1025" src="assets/images/fule/fule-1.jpg" alt="Courtyard render: square stepping pads set in grass lead to a white outdoor dining set under an open timber pergola, with ivy trained up a boundary wall at the left and cylindrical lights mounted on it." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1372" height="869" src="assets/images/fule/fule-3.jpg" alt="Head-on street elevation of the same facade: a long white first floor with recessed loggias behind the slatted boundary wall, gate piers at both ends, a lawn strip and a lamp post in front." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/fule/fule-2.jpg.webp" type="image/webp">
+<img width="1364" height="871" src="assets/images/fule/fule-2.jpg" alt="Angled view from the road of the white two-storey duplex behind a low wall topped with timber slats and a black metal gate, driveway apron in the foreground, a street lamp and trees at either side." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1372" height="1372" src="assets/images/fule/fule-4.jpg" alt="Square-format garden render: the side elevation with a band of dark glazing, a timber pergola shading a paved terrace at the left, and stepping stones crossing a green lawn toward the camera." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/fule/fule-3.jpg.webp" type="image/webp">
+<img width="1372" height="869" src="assets/images/fule/fule-3.jpg" alt="Head-on street elevation of the same facade: a long white first floor with recessed loggias behind the slatted boundary wall, gate piers at both ends, a lawn strip and a lamp post in front." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/fule/fule-4.jpg.webp" type="image/webp">
+<img width="1372" height="1372" src="assets/images/fule/fule-4.jpg" alt="Square-format garden render: the side elevation with a band of dark glazing, a timber pergola shading a paved terrace at the left, and stepping stones crossing a green lawn toward the camera." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="baobab-hotel-exteriors.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/baobab-hotel-exteriors.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="baobab-hotel-exteriors.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/baobab-hotel-exteriors.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="baobab-hotel-exteriors.html" class="project-nav-link">&larr; Previous: Baobab Hotel - Exteriors</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="senya-resort.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/senya-resort.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="senya-resort.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/senya-resort.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="senya-resort.html" class="project-nav-link">Next: Senya Resort &rarr;</a>
       </span>
     </nav>

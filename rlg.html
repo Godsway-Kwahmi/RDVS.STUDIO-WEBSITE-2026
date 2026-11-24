@@ -87,11 +87,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -139,7 +140,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -148,7 +149,11 @@
     </header>
 
     <div class="project-hero-media">
-      <img src="assets/images/rlg/rlg-1-desktop.jpg" alt="RLG showroom render: a magenta-lit feature wall with a wall-mounted laptop graphic, timber platforms with magenta seating, and the branded casework wall" class="project-hero-img">
+      <picture>
+<source srcset="assets/images/rlg/rlg-1-desktop.jpg.640w.avif 640w, assets/images/rlg/rlg-1-desktop.jpg.1280w.avif 1280w, assets/images/rlg/rlg-1-desktop.jpg.1800w.avif 1800w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/rlg/rlg-1-desktop.jpg.640w.webp 640w, assets/images/rlg/rlg-1-desktop.jpg.1280w.webp 1280w, assets/images/rlg/rlg-1-desktop.jpg.1800w.webp 1800w" sizes="100vw" type="image/webp">
+<img src="assets/images/rlg/rlg-1-desktop.jpg" alt="RLG showroom render: a magenta-lit feature wall with a wall-mounted laptop graphic, timber platforms with magenta seating, and the branded casework wall" class="project-hero-img" width="1800" height="1125" srcset="assets/images/rlg/rlg-1-desktop.jpg.640w.jpg 640w, assets/images/rlg/rlg-1-desktop.jpg.1280w.jpg 1280w, assets/images/rlg/rlg-1-desktop.jpg.1800w.jpg 1800w" sizes="100vw">
+      </picture>
     </div>
 
     <div class="project-content-grid">
@@ -203,22 +208,37 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1800" height="1013" src="assets/images/rlg/rlg-2.jpg" alt="RLG display-case wall: blue and magenta cases mounted across a dark showroom wall with white tiling" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/rlg/rlg-2.jpg.webp" type="image/webp">
+<img width="1800" height="1013" src="assets/images/rlg/rlg-2.jpg" alt="RLG display-case wall: blue and magenta cases mounted across a dark showroom wall with white tiling" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1600" height="1143" src="assets/images/rlg/rlg-3.jpg" alt="RLG box display: a freestanding stack of white cubes with grey graphic panels alternating with magenta cubes" class="gallery-img" loading="lazy">
-      </div>
-
-      <div class="gallery-item">
-        <img width="1800" height="1672" src="assets/images/rlg/FgqKpKBWAAQFOrL.jpg" alt="RLG retail interior: a magenta electronics showroom with a giant screen wall showing a laptop at the left, raised timber display platforms set with cube stools and product counters, and backlit bays lettered R-series, L-series, uhuru and G-series along the rear wall under a luminous ceiling" class="gallery-img" loading="lazy">
-      </div>
-
-      <div class="gallery-item">
-        <img width="1600" height="1143" src="assets/images/rlg/FgvQbJhWYAA8qsb.jpg" alt="RLG packaging study: four cube boxes stacked in a staggered column on a pale grey ground, the white cartons printed with the grey slashed-circle mark and the magenta ones left plain, one open at its base" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/rlg/rlg-3.jpg.webp" type="image/webp">
+<img width="1600" height="1143" src="assets/images/rlg/rlg-3.jpg" alt="RLG box display: a freestanding stack of white cubes with grey graphic panels alternating with magenta cubes" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <div class="gallery-item">
-        <img width="1800" height="1013" src="assets/images/rlg/FgvQbpPX0AEFbL2.jpg" alt="RLG display wall: a black panel punctuated with square cubby modules in magenta and blue, some set flush and some projecting from the face, with magenta cube seats spaced along its base on a white studio ground" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/rlg/FgqKpKBWAAQFOrL.jpg.webp" type="image/webp">
+<img width="1800" height="1672" src="assets/images/rlg/FgqKpKBWAAQFOrL.jpg" alt="RLG retail interior: a magenta electronics showroom with a giant screen wall showing a laptop at the left, raised timber display platforms set with cube stools and product counters, and backlit bays lettered R-series, L-series, uhuru and G-series along the rear wall under a luminous ceiling" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
+      </div>
+
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/rlg/FgvQbJhWYAA8qsb.jpg.webp" type="image/webp">
+<img width="1600" height="1143" src="assets/images/rlg/FgvQbJhWYAA8qsb.jpg" alt="RLG packaging study: four cube boxes stacked in a staggered column on a pale grey ground, the white cartons printed with the grey slashed-circle mark and the magenta ones left plain, one open at its base" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
+      </div>
+
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/rlg/FgvQbpPX0AEFbL2.jpg.webp" type="image/webp">
+<img width="1800" height="1013" src="assets/images/rlg/FgvQbpPX0AEFbL2.jpg" alt="RLG display wall: a black panel punctuated with square cubby modules in magenta and blue, some set flush and some projecting from the face, with magenta cube seats spaced along its base on a white studio ground" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 

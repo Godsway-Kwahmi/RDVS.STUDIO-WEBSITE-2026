@@ -182,6 +182,46 @@ button {
   transition: color var(--transition-speed) var(--transition-ease);
 }
 
+/* Keyboard Skip Navigation Link (WCAG 2.4.1 Bypass Blocks) */
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: var(--grid-margin, 24px);
+  z-index: 10001;
+  padding: 10px 16px;
+  background: var(--brand-blue);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  border-radius: 2px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 12px;
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+main#main-content {
+  scroll-margin-top: var(--header-height, 56px);
+}
+
+main#main-content:focus {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skip-link {
+    transition: none;
+  }
+}
+
 /* ==========================================================================
    Header (Minimalissimo Structure)
    Left:  "RDVS", and RDVSchool centred in the empty region beside it

@@ -88,11 +88,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -140,7 +141,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -150,6 +151,7 @@
 
     <div class="project-hero-media has-video hero-fit-wide" style="aspect-ratio: 512/342;">
       <video class="project-hero-video" controls autoplay muted loop playsinline preload="metadata" poster="assets/images/elo-conference/elo-conference-poster.jpg">
+        <source src="assets/videos/elo-conference/elo-conference-film.webm" type="video/webm">
         <source src="assets/videos/elo-conference/elo-conference-film.mp4" type="video/mp4">
         Your browser does not support the embedded film.
       </video>
@@ -205,55 +207,106 @@
 
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-1.jpg" alt="Animation frame on a black field: a chrome italic ELO wordmark with a pixel-dot wedge at its left, and the tagline ExceedLeague Organisation set beneath it in white and grey sans serif capitals." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-1.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-1.jpg" alt="Animation frame on a black field: a chrome italic ELO wordmark with a pixel-dot wedge at its left, and the tagline ExceedLeague Organisation set beneath it in white and grey sans serif capitals." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-2.jpg" alt="Particle burst frame: a sphere of fine blue filaments swelling outwards against deep blue, light rays streaming from its core with no lettering, the moment the logo hands off to the globe sequence." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-2.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-2.jpg" alt="Particle burst frame: a sphere of fine blue filaments swelling outwards against deep blue, light rays streaming from its core with no lettering, the moment the logo hands off to the globe sequence." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-3.jpg" alt="Warp frame: white and pale blue streaks radiating from a small bright core at the centre of a dark blue field, the burst at its fastest and most abstract point before any shape resolves." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-3.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-3.jpg" alt="Warp frame: white and pale blue streaks radiating from a small bright core at the centre of a dark blue field, the burst at its fastest and most abstract point before any shape resolves." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-4.jpg" alt="Deep blue space frame with a brilliant white lens flare at upper left, its star rays crossing the field, and a small crescent-lit planet floating at lower right, still empty of text." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-4.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-4.jpg" alt="Deep blue space frame with a brilliant white lens flare at upper left, its star rays crossing the field, and a small crescent-lit planet floating at lower right, still empty of text." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-5.jpg" alt="The globe resolves: a glowing blue wireframe earth with Africa facing the viewer, rimmed in cyan light against a starfield, the first frame in which the conference&rsquo;s continental imagery is fully readable." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-5.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-5.jpg" alt="The globe resolves: a glowing blue wireframe earth with Africa facing the viewer, rimmed in cyan light against a starfield, the first frame in which the conference&rsquo;s continental imagery is fully readable." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-6.jpg" alt="Heads-up graphics arrive: the same blue globe with a circular reticle locked over West Africa, columns of small unreadable data text at the top left, and a bright flare burning at the lower left edge." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-6.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-6.jpg" alt="Heads-up graphics arrive: the same blue globe with a circular reticle locked over West Africa, columns of small unreadable data text at the top left, and a bright flare burning at the lower left edge." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-7.jpg" alt="The interface settles around the globe: a segmented ring framing the earth, a numbered 01 marker at the right, fine data lists down both margins, and the cyan-lit continent still turning at the centre." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-7.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-7.jpg" alt="The interface settles around the globe: a segmented ring framing the earth, a numbered 01 marker at the right, fine data lists down both margins, and the cyan-lit continent still turning at the centre." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-8.jpg" alt="First speaker caption animates in below the globe: STEPHEN ADEI in wide chrome capitals, with a smaller role line beneath reading PMR Reactor GMPA, all set against the blue earth and its HUD ring." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-8.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-8.jpg" alt="First speaker caption animates in below the globe: STEPHEN ADEI in wide chrome capitals, with a smaller role line beneath reading PMR Reactor GMPA, all set against the blue earth and its HUD ring." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-9.jpg" alt="The same STEPHEN ADEI lower third holds while the reticle over Africa advances and the ring graphics rotate, the globe&rsquo;s cloud layer drifting to keep the loop alive between captions." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-9.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-9.jpg" alt="The same STEPHEN ADEI lower third holds while the reticle over Africa advances and the ring graphics rotate, the globe&rsquo;s cloud layer drifting to keep the loop alive between captions." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-10.jpg" alt="Second speaker caption: ADIZA BRIMAH-ANNAN in chrome capitals across the lower third, subtitled Brand Executive, Opulence Consult, over the blue globe with its data ring and a 01 marker at the right." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-10.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-10.jpg" alt="Second speaker caption: ADIZA BRIMAH-ANNAN in chrome capitals across the lower third, subtitled Brand Executive, Opulence Consult, over the blue globe with its data ring and a 01 marker at the right." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-11.jpg" alt="The ADIZA BRIMAH-ANNAN caption continues, the reticle having moved to a new position on the continent, with the HUD&rsquo;s circular gauges at the top right and stacked micro text down the left margin." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-11.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-11.jpg" alt="The ADIZA BRIMAH-ANNAN caption continues, the reticle having moved to a new position on the continent, with the HUD&rsquo;s circular gauges at the top right and stacked micro text down the left margin." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-12.jpg" alt="Caption transition frame: the ADIZA BRIMAH-ANNAN lettering is sliding out towards the lower right corner, half its width already off the frame, while the blue globe and its ring graphics stay fixed at the centre." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-12.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-12.jpg" alt="Caption transition frame: the ADIZA BRIMAH-ANNAN lettering is sliding out towards the lower right corner, half its width already off the frame, while the blue globe and its ring graphics stay fixed at the centre." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-13.jpg" alt="Third speaker caption: ALBERT ANKRAH in chrome capitals with the role line Executive President, Hope Coalition beneath, the globe still turning inside its segmented ring and a square HUD panel at the upper right." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-13.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-13.jpg" alt="Third speaker caption: ALBERT ANKRAH in chrome capitals with the role line Executive President, Hope Coalition beneath, the globe still turning inside its segmented ring and a square HUD panel at the upper right." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-14.jpg" alt="Caption build frame: only the letters ALBE have resolved at the lower third, the rest of the name still arriving from the right, over the blue earth and its rotating gauge graphics." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-14.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-14.jpg" alt="Caption build frame: only the letters ALBE have resolved at the lower third, the rest of the name still arriving from the right, over the blue earth and its rotating gauge graphics." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-15.jpg" alt="Final speaker caption reads ALBERT OCRAN in wide chrome capitals, with a smaller role line beneath reading CEO, Combert Impressions, below the Africa-centred globe and its cyan rim light." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-15.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-15.jpg" alt="Final speaker caption reads ALBERT OCRAN in wide chrome capitals, with a smaller role line beneath reading CEO, Combert Impressions, below the Africa-centred globe and its cyan rim light." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="360" height="240" src="assets/images/elo-conference/elo-conference-16.jpg" alt="End card on black: MISSION POSSIBLE in the same wide chrome techno capitals, low and left of centre, with the date 18.03.11 set beneath it in smaller white figures." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-16.jpg.webp" type="image/webp">
+<img width="360" height="240" src="assets/images/elo-conference/elo-conference-16.jpg" alt="End card on black: MISSION POSSIBLE in the same wide chrome techno capitals, low and left of centre, with the date 18.03.11 set beneath it in smaller white figures." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="800" height="1131" src="assets/images/elo-conference/elo-conference-17.jpg" alt="The printed poster, portrait on black: the chrome italic ELO wordmark at the top above the spaced line exceed league organisation presents, then MISSION POSSIBLE SERIES in wide bevelled blue capitals. A glowing blue earth with a reticle locked over West Africa sits between two heads-up read-outs giving the destination as Trinity Campus, Regent, Accra-Ghana and the time as 1:00 PM. Below, the date 18.03.11 heads a stacked speaker billing naming Albert Ocran, Albert Onkrah, Adiza Brimah-Annan, Kwaku Simtim-Miso and Stephen Adei, over a music line for King&rsquo;s Jubilee, Too Deep, Jazzy Sammy and Nana Quabinna, with blue diagonal bands running down the right margin." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/elo-conference/elo-conference-17.jpg.webp" type="image/webp">
+<img width="800" height="1131" src="assets/images/elo-conference/elo-conference-17.jpg" alt="The printed poster, portrait on black: the chrome italic ELO wordmark at the top above the spaced line exceed league organisation presents, then MISSION POSSIBLE SERIES in wide bevelled blue capitals. A glowing blue earth with a reticle locked over West Africa sits between two heads-up read-outs giving the destination as Trinity Campus, Regent, Accra-Ghana and the time as 1:00 PM. Below, the date 18.03.11 heads a stacked speaker billing naming Albert Ocran, Albert Onkrah, Adiza Brimah-Annan, Kwaku Simtim-Miso and Stephen Adei, over a music line for King&rsquo;s Jubilee, Too Deep, Jazzy Sammy and Nana Quabinna, with blue diagonal bands running down the right margin." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 

@@ -525,10 +525,13 @@ def process_one_video(rel_vid: str) -> dict[str, object] | None:
 
 
 def write_manifest(still_reports: list[dict[str, object]], video_reports: list[dict[str, object]]) -> None:
-    # Keep all existing js/main.js portfolio WebP siblings + any video posters
-    main_js_text = (ROOT / "js" / "main.js").read_text(encoding="utf-8", errors="ignore")
+    # Keep all existing js/main.js + js/slide-pool.json portfolio WebP siblings + any video posters
+    pool_text = (ROOT / "js" / "main.js").read_text(encoding="utf-8", errors="ignore")
+    slide_pool_json = ROOT / "js" / "slide-pool.json"
+    if slide_pool_json.is_file():
+        pool_text += "\n" + slide_pool_json.read_text(encoding="utf-8", errors="ignore")
     webp_set: set[str] = set()
-    for m in IMG_REF_RE.finditer(main_js_text):
+    for m in IMG_REF_RE.finditer(pool_text):
         p = resolve_asset_path(m.group(1))
         if p is not None and p.with_name(p.name + ".webp").is_file():
             webp_set.add(p.relative_to(ROOT).as_posix())

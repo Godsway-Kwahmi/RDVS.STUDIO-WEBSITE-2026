@@ -26,8 +26,13 @@ jobs:
           exclude: |
             **/.git*
             **/.git*/**
+            **/node_modules/**
+            **/scripts/**
+            **/data/**
             **/scratch/**
             **/studio/**
+            **/cpanel-email-guide/**
+            **/vercel.json
             **/*.tmp*
             **/*.bak
             **/.DS_Store

@@ -83,11 +83,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -135,7 +136,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -145,8 +146,9 @@
 
     <div class="project-hero-media hero-fit-wide" style="aspect-ratio: 2048/1229;">
       <picture>
-<source srcset="assets/images/mig/mig-line-e-float-i-6.jpg.webp" type="image/webp">
-<img width="2048" height="1229" src="assets/images/mig/mig-line-e-float-i-6.jpg" alt="The blush unit installed on a two-tone wall beside a panel door, screen on top, vases either side, shag rug and palm in the room." class="project-hero-img">
+<source srcset="assets/images/mig/mig-line-e-float-i-6.jpg.640w.avif 640w, assets/images/mig/mig-line-e-float-i-6.jpg.1280w.avif 1280w, assets/images/mig/mig-line-e-float-i-6.jpg.1920w.avif 1920w, assets/images/mig/mig-line-e-float-i-6.jpg.2048w.avif 2048w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/mig/mig-line-e-float-i-6.jpg.640w.webp 640w, assets/images/mig/mig-line-e-float-i-6.jpg.1280w.webp 1280w, assets/images/mig/mig-line-e-float-i-6.jpg.1920w.webp 1920w, assets/images/mig/mig-line-e-float-i-6.jpg.2048w.webp 2048w" sizes="100vw" type="image/webp">
+<img width="2048" height="1229" src="assets/images/mig/mig-line-e-float-i-6.jpg" alt="The blush unit installed on a two-tone wall beside a panel door, screen on top, vases either side, shag rug and palm in the room." class="project-hero-img" srcset="assets/images/mig/mig-line-e-float-i-6.jpg.640w.jpg 640w, assets/images/mig/mig-line-e-float-i-6.jpg.1280w.jpg 1280w, assets/images/mig/mig-line-e-float-i-6.jpg.1920w.jpg 1920w, assets/images/mig/mig-line-e-float-i-6.jpg.2048w.jpg 2048w" sizes="100vw">
       </picture>
     </div>
 
@@ -212,7 +214,10 @@
 
     <section class="project-gallery-grid" aria-label="Product plates">
       <div class="gallery-item">
-        <img width="2048" height="1229" src="assets/images/mig/mig-line-e-float-i-7.jpg" alt="The same room seen past a dark foreground column, the blush unit and screen beyond a round coffee table." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/mig/mig-line-e-float-i-7.jpg.webp" type="image/webp">
+<img width="2048" height="1229" src="assets/images/mig/mig-line-e-float-i-7.jpg" alt="The same room seen past a dark foreground column, the blush unit and screen beyond a round coffee table." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -233,13 +238,19 @@
         </picture>
       </div>
       <div class="gallery-item gallery-item-full">
-        <img width="752" height="752" src="assets/images/mig/mig-line-e-float-i-2.jpg" alt="Detail of the blush unit&rsquo;s open cubby and its sliding front with a vertical pull slot, an amber vase on top." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/mig/mig-line-e-float-i-2.jpg.webp" type="image/webp">
+<img width="752" height="752" src="assets/images/mig/mig-line-e-float-i-2.jpg" alt="Detail of the blush unit&rsquo;s open cubby and its sliding front with a vertical pull slot, an amber vase on top." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <video src="assets/videos/line-e-float-i/line-e-float-i-film.mp4" controls playsinline preload="metadata" class="gallery-video" poster="assets/images/mig/mig-line-e-float-i-6.jpg"></video>
       </div>
       <div class="gallery-item">
-        <img width="1010" height="1010" src="assets/images/mig/mig-line-e-float-i-3.jpg" alt="The blush unit&rsquo;s rounded return with two amber bottles of wheat against a pale wall." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/mig/mig-line-e-float-i-3.jpg.webp" type="image/webp">
+<img width="1010" height="1010" src="assets/images/mig/mig-line-e-float-i-3.jpg" alt="The blush unit&rsquo;s rounded return with two amber bottles of wheat against a pale wall." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -248,12 +259,16 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="593" height="593" src="assets/images/mig/mig-line-e-float-i-5.jpg" alt="Detail of the blush unit&rsquo;s timber-lined open bay carrying white geometric objects beneath the screen foot." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/mig/mig-line-e-float-i-5.jpg.webp" type="image/webp">
+<img width="593" height="593" src="assets/images/mig/mig-line-e-float-i-5.jpg" alt="Detail of the blush unit&rsquo;s timber-lined open bay carrying white geometric objects beneath the screen foot." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/mig/mig-line-e-float-i-6.jpg.webp" type="image/webp">
-<img width="2048" height="1229" src="assets/images/mig/mig-line-e-float-i-6.jpg" alt="The blush unit installed on a two-tone wall beside a panel door, screen on top, vases either side, shag rug and palm in the room." class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/mig/mig-line-e-float-i-6.jpg.640w.avif 640w, assets/images/mig/mig-line-e-float-i-6.jpg.1280w.avif 1280w, assets/images/mig/mig-line-e-float-i-6.jpg.1920w.avif 1920w, assets/images/mig/mig-line-e-float-i-6.jpg.2048w.avif 2048w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/mig/mig-line-e-float-i-6.jpg.640w.webp 640w, assets/images/mig/mig-line-e-float-i-6.jpg.1280w.webp 1280w, assets/images/mig/mig-line-e-float-i-6.jpg.1920w.webp 1920w, assets/images/mig/mig-line-e-float-i-6.jpg.2048w.webp 2048w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="2048" height="1229" src="assets/images/mig/mig-line-e-float-i-6.jpg" alt="The blush unit installed on a two-tone wall beside a panel door, screen on top, vases either side, shag rug and palm in the room." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/mig/mig-line-e-float-i-6.jpg.640w.jpg 640w, assets/images/mig/mig-line-e-float-i-6.jpg.1280w.jpg 1280w, assets/images/mig/mig-line-e-float-i-6.jpg.1920w.jpg 1920w, assets/images/mig/mig-line-e-float-i-6.jpg.2048w.jpg 2048w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
@@ -269,17 +284,20 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="768" height="768" src="assets/images/mig/mig-line-e-float-i-10.jpg" alt="Detail of the white wall shelf above the console, its open bay holding books and a folded paper ornament." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/mig/mig-line-e-float-i-10.jpg.webp" type="image/webp">
+<img width="768" height="768" src="assets/images/mig/mig-line-e-float-i-10.jpg" alt="Detail of the white wall shelf above the console, its open bay holding books and a folded paper ornament." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="product-hg-desk.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/product-hg-desk.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="product-hg-desk.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/product-hg-desk.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="product-hg-desk.html" class="project-nav-link">&larr; Previous: HG-DESK</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="d-e-t-a-i-l-s.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/d-e-t-a-i-l-s.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="d-e-t-a-i-l-s.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/d-e-t-a-i-l-s.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></a>
         <a href="d-e-t-a-i-l-s.html" class="project-nav-link">Next: Details &rarr;</a>
       </span>
     </nav>

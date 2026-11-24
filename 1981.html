@@ -86,11 +86,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -139,7 +140,7 @@
   </header>
 
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -149,7 +150,8 @@
 
     <!-- Video Header -->
     <div class="project-hero-media has-video hero-fit-wide" style="aspect-ratio: 1080/520;">
-      <video class="project-hero-video" src="assets/videos/1981/1981-film.mp4" controls autoplay muted loop playsinline preload="metadata" poster="assets/images/1981/1981-6.jpg">
+      <video class="project-hero-video" controls autoplay muted loop playsinline preload="metadata" poster="assets/images/1981/1981-6.jpg">
+        <source src="assets/videos/1981/1981-film.webm" type="video/webm">
         <source src="assets/videos/1981/1981-film.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
@@ -248,8 +250,9 @@
       </div>
       <div class="gallery-item gallery-item-full">
         <picture>
-<source srcset="assets/images/1981/1981-6.jpg.webp" type="image/webp">
-<img width="3000" height="1526" src="assets/images/1981/1981-6.jpg" alt="Symmetrical view down the shop: a white tufted bench on a grey carpet runner, the brand numerals on a white panel between two tall open shelving towers, backlit portraits on a black wall to the left and a run of garment frames to the right" class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/1981/1981-6.jpg.640w.avif 640w, assets/images/1981/1981-6.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/1981/1981-6.jpg.640w.webp 640w, assets/images/1981/1981-6.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="3000" height="1526" src="assets/images/1981/1981-6.jpg" alt="Symmetrical view down the shop: a white tufted bench on a grey carpet runner, the brand numerals on a white panel between two tall open shelving towers, backlit portraits on a black wall to the left and a run of garment frames to the right" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/1981/1981-6.jpg.640w.jpg 640w, assets/images/1981/1981-6.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
 
@@ -267,11 +270,11 @@
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="tower-cascades.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/tower-cascades.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="tower-cascades.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/tower-cascades.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="tower-cascades.html" class="project-nav-link">&larr; Previous: Tower Cascades</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="ahero.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/ahero.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="ahero.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/ahero.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="ahero.html" class="project-nav-link">Next: Ahero &rarr;</a>
       </span>
     </nav>

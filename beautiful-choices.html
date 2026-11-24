@@ -82,11 +82,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -134,7 +135,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -143,7 +144,11 @@
     </header>
 
     <div class="project-hero-media">
-      <img src="assets/images/beautiful-choices/beautiful-choices-1.jpg" alt="Beautiful Choices — five printed poster panels in yellow, silver, cyan, magenta and green, fanned in a white studio set" class="project-hero-img">
+      <picture>
+<source srcset="assets/images/beautiful-choices/beautiful-choices-1.jpg.640w.avif 640w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1280w.avif 1280w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1920w.avif 1920w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/beautiful-choices/beautiful-choices-1.jpg.640w.webp 640w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1280w.webp 1280w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1920w.webp 1920w" sizes="100vw" type="image/webp">
+<img src="assets/images/beautiful-choices/beautiful-choices-1.jpg" alt="Beautiful Choices — five printed poster panels in yellow, silver, cyan, magenta and green, fanned in a white studio set" class="project-hero-img" width="1920" height="1300" srcset="assets/images/beautiful-choices/beautiful-choices-1.jpg.640w.jpg 640w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1280w.jpg 1280w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1920w.jpg 1920w" sizes="100vw">
+      </picture>
     </div>
 
     <div class="project-content-grid">
@@ -197,7 +202,11 @@
         <p class="gallery-section-subtitle">Five colourways of the Beautiful Choices poster, staged as standing panels</p>
       </div>
       <div class="gallery-item gallery-item-full">
-        <img width="1920" height="1300" src="assets/images/beautiful-choices/beautiful-choices-1.jpg" alt="Five Beautiful Choices poster panels fanned in a white studio set, yellow panel forward" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/beautiful-choices/beautiful-choices-1.jpg.640w.avif 640w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1280w.avif 1280w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1920w.avif 1920w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/beautiful-choices/beautiful-choices-1.jpg.640w.webp 640w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1280w.webp 1280w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1920w.webp 1920w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1920" height="1300" src="assets/images/beautiful-choices/beautiful-choices-1.jpg" alt="Five Beautiful Choices poster panels fanned in a white studio set, yellow panel forward" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/beautiful-choices/beautiful-choices-1.jpg.640w.jpg 640w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1280w.jpg 1280w, assets/images/beautiful-choices/beautiful-choices-1.jpg.1920w.jpg 1920w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
       </div>
 
       <!-- Animation -->
@@ -209,13 +218,17 @@
         <div style="padding: 12px 18px; width: 100%; background-color: var(--surface); border-bottom: 1px solid var(--border-hairline); font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.05em; color: var(--foreground);">
           Beautiful Choices &mdash; Product Visualization Animation
         </div>
-        <video src="assets/videos/beautiful-choices/beautiful-choices-anim.mp4" controls playsinline preload="metadata" class="gallery-video" poster="assets/images/beautiful-choices/beautiful-choices-2.jpg">
+        <video controls playsinline preload="metadata" class="gallery-video" poster="assets/images/beautiful-choices/beautiful-choices-2.jpg">
+          <source src="assets/videos/beautiful-choices/beautiful-choices-anim.webm" type="video/webm">
           <source src="assets/videos/beautiful-choices/beautiful-choices-anim.mp4" type="video/mp4">
           Your browser does not support the video tag.
         </video>
       </div>
       <div class="gallery-item">
-        <img width="1280" height="720" src="assets/images/beautiful-choices/beautiful-choices-2.jpg" alt="Frame from the animation: the grey cover panel alongside four poster colourways" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/beautiful-choices/beautiful-choices-2.jpg.webp" type="image/webp">
+<img width="1280" height="720" src="assets/images/beautiful-choices/beautiful-choices-2.jpg" alt="Frame from the animation: the grey cover panel alongside four poster colourways" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 

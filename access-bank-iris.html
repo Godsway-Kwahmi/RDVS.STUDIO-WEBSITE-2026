@@ -86,11 +86,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -138,7 +139,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -148,7 +149,8 @@
 
     <div class="project-hero-media hero-fit-wide" style="aspect-ratio: 1920/1152;">
       <picture>
-<source srcset="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.webp" type="image/webp">
+<source srcset="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.640w.avif 640w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1280w.avif 1280w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1920w.avif 1920w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.640w.webp 640w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1280w.webp 1280w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1920w.webp 1920w" sizes="100vw" type="image/webp">
 <img width="1920" height="1152" src="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png" alt="Visualization of a glass-fronted meeting room: mesh task chairs around a table, a red and orange geometric brand graphic with chevrons on the rear wall, and a full-height glazed partition reflecting the daylight from the window wall beyond." class="project-hero-img">
       </picture>
     </div>
@@ -203,7 +205,8 @@
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.webp" type="image/webp">
+<source srcset="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.640w.avif 640w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1280w.avif 1280w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1920w.avif 1920w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.640w.webp 640w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1280w.webp 1280w, assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png.1920w.webp 1920w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
 <img width="1920" height="1152" src="assets/images/access-bank-iris/018_0-00-00-00_photoreal_5K.png" alt="Visualization of a glass-fronted meeting room: mesh task chairs around a table, a red and orange geometric brand graphic with chevrons on the rear wall, and a full-height glazed partition reflecting the daylight from the window wall beyond." class="gallery-img" loading="lazy" decoding="async">
         </picture>
       </div>
@@ -238,7 +241,10 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1200" height="896" src="assets/images/access-bank-iris/access-bank-iris-4.jpg" alt="Waiting area visualization seen across a bright yellow curved sofa and a timber-topped round table laid with a white tea set, with orchids in planters, a dark stone-clad column, and a glazed wall to a further seating bay." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/access-bank-iris/access-bank-iris-4.jpg.webp" type="image/webp">
+<img width="1200" height="896" src="assets/images/access-bank-iris/access-bank-iris-4.jpg" alt="Waiting area visualization seen across a bright yellow curved sofa and a timber-topped round table laid with a white tea set, with orchids in planters, a dark stone-clad column, and a glazed wall to a further seating bay." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -250,11 +256,11 @@
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="stellar-bar.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/stellar-bar.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="stellar-bar.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/stellar-bar.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="stellar-bar.html" class="project-nav-link">&larr; Previous: Stellar Bar</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="ppa-ghana-competition.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/ppa-ghana-competition.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="ppa-ghana-competition.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/ppa-ghana-competition.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="ppa-ghana-competition.html" class="project-nav-link">Next: PPA Ghana Competition &rarr;</a>
       </span>
     </nav>

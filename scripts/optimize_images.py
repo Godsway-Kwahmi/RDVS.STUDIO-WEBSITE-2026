@@ -101,6 +101,9 @@ def collect_target_set() -> tuple[set[str], set[str], set[str], set[str]]:
     index_refs = extract_refs_from_file(ROOT / "index.html")
     work_refs = extract_refs_from_file(ROOT / "work.html")
     main_js_refs = extract_refs_from_file(ROOT / "js" / "main.js")
+    slide_pool_json = ROOT / "js" / "slide-pool.json"
+    if slide_pool_json.is_file():
+        main_js_refs |= extract_refs_from_file(slide_pool_json)
     tracked_large = get_tracked_images_over_1mb()
 
     all_html_refs: set[str] = set()

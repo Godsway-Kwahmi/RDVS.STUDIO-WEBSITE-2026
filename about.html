@@ -106,7 +106,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
   <style>
     .about-section-heading {
       font-size: 1.25rem;
@@ -169,6 +169,7 @@
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -218,7 +219,7 @@
     </div>
   </header>
 
-  <main class="page-container">
+  <main id="main-content" class="page-container" tabindex="-1">
     <header class="page-header">
       <h1 class="page-title">About RDVS</h1>
       <p class="page-subtitle">A multidisciplinary practice established on the convergence of digital architectural thinking and direct physical fabrication.</p>
@@ -304,7 +305,10 @@
 
       <div class="editorial-media">
         <div class="card-media-wrapper">
-          <img src="assets/images/afg/afg-headquarters.jpg" alt="RDVS Studio Built Space" class="card-img">
+          <picture>
+<source srcset="assets/images/afg/afg-headquarters.jpg.webp" type="image/webp">
+<img src="assets/images/afg/afg-headquarters.jpg" alt="RDVS Studio Built Space" class="card-img" width="1600" height="2000">
+          </picture>
         </div>
         <p class="about-media-credit" style="font-size: 0.8125rem; color: var(--text-secondary); margin-top: 8px;"><a href="afg.html">AFG Offices</a> Waiting Lounge — Designed &amp; built by RDVS Studios, Accra. Photography: Alfred Quartey &middot; Jeffrey Quaye.</p>
       </div>

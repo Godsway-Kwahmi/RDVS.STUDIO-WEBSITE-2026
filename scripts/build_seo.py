@@ -25,7 +25,7 @@ SITE_URL = "https://rdvs.studio"
 ORG_ID = f"{SITE_URL}/#organization"
 WEBSITE_ID = f"{SITE_URL}/#website"
 DEFAULT_HERO = "assets/images/macord/macord-3.jpg"
-CSS_VERSION = "20261122b"
+CSS_VERSION = "20261124a"
 
 SEO_BEGIN = "<!-- RDVS-SEO:BEGIN -->"
 SEO_END = "<!-- RDVS-SEO:END -->"
@@ -99,6 +99,7 @@ class PageMetadataParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.in_title = False
+        self.title_done = False
         self.title_parts: list[str] = []
         self.description = ""
         self.in_h1 = False
@@ -129,7 +130,7 @@ class PageMetadataParser(HTMLParser):
         attrs = {k.lower(): (v or "") for k, v in attrs_list}
         cls = set(attrs.get("class", "").split())
 
-        if tag == "title":
+        if tag == "title" and not self.title_done:
             self.in_title = True
         elif tag == "meta" and attrs.get("name", "").lower() == "description":
             if not self.description:
@@ -187,8 +188,9 @@ class PageMetadataParser(HTMLParser):
                     self.body_img_candidates.append(poster)
 
     def handle_endtag(self, tag: str) -> None:
-        if tag == "title":
+        if tag == "title" and self.in_title:
             self.in_title = False
+            self.title_done = True
         elif tag == "h1" and self.in_h1:
             self.in_h1 = False
             self.h1_done = True
@@ -279,14 +281,48 @@ def infer_sizes_for_tag(tag_text: str) -> str:
     cls_tokens = set(cls_m.group(1).split()) if cls_m else set()
     if "slide-img" in cls_tokens or "project-hero-img" in cls_tokens:
         return "100vw"
+    if "project-nav-thumb-img" in cls_tokens:
+        return "320px"
     if "card-img" in cls_tokens:
         return "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
     return "(max-width: 768px) 100vw, 90vw"
 
 
-def enhance_img_tag_attrs(img_tag: str, attr_name: str, jpg_rungs: list[tuple[int, str]], sizes: str) -> str:
-    """Keep idempotent decoding/srcset attributes on <img> without touching fetchpriority rules."""
+HAS_WIDTH_RE = re.compile(r'\bwidth\s*=\s*["\']?\d+', re.IGNORECASE)
+HAS_HEIGHT_RE = re.compile(r'\bheight\s*=\s*["\']?\d+', re.IGNORECASE)
+
+
+def ensure_img_dimensions(img_tag: str, img_val: str) -> str:
+    """Attach intrinsic HTML width/height attributes to prevent CLS before CSS/image decode."""
+    has_w = bool(HAS_WIDTH_RE.search(img_tag))
+    has_h = bool(HAS_HEIGHT_RE.search(img_tag))
+    if has_w and has_h:
+        return img_tag
+    disk = resolve_disk_file(img_val)
+    if disk is None:
+        return img_tag
+    dims = read_image_dimensions(disk)
+    if dims is None or dims[0] <= 0 or dims[1] <= 0:
+        return img_tag
+    parts: list[str] = []
+    if not has_w:
+        parts.append(f'width="{dims[0]}"')
+    if not has_h:
+        parts.append(f'height="{dims[1]}"')
+    attr_str = " ".join(parts)
+    return re.sub(r'(\s*/?)>\s*$', lambda m: f' {attr_str}{m.group(1)}>', img_tag)
+
+
+def enhance_img_tag_attrs(
+    img_tag: str,
+    attr_name: str,
+    jpg_rungs: list[tuple[int, str]],
+    sizes: str,
+    img_val: str,
+) -> str:
+    """Keep idempotent decoding/srcset and intrinsic width/height on <img> without touching fetchpriority rules."""
     cleaned = re.sub(r'\s+(?:data-srcset|srcset|sizes)=["\'][^"\']*["\']', "", img_tag, flags=re.IGNORECASE)
+    cleaned = ensure_img_dimensions(cleaned, img_val)
     extra = []
     if jpg_rungs:
         srcset_attr = "data-srcset" if attr_name.lower() == "data-src" else "srcset"
@@ -295,9 +331,9 @@ def enhance_img_tag_attrs(img_tag: str, attr_name: str, jpg_rungs: list[tuple[in
         extra.append(f'sizes="{sizes}"')
     if re.search(r'\bloading=["\']lazy["\']', cleaned, re.IGNORECASE) and not re.search(r'\bdecoding=', cleaned, re.IGNORECASE):
         extra.append('decoding="async"')
-    if not extra:
-        return cleaned
-    return re.sub(r'>\s*$', f' {" ".join(extra)}>', cleaned)
+    if extra:
+        cleaned = re.sub(r'(\s*/?)>\s*$', lambda m: f' {" ".join(extra)}{m.group(1)}>', cleaned)
+    return cleaned
 
 
 def encode_abs_url(rel_ref: str) -> str:
@@ -310,6 +346,9 @@ def read_image_dimensions(path: Path) -> tuple[int, int] | None:
         data = path.read_bytes()
     except OSError:
         return None
+    if data[:6] in (b"GIF87a", b"GIF89a") and len(data) >= 10:
+        w, h = struct.unpack("<HH", data[6:10])
+        return (w, h)
     if data[:8] == b"\x89PNG\r\n\x1a\n" and len(data) >= 24:
         w, h = struct.unpack(">II", data[16:24])
         return (w, h)
@@ -653,6 +692,20 @@ def upgrade_picture_block(block_match: re.Match[str], added_counter: list[int]) 
     # Strip previous auto-injected or old avif/webp sources so re-running stays idempotent
     cleaned = NEXTGEN_SOURCE_LINE_RE.sub("", inner)
 
+    # Homepage slideshow plates must NOT receive `w`-descriptor `srcset`/`sizes="100vw"` overrides because
+    # Chromium sets img.naturalWidth to 100vw, breaking anchorContainSlide() & object-fit: scale-down sizing.
+    if re.search(r'\bclass=["\'][^"\']*\bslide-picture\b', open_tag, re.IGNORECASE):
+        def strip_slide_img_srcset(m: re.Match[str]) -> str:
+            indent, full_tag, _pre, _attr, img_val, _post = (
+                m.group(1), m.group(2), m.group(3), m.group(4), m.group(5), m.group(6)
+            )
+            no_srcset = re.sub(r'\s+(?:data-srcset|srcset|sizes)=["\'][^"\']*["\']', "", full_tag, flags=re.IGNORECASE)
+            no_srcset = ensure_img_dimensions(no_srcset, img_val)
+            return indent + no_srcset
+
+        cleaned = IMG_TAG_RE.sub(strip_slide_img_srcset, cleaned)
+        return f"{open_tag}{cleaned}{close_tag}"
+
     has_non_nextgen_source = bool(SOURCE_TAG_RE.search(cleaned))
 
     def inject_before_source(m: re.Match[str]) -> str:
@@ -676,12 +729,12 @@ def upgrade_picture_block(block_match: re.Match[str], added_counter: list[int]) 
             m.group(1), m.group(2), m.group(3), m.group(4), m.group(5), m.group(6)
         )
         if not is_raster_portfolio_img(img_val):
-            return indent + full_tag
+            return indent + ensure_img_dimensions(full_tag, img_val)
         srcset_attr = "data-srcset" if attr_name.lower() == "data-src" else "srcset"
         sizes = infer_sizes_for_tag(full_tag)
         src_lines, jpg_rungs, cnt = build_sources_for_ref(indent, img_val, srcset_attr, sizes, "")
         added_counter[0] += cnt
-        updated_img = enhance_img_tag_attrs(full_tag, attr_name, jpg_rungs, sizes)
+        updated_img = enhance_img_tag_attrs(full_tag, attr_name, jpg_rungs, sizes, img_val)
         if not src_lines:
             return indent + updated_img
         return "\n".join(src_lines) + f"\n{indent}{updated_img}"
@@ -713,14 +766,14 @@ def rewrite_webp_pictures(text: str) -> tuple[str, int]:
             m.group(1), m.group(2), m.group(3), m.group(4), m.group(5), m.group(6)
         )
         if not is_raster_portfolio_img(img_val):
-            return indent + full_tag
+            return indent + ensure_img_dimensions(full_tag, img_val)
         srcset_attr = "data-srcset" if attr_name.lower() == "data-src" else "srcset"
         sizes = infer_sizes_for_tag(full_tag)
         src_lines, jpg_rungs, cnt = build_sources_for_ref(f"{indent}  ", img_val, srcset_attr, sizes, "")
         if not src_lines:
-            return indent + full_tag
+            return indent + ensure_img_dimensions(full_tag, img_val)
         added_counter[0] += cnt
-        updated_img = enhance_img_tag_attrs(full_tag, attr_name, jpg_rungs, sizes)
+        updated_img = enhance_img_tag_attrs(full_tag, attr_name, jpg_rungs, sizes, img_val)
         sources_block = "\n".join(src_lines)
         return (
             f"{indent}<picture>\n"
@@ -736,6 +789,52 @@ def rewrite_webp_pictures(text: str) -> tuple[str, int]:
         rewritten = rewritten.replace(f"__RDVS_PICTURE_PLACEHOLDER_{idx}__", block, 1)
 
     return rewritten, added_counter[0]
+
+
+SKIP_LINK_EXISTS_RE = re.compile(r'class=["\'][^"\']*\bskip-link\b', re.IGNORECASE)
+HEADER_START_RE = re.compile(
+    r'^([ \t]*)(<header\b[^>]*class=["\'][^"\']*\bsite-header\b[^>]*>)',
+    re.IGNORECASE | re.MULTILINE,
+)
+MAIN_OPEN_RE = re.compile(r'<main\b([^>]*)>', re.IGNORECASE)
+NAV_THUMB_LINK_RE = re.compile(
+    r'<a\b[^>]*class=["\'][^"\']*\bproject-nav-thumb\b[^"\']*["\'][^>]*>[\s\S]*?</a>',
+    re.IGNORECASE,
+)
+
+
+def ensure_skip_navigation(text: str) -> str:
+    """Inject keyboard skip link before .site-header and ensure <main id="main-content" tabindex="-1">."""
+    if not SKIP_LINK_EXISTS_RE.search(text):
+        text = HEADER_START_RE.sub(
+            r'\1<a href="#main-content" class="skip-link">Skip to main content</a>\n\1\2',
+            text,
+            count=1,
+        )
+
+    def add_main_attrs(m: re.Match[str]) -> str:
+        attrs = m.group(1)
+        if not re.search(r'\bid\s*=', attrs, re.IGNORECASE):
+            attrs = f' id="main-content"{attrs}'
+        if not re.search(r'\btabindex\s*=', attrs, re.IGNORECASE):
+            attrs = f'{attrs} tabindex="-1"'
+        return f'<main{attrs}>'
+
+    return MAIN_OPEN_RE.sub(add_main_attrs, text, count=1)
+
+
+def normalize_decorative_nav_thumbs(text: str) -> str:
+    """Tag decorative prev/next nav thumbnails inside hidden .project-nav-thumb anchors with an explicit class."""
+    def patch_anchor(m: re.Match[str]) -> str:
+        block = m.group(0)
+        return re.sub(
+            r'<img\b(?![^>]*\bclass\s*=)\s*',
+            '<img class="project-nav-thumb-img" ',
+            block,
+            flags=re.IGNORECASE,
+        )
+
+    return NAV_THUMB_LINK_RE.sub(patch_anchor, text)
 
 
 def write_sitemap(entries: list[dict[str, object]]) -> None:
@@ -803,6 +902,8 @@ def main() -> int:
             raise RuntimeError(f"Could not find injection target in {path.name}")
 
         norm = CSS_LINK_RE.sub(rf"\1?v={CSS_VERSION}\2", norm)
+        norm = ensure_skip_navigation(norm)
+        norm = normalize_decorative_nav_thumbs(norm)
         norm, webp_count = rewrite_webp_pictures(norm)
         total_webp_sources += webp_count
 

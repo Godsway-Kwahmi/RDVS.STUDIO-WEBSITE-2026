@@ -74,11 +74,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -126,7 +127,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -135,7 +136,11 @@
     </header>
 
     <div class="project-hero-media hero-fit-wide" style="aspect-ratio: 1080/617;">
-      <img width="1080" height="617" src="assets/images/mig/mig-flah-1.jpg" alt="FLAH in a bedroom render: a thin continuous line of warm white light set into the wall, tracing a wide rectangle around the wall-mounted television, with the floating console crossing its lower right, an abstract canvas above, a tan leather chair under the console and the bed in the foreground." class="project-hero-img">
+      <picture>
+<source srcset="assets/images/mig/mig-flah-1.jpg.640w.avif 640w, assets/images/mig/mig-flah-1.jpg.1080w.avif 1080w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/mig/mig-flah-1.jpg.640w.webp 640w, assets/images/mig/mig-flah-1.jpg.1080w.webp 1080w" sizes="100vw" type="image/webp">
+<img width="1080" height="617" src="assets/images/mig/mig-flah-1.jpg" alt="FLAH in a bedroom render: a thin continuous line of warm white light set into the wall, tracing a wide rectangle around the wall-mounted television, with the floating console crossing its lower right, an abstract canvas above, a tan leather chair under the console and the bed in the foreground." class="project-hero-img" srcset="assets/images/mig/mig-flah-1.jpg.640w.jpg 640w, assets/images/mig/mig-flah-1.jpg.1080w.jpg 1080w" sizes="100vw">
+      </picture>
     </div>
 
     <div class="project-content-grid">
@@ -190,7 +195,11 @@
 
     <section class="project-gallery-grid" aria-label="Product plates">
       <div class="gallery-item gallery-item-full">
-        <img width="1080" height="617" src="assets/images/mig/mig-flah-1.jpg" alt="FLAH in a bedroom render: the illuminated line traced around the wall-mounted television, the floating console crossing the frame's lower right, an abstract canvas above and the tan leather chair turned under the console." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/mig/mig-flah-1.jpg.640w.avif 640w, assets/images/mig/mig-flah-1.jpg.1080w.avif 1080w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/mig/mig-flah-1.jpg.640w.webp 640w, assets/images/mig/mig-flah-1.jpg.1080w.webp 1080w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1080" height="617" src="assets/images/mig/mig-flah-1.jpg" alt="FLAH in a bedroom render: the illuminated line traced around the wall-mounted television, the floating console crossing the frame's lower right, an abstract canvas above and the tan leather chair turned under the console." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/mig/mig-flah-1.jpg.640w.jpg 640w, assets/images/mig/mig-flah-1.jpg.1080w.jpg 1080w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
       </div>
     </section>
 

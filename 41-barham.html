@@ -87,11 +87,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -139,7 +140,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -221,8 +222,9 @@
 
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/barham/barham-residence.jpg.webp" type="image/webp">
-<img width="1600" height="2000" src="assets/images/barham/barham-residence.jpg" alt="41 Barham living room at night: a grand piano with its lid up and an orange leather lounge chair with ottoman seen through full-height glazing, a tall cream-shaded floor lamp, a grid of framed pet photographs on the wall and a crystal drum chandelier above, with a brick garden wall and ornamental grasses outside." class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/barham/barham-residence.jpg.640w.avif 640w, assets/images/barham/barham-residence.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/barham/barham-residence.jpg.640w.webp 640w, assets/images/barham/barham-residence.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1600" height="2000" src="assets/images/barham/barham-residence.jpg" alt="41 Barham living room at night: a grand piano with its lid up and an orange leather lounge chair with ottoman seen through full-height glazing, a tall cream-shaded floor lamp, a grid of framed pet photographs on the wall and a crystal drum chandelier above, with a brick garden wall and ornamental grasses outside." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/barham/barham-residence.jpg.640w.jpg 640w, assets/images/barham/barham-residence.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
 
@@ -323,10 +325,16 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1038" height="500" src="assets/images/barham/E9yFXncXEAEzLJ3-a.jpg" alt="41 Barham rear elevation at dusk: the twin-gable white-render and brick house with its lit ground floor, glass balcony doors between the gables and a glowing sphere lamp on the lawn, a young tree overhanging at left and the white fence running to either side." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/barham/E9yFXncXEAEzLJ3-a.jpg.webp" type="image/webp">
+<img width="1038" height="500" src="assets/images/barham/E9yFXncXEAEzLJ3-a.jpg" alt="41 Barham rear elevation at dusk: the twin-gable white-render and brick house with its lit ground floor, glass balcony doors between the gables and a glowing sphere lamp on the lawn, a young tree overhanging at left and the white fence running to either side." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1042" height="512" src="assets/images/barham/E9yFXncXEAEzLJ3-b.jpg" alt="41 Barham rear elevation in daylight: the same twin-gable house seen square-on above the lawn, the glass-railed first-floor balcony between the gables, dark window frames and a white hoarding across the foreground." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/barham/E9yFXncXEAEzLJ3-b.jpg.webp" type="image/webp">
+<img width="1042" height="512" src="assets/images/barham/E9yFXncXEAEzLJ3-b.jpg" alt="41 Barham rear elevation in daylight: the same twin-gable house seen square-on above the lawn, the glass-railed first-floor balcony between the gables, dark window frames and a white hoarding across the foreground." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-section-divider">
         <h2 class="gallery-section-title">Film</h2>
@@ -339,11 +347,11 @@
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="ahero.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/ahero.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="ahero.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/ahero.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="ahero.html" class="project-nav-link">&larr; Previous: Ahero</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="tower-cascades.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/tower-cascades.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="tower-cascades.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/tower-cascades.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="tower-cascades.html" class="project-nav-link">Next: Tower Cascades &rarr;</a>
       </span>
     </nav>

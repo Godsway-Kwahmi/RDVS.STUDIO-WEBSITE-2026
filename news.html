@@ -61,11 +61,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -113,7 +114,7 @@
     </div>
   </header>
 
-  <main class="page-container">
+  <main id="main-content" class="page-container" tabindex="-1">
     <header class="page-header">
       <h1 class="page-title">News</h1>
       <p class="page-subtitle">Dispatches, spatial monographs, project milestones, and technical explorations from our studio.</p>
@@ -125,8 +126,11 @@
         <a href="we-have-updated-our-website.html" style="text-decoration: none; color: inherit; display: block;">
           <div class="card-media-wrapper" style="aspect-ratio: 16/10;">
             <picture>
-              <source media="(max-width: 768px)" srcset="assets/images/hamlet/hamlet-estate-mobile.jpg">
-              <img src="assets/images/hamlet/hamlet-estate-desktop.jpg" alt="We have updated our website" class="card-img" loading="lazy" decoding="async">
+<source media="(max-width: 768px)" srcset="assets/images/hamlet/hamlet-estate-mobile.jpg.webp" type="image/webp">
+<source media="(max-width: 768px)" srcset="assets/images/hamlet/hamlet-estate-mobile.jpg">
+<source srcset="assets/images/hamlet/hamlet-estate-desktop.jpg.640w.avif 640w, assets/images/hamlet/hamlet-estate-desktop.jpg.1280w.avif 1280w, assets/images/hamlet/hamlet-estate-desktop.jpg.1920w.avif 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/avif">
+<source srcset="assets/images/hamlet/hamlet-estate-desktop.jpg.640w.webp 640w, assets/images/hamlet/hamlet-estate-desktop.jpg.1280w.webp 1280w, assets/images/hamlet/hamlet-estate-desktop.jpg.1920w.webp 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" type="image/webp">
+<img src="assets/images/hamlet/hamlet-estate-desktop.jpg" alt="We have updated our website" class="card-img" loading="lazy" decoding="async" width="1920" height="1080" srcset="assets/images/hamlet/hamlet-estate-desktop.jpg.640w.jpg 640w, assets/images/hamlet/hamlet-estate-desktop.jpg.1280w.jpg 1280w, assets/images/hamlet/hamlet-estate-desktop.jpg.1920w.jpg 1920w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
             </picture>
           </div>
           <p class="project-category">Studio / 2026</p>

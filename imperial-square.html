@@ -85,11 +85,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -137,7 +138,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -147,8 +148,9 @@
 
     <div class="project-hero-media">
       <picture>
-<source srcset="assets/images/imperial-square/imperial-square-1.jpg.webp" type="image/webp">
-<img src="assets/images/imperial-square/imperial-square-1.jpg" alt="Imperial Square reception: built-up IMPERIAL SQUARE letters on a dark shelf above a pale counter, four caramel leather cantilever guest chairs and a slatted magazine plinth on a shag rug, beneath a banded timber ceiling with skylights and beside a glass-walled meeting room with etched lettering" class="project-hero-img">
+<source srcset="assets/images/imperial-square/imperial-square-1.jpg.640w.avif 640w, assets/images/imperial-square/imperial-square-1.jpg.1280w.avif 1280w, assets/images/imperial-square/imperial-square-1.jpg.1920w.avif 1920w, assets/images/imperial-square/imperial-square-1.jpg.2560w.avif 2560w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/imperial-square/imperial-square-1.jpg.640w.webp 640w, assets/images/imperial-square/imperial-square-1.jpg.1280w.webp 1280w, assets/images/imperial-square/imperial-square-1.jpg.1920w.webp 1920w, assets/images/imperial-square/imperial-square-1.jpg.2560w.webp 2560w" sizes="100vw" type="image/webp">
+<img src="assets/images/imperial-square/imperial-square-1.jpg" alt="Imperial Square reception: built-up IMPERIAL SQUARE letters on a dark shelf above a pale counter, four caramel leather cantilever guest chairs and a slatted magazine plinth on a shag rug, beneath a banded timber ceiling with skylights and beside a glass-walled meeting room with etched lettering" class="project-hero-img" width="2560" height="2520" srcset="assets/images/imperial-square/imperial-square-1.jpg.640w.jpg 640w, assets/images/imperial-square/imperial-square-1.jpg.1280w.jpg 1280w, assets/images/imperial-square/imperial-square-1.jpg.1920w.jpg 1920w, assets/images/imperial-square/imperial-square-1.jpg.2560w.jpg 2560w" sizes="100vw">
       </picture>
     </div>
 
@@ -195,8 +197,9 @@
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/imperial-square/imperial-square-1.jpg.webp" type="image/webp">
-<img width="3048" height="3000" src="assets/images/imperial-square/imperial-square-1.jpg" alt="Imperial Square reception, the header frame again: built-up IMPERIAL SQUARE letters above a pale counter, cream cantilever guest chairs and a slatted plinth on a shag rug under a banded timber ceiling" class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/imperial-square/imperial-square-1.jpg.640w.avif 640w, assets/images/imperial-square/imperial-square-1.jpg.1280w.avif 1280w, assets/images/imperial-square/imperial-square-1.jpg.1920w.avif 1920w, assets/images/imperial-square/imperial-square-1.jpg.2560w.avif 2560w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/imperial-square/imperial-square-1.jpg.640w.webp 640w, assets/images/imperial-square/imperial-square-1.jpg.1280w.webp 1280w, assets/images/imperial-square/imperial-square-1.jpg.1920w.webp 1920w, assets/images/imperial-square/imperial-square-1.jpg.2560w.webp 2560w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="3048" height="3000" src="assets/images/imperial-square/imperial-square-1.jpg" alt="Imperial Square reception, the header frame again: built-up IMPERIAL SQUARE letters above a pale counter, cream cantilever guest chairs and a slatted plinth on a shag rug under a banded timber ceiling" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/imperial-square/imperial-square-1.jpg.640w.jpg 640w, assets/images/imperial-square/imperial-square-1.jpg.1280w.jpg 1280w, assets/images/imperial-square/imperial-square-1.jpg.1920w.jpg 1920w, assets/images/imperial-square/imperial-square-1.jpg.2560w.jpg 2560w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
@@ -227,11 +230,11 @@
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="moty.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/moty.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="moty.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/moty.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="moty.html" class="project-nav-link">&larr; Previous: MOTY</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="mig.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/mig.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="mig.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/mig.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="mig.html" class="project-nav-link">Next: MIG &rarr;</a>
       </span>
     </nav>

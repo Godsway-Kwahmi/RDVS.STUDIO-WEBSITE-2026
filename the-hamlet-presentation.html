@@ -86,11 +86,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -138,7 +139,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -148,8 +149,9 @@
 
     <div class="project-hero-media">
       <picture>
-<source srcset="assets/images/hamlet/hamlet-estate.jpg.webp" type="image/webp">
-<img src="assets/images/hamlet/hamlet-estate.jpg" alt="The Hamlet townhouses at dusk: cream cubic blocks under overshading rectangular portal frames, glass-balustraded terraces with planted edges and starburst spotlights, a diamond lattice screen, and a stone-clad ground floor whose carport holds a blue sedan." class="project-hero-img">
+<source srcset="assets/images/hamlet/hamlet-estate.jpg.640w.avif 640w, assets/images/hamlet/hamlet-estate.jpg.1280w.avif 1280w, assets/images/hamlet/hamlet-estate.jpg.1600w.avif 1600w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/hamlet/hamlet-estate.jpg.640w.webp 640w, assets/images/hamlet/hamlet-estate.jpg.1280w.webp 1280w, assets/images/hamlet/hamlet-estate.jpg.1600w.webp 1600w" sizes="100vw" type="image/webp">
+<img src="assets/images/hamlet/hamlet-estate.jpg" alt="The Hamlet townhouses at dusk: cream cubic blocks under overshading rectangular portal frames, glass-balustraded terraces with planted edges and starburst spotlights, a diamond lattice screen, and a stone-clad ground floor whose carport holds a blue sedan." class="project-hero-img" width="1600" height="2000" srcset="assets/images/hamlet/hamlet-estate.jpg.640w.jpg 640w, assets/images/hamlet/hamlet-estate.jpg.1280w.jpg 1280w, assets/images/hamlet/hamlet-estate.jpg.1600w.jpg 1600w" sizes="100vw">
       </picture>
     </div>
 
@@ -203,8 +205,9 @@
       </div>
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/hamlet/hamlet-estate.jpg.webp" type="image/webp">
-<img width="1600" height="2000" src="assets/images/hamlet/hamlet-estate.jpg" alt="The Hamlet townhouses at dusk: cream cubic blocks under overshading rectangular portal frames, glass-balustraded terraces with planted edges and starburst spotlights, a diamond lattice screen, and a stone-clad ground floor whose carport holds a blue sedan." class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/hamlet/hamlet-estate.jpg.640w.avif 640w, assets/images/hamlet/hamlet-estate.jpg.1280w.avif 1280w, assets/images/hamlet/hamlet-estate.jpg.1600w.avif 1600w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/hamlet/hamlet-estate.jpg.640w.webp 640w, assets/images/hamlet/hamlet-estate.jpg.1280w.webp 1280w, assets/images/hamlet/hamlet-estate.jpg.1600w.webp 1600w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1600" height="2000" src="assets/images/hamlet/hamlet-estate.jpg" alt="The Hamlet townhouses at dusk: cream cubic blocks under overshading rectangular portal frames, glass-balustraded terraces with planted edges and starburst spotlights, a diamond lattice screen, and a stone-clad ground floor whose carport holds a blue sedan." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/hamlet/hamlet-estate.jpg.640w.jpg 640w, assets/images/hamlet/hamlet-estate.jpg.1280w.jpg 1280w, assets/images/hamlet/hamlet-estate.jpg.1600w.jpg 1600w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
@@ -377,11 +380,11 @@
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="empire-tower.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/empire-tower.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="empire-tower.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/empire-tower.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="empire-tower.html" class="project-nav-link">&larr; Previous: Empire Tower</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="el-dor.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/el-dor.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="el-dor.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/el-dor.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="el-dor.html" class="project-nav-link">Next: El Dor &rarr;</a>
       </span>
     </nav>

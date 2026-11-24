@@ -84,11 +84,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -136,7 +137,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -146,8 +147,9 @@
 
     <div class="project-hero-media">
       <picture>
-<source srcset="assets/images/3aap/3aap-1.jpg.webp" type="image/webp">
-<img src="assets/images/3aap/3aap-1.jpg" alt="3AAP interior fit-out in progress: a tall white room under an exposed concrete ceiling and steel trusses, a worker standing on a makeshift plywood bench to fix a run of yellow overhead cabinets, black base units along the right wall and an open door to the courtyard at the far end" class="project-hero-img">
+<source srcset="assets/images/3aap/3aap-1.jpg.640w.avif 640w, assets/images/3aap/3aap-1.jpg.1080w.avif 1080w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/3aap/3aap-1.jpg.640w.webp 640w, assets/images/3aap/3aap-1.jpg.1080w.webp 1080w" sizes="100vw" type="image/webp">
+<img src="assets/images/3aap/3aap-1.jpg" alt="3AAP interior fit-out in progress: a tall white room under an exposed concrete ceiling and steel trusses, a worker standing on a makeshift plywood bench to fix a run of yellow overhead cabinets, black base units along the right wall and an open door to the courtyard at the far end" class="project-hero-img" width="1080" height="808" srcset="assets/images/3aap/3aap-1.jpg.640w.jpg 640w, assets/images/3aap/3aap-1.jpg.1080w.jpg 1080w" sizes="100vw">
       </picture>
     </div>
 
@@ -223,22 +225,26 @@
       </div>
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/3aap/3aap-3.jpg.webp" type="image/webp">
-<img width="809" height="1011" src="assets/images/3aap/3aap-3.jpg" alt="3AAP — the side passage between the building and a stone boundary wall: black doors and louvres set into white render banded with yellow and grey, air-conditioning units mounted low on the wall, a bucket and fresh paving in the foreground" class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/3aap/3aap-3.jpg.640w.avif 640w, assets/images/3aap/3aap-3.jpg.809w.avif 809w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/3aap/3aap-3.jpg.640w.webp 640w, assets/images/3aap/3aap-3.jpg.809w.webp 809w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="809" height="1011" src="assets/images/3aap/3aap-3.jpg" alt="3AAP — the side passage between the building and a stone boundary wall: black doors and louvres set into white render banded with yellow and grey, air-conditioning units mounted low on the wall, a bucket and fresh paving in the foreground" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/3aap/3aap-3.jpg.640w.jpg 640w, assets/images/3aap/3aap-3.jpg.809w.jpg 809w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1080" height="809" src="assets/images/3aap/3aap-4.jpg" alt="3AAP — the corner of the building from the yard: a yellow ground floor, white banding and a grey upper volume, with dark-framed glazing wrapping the corner and a neighbouring house beyond the boundary wall" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/3aap/3aap-4.jpg.webp" type="image/webp">
+<img width="1080" height="809" src="assets/images/3aap/3aap-4.jpg" alt="3AAP — the corner of the building from the yard: a yellow ground floor, white banding and a grey upper volume, with dark-framed glazing wrapping the corner and a neighbouring house beyond the boundary wall" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="purc.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/purc.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="purc.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/purc.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="purc.html" class="project-nav-link">&larr; Previous: PURC</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="afg.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/afg.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="afg.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/afg.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="afg.html" class="project-nav-link">Next: AFG Offices &rarr;</a>
       </span>
     </nav>

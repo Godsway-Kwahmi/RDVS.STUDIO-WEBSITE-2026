@@ -86,11 +86,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -138,7 +139,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -148,8 +149,9 @@
 
     <div class="project-hero-media">
       <picture>
-<source srcset="assets/images/kdmrd/kdmrd-hero.jpg.webp" type="image/webp">
-<img src="assets/images/kdmrd/kdmrd-hero.jpg" alt="KDMRD at dusk: the red cubic building seen across a wide paved street, its perforated brick-red screen wall glowing against a deep blue sky, glazed balconies lit on the upper floors, palm trees and traffic passing along the roadside." class="project-hero-img">
+<source srcset="assets/images/kdmrd/kdmrd-hero.jpg.640w.avif 640w, assets/images/kdmrd/kdmrd-hero.jpg.1280w.avif 1280w, assets/images/kdmrd/kdmrd-hero.jpg.1920w.avif 1920w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/kdmrd/kdmrd-hero.jpg.640w.webp 640w, assets/images/kdmrd/kdmrd-hero.jpg.1280w.webp 1280w, assets/images/kdmrd/kdmrd-hero.jpg.1920w.webp 1920w" sizes="100vw" type="image/webp">
+<img src="assets/images/kdmrd/kdmrd-hero.jpg" alt="KDMRD at dusk: the red cubic building seen across a wide paved street, its perforated brick-red screen wall glowing against a deep blue sky, glazed balconies lit on the upper floors, palm trees and traffic passing along the roadside." class="project-hero-img" width="1920" height="1447" srcset="assets/images/kdmrd/kdmrd-hero.jpg.640w.jpg 640w, assets/images/kdmrd/kdmrd-hero.jpg.1280w.jpg 1280w, assets/images/kdmrd/kdmrd-hero.jpg.1920w.jpg 1920w" sizes="100vw">
       </picture>
     </div>
 
@@ -203,8 +205,9 @@
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/kdmrd/kdmrd-3.jpg.webp" type="image/webp">
-<img width="1400" height="1055" src="assets/images/kdmrd/kdmrd-3.jpg" alt="Daylight exterior visualization: the red cube from across the road under a bright blue sky, showing its solid perforated end wall, the glazed banded side with balconies, a low stone plinth, palm trees and a pedestrian on the pavement." class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/kdmrd/kdmrd-3.jpg.640w.avif 640w, assets/images/kdmrd/kdmrd-3.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/kdmrd/kdmrd-3.jpg.640w.webp 640w, assets/images/kdmrd/kdmrd-3.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1400" height="1055" src="assets/images/kdmrd/kdmrd-3.jpg" alt="Daylight exterior visualization: the red cube from across the road under a bright blue sky, showing its solid perforated end wall, the glazed banded side with balconies, a low stone plinth, palm trees and a pedestrian on the pavement." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/kdmrd/kdmrd-3.jpg.640w.jpg 640w, assets/images/kdmrd/kdmrd-3.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
@@ -220,20 +223,26 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/kdmrd/kdmrd-4.jpg" alt="Street-level exterior render: the red building with a timber-slat panel on its flank sits among low residential houses behind a concrete boundary wall, a road and utility pole in front, under a pale daytime sky." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/kdmrd/kdmrd-4.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/kdmrd/kdmrd-4.jpg" alt="Street-level exterior render: the red building with a timber-slat panel on its flank sits among low residential houses behind a concrete boundary wall, a road and utility pole in front, under a pale daytime sky." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="841" src="assets/images/kdmrd/kdmrd-5.jpg" alt="Daylight exterior visualization from a corner: the red cube with its perforated screen and timber-lined openings, glass balconies catching the sun, set on a paved yard edged with young trees and a parked car under a blue sky." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/kdmrd/kdmrd-5.jpg.webp" type="image/webp">
+<img width="1400" height="841" src="assets/images/kdmrd/kdmrd-5.jpg" alt="Daylight exterior visualization from a corner: the red cube with its perforated screen and timber-lined openings, glass balconies catching the sun, set on a paved yard edged with young trees and a parked car under a blue sky." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="ert.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/ert.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="ert.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/ert.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="ert.html" class="project-nav-link">&larr; Previous: ERT</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="npa-reception-renders.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/npa-reception-renders.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="npa-reception-renders.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/npa-reception-renders.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="npa-reception-renders.html" class="project-nav-link">Next: NPA &rarr;</a>
       </span>
     </nav>

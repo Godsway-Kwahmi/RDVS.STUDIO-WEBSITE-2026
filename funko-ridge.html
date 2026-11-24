@@ -88,11 +88,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -140,7 +141,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -150,8 +151,9 @@
 
     <div class="project-hero-media">
       <picture>
-<source srcset="assets/images/funko-ridge/funko-ridge-hero.jpg.webp" type="image/webp">
-<img src="assets/images/funko-ridge/funko-ridge-hero.jpg" alt="Funko Ridge Residence vanity wall: twin rectangular basins on a dark floating cabinet under a backlit mirror, open shelf of folded black towels, wall-hung WC and bidet behind glass." class="project-hero-img">
+<source srcset="assets/images/funko-ridge/funko-ridge-hero.jpg.640w.avif 640w, assets/images/funko-ridge/funko-ridge-hero.jpg.1280w.avif 1280w, assets/images/funko-ridge/funko-ridge-hero.jpg.1920w.avif 1920w, assets/images/funko-ridge/funko-ridge-hero.jpg.2400w.avif 2400w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/funko-ridge/funko-ridge-hero.jpg.640w.webp 640w, assets/images/funko-ridge/funko-ridge-hero.jpg.1280w.webp 1280w, assets/images/funko-ridge/funko-ridge-hero.jpg.1920w.webp 1920w, assets/images/funko-ridge/funko-ridge-hero.jpg.2400w.webp 2400w" sizes="100vw" type="image/webp">
+<img src="assets/images/funko-ridge/funko-ridge-hero.jpg" alt="Funko Ridge Residence vanity wall: twin rectangular basins on a dark floating cabinet under a backlit mirror, open shelf of folded black towels, wall-hung WC and bidet behind glass." class="project-hero-img" width="2400" height="2240" srcset="assets/images/funko-ridge/funko-ridge-hero.jpg.640w.jpg 640w, assets/images/funko-ridge/funko-ridge-hero.jpg.1280w.jpg 1280w, assets/images/funko-ridge/funko-ridge-hero.jpg.1920w.jpg 1920w, assets/images/funko-ridge/funko-ridge-hero.jpg.2400w.jpg 2400w" sizes="100vw">
       </picture>
     </div>
 
@@ -201,13 +203,22 @@
 
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item" style="grid-column: 1 / -1;">
-        <video src="assets/videos/funko-ridge/funko-terrace.mp4" controls playsinline preload="metadata" class="gallery-video" poster="assets/images/funko-ridge/funko-terrace-frame.jpg"></video>
+        <video controls playsinline preload="metadata" class="gallery-video" poster="assets/images/funko-ridge/funko-terrace-frame.jpg">
+          <source src="assets/videos/funko-ridge/funko-terrace.webm" type="video/webm">
+          <source src="assets/videos/funko-ridge/funko-terrace.mp4" type="video/mp4">
+        </video>
       </div>
       <div class="gallery-item">
-        <video src="assets/videos/funko-ridge/funko-bedroom.mp4" controls playsinline preload="metadata" class="gallery-video"></video>
+        <video controls playsinline preload="metadata" class="gallery-video" poster="assets/videos/funko-ridge/funko-bedroom.poster.jpg">
+          <source src="assets/videos/funko-ridge/funko-bedroom.webm" type="video/webm">
+          <source src="assets/videos/funko-ridge/funko-bedroom.mp4" type="video/mp4">
+        </video>
       </div>
       <div class="gallery-item">
-        <video src="assets/videos/funko-ridge/funko-kitchen.mp4" controls playsinline preload="metadata" class="gallery-video" poster="assets/images/funko-ridge/funko-kitchen-frame.jpg"></video>
+        <video controls playsinline preload="metadata" class="gallery-video" poster="assets/images/funko-ridge/funko-kitchen-frame.jpg">
+          <source src="assets/videos/funko-ridge/funko-kitchen.webm" type="video/webm">
+          <source src="assets/videos/funko-ridge/funko-kitchen.mp4" type="video/mp4">
+        </video>
       </div>
       <div class="gallery-item">
         <picture>
@@ -222,7 +233,10 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="2400" height="3072" src="assets/images/funko-ridge/funko-ridge-6.jpg" alt="Funko Ridge Residence bathroom from the vanity: rain shower running behind glass against the black wall, freestanding tub beyond, white basins and bidet along the marble-look counter." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-6.jpg.webp" type="image/webp">
+<img width="2400" height="3072" src="assets/images/funko-ridge/funko-ridge-6.jpg" alt="Funko Ridge Residence bathroom from the vanity: rain shower running behind glass against the black wall, freestanding tub beyond, white basins and bidet along the marble-look counter." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -231,10 +245,16 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="1000" src="assets/images/funko-ridge/funko-ridge-7.jpg" alt="Funko Ridge Residence open kitchen: island with a lily vase and breakfast things under black disc pendants, flush pale door and a band of windows with roller blinds." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-7.jpg.webp" type="image/webp">
+<img width="1400" height="1000" src="assets/images/funko-ridge/funko-ridge-7.jpg" alt="Funko Ridge Residence open kitchen: island with a lily vase and breakfast things under black disc pendants, flush pale door and a band of windows with roller blinds." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/funko-ridge/funko-ridge-9.jpg" alt="Funko Ridge Residence living room from the sofa: two burnt-orange tub chairs at a low two-tone coffee table, black display shelving divider with vases and a bust, TV on the fluted grey media wall." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-9.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/funko-ridge/funko-ridge-9.jpg" alt="Funko Ridge Residence living room from the sofa: two burnt-orange tub chairs at a low two-tone coffee table, black display shelving divider with vases and a bust, TV on the fluted grey media wall." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -249,7 +269,10 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/funko-ridge/funko-ridge-12.jpg" alt="Funko Ridge Residence living room wide: grey sectional with rust and yellow cushions facing orange tub chairs and a low coffee table, TV and lit book ledge on the fluted wall, dining area beyond the shelving divider." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-12.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/funko-ridge/funko-ridge-12.jpg" alt="Funko Ridge Residence living room wide: grey sectional with rust and yellow cushions facing orange tub chairs and a low coffee table, TV and lit book ledge on the fluted wall, dining area beyond the shelving divider." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -264,7 +287,10 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/funko-ridge/funko-ridge-17.jpg" alt="Funko Ridge Residence living room from the armchairs: orange tub chairs and grey sectional around a white-and-walnut coffee table, TV on the fluted wall above a floating cabinet and lit book nook." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-17.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/funko-ridge/funko-ridge-17.jpg" alt="Funko Ridge Residence living room from the armchairs: orange tub chairs and grey sectional around a white-and-walnut coffee table, TV on the fluted wall above a floating cabinet and lit book nook." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -279,7 +305,10 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="840" src="assets/images/funko-ridge/funko-ridge-20.jpg" alt="Funko Ridge Residence living room from floor level: black-and-orange tub chairs seen from behind, grey sectional with mustard and rust cushions on a patchwork rug, TV on the fluted wall." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-20.jpg.webp" type="image/webp">
+<img width="1400" height="840" src="assets/images/funko-ridge/funko-ridge-20.jpg" alt="Funko Ridge Residence living room from floor level: black-and-orange tub chairs seen from behind, grey sectional with mustard and rust cushions on a patchwork rug, TV on the fluted wall." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -288,7 +317,10 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="887" src="assets/images/funko-ridge/funko-ridge-22.jpg" alt="Funko Ridge Residence kitchen from the appliance wall: stainless fridge and stacked ovens at right, pale island with lilies and glassware at left, black ring pendants under a band of windows." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-22.jpg.webp" type="image/webp">
+<img width="1400" height="887" src="assets/images/funko-ridge/funko-ridge-22.jpg" alt="Funko Ridge Residence kitchen from the appliance wall: stainless fridge and stacked ovens at right, pale island with lilies and glassware at left, black ring pendants under a band of windows." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -297,7 +329,10 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1200" height="1179" src="assets/images/funko-ridge/funko-ridge-24.jpg" alt="Funko Ridge Residence seating detail: orange tub chairs behind a low coffee table with dark glass carafes, black display shelving of vases and ornaments against the fluted media wall." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-24.jpg.webp" type="image/webp">
+<img width="1200" height="1179" src="assets/images/funko-ridge/funko-ridge-24.jpg" alt="Funko Ridge Residence seating detail: orange tub chairs behind a low coffee table with dark glass carafes, black display shelving of vases and ornaments against the fluted media wall." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -306,7 +341,10 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="788" src="assets/images/funko-ridge/funko-ridge-26.jpg" alt="Funko Ridge Residence kitchen from the dining side: white island with four quilted bar stools and a lily vase, walnut uppers and open shelving, stainless range and stacked ovens." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-26.jpg.webp" type="image/webp">
+<img width="1400" height="788" src="assets/images/funko-ridge/funko-ridge-26.jpg" alt="Funko Ridge Residence kitchen from the dining side: white island with four quilted bar stools and a lily vase, walnut uppers and open shelving, stainless range and stacked ovens." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -321,19 +359,34 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="881" src="assets/images/funko-ridge/funko-ridge-29.jpg" alt="Funko Ridge Residence kitchen and lounge divided by a column: black run with a gas hob and stone counter on one side, leather sectional on a red shag rug with a log table and cone lamp on the other." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-29.jpg.webp" type="image/webp">
+<img width="1400" height="881" src="assets/images/funko-ridge/funko-ridge-29.jpg" alt="Funko Ridge Residence kitchen and lounge divided by a column: black run with a gas hob and stone counter on one side, leather sectional on a red shag rug with a log table and cone lamp on the other." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1000" height="909" src="assets/images/funko-ridge/funko-ridge-30.jpg" alt="Funko Ridge Residence reading corner: black lounge chair draped with a knitted throw by a sheer-curtained window, fiddle-leaf fig in a white cylindrical planter, rooftops beyond the glass." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-30.jpg.webp" type="image/webp">
+<img width="1000" height="909" src="assets/images/funko-ridge/funko-ridge-30.jpg" alt="Funko Ridge Residence reading corner: black lounge chair draped with a knitted throw by a sheer-curtained window, fiddle-leaf fig in a white cylindrical planter, rooftops beyond the glass." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1200" height="1193" src="assets/images/funko-ridge/funko-ridge-31.jpg" alt="Funko Ridge Residence appliance wall: stainless fridge doors close up beside stacked built-in ovens and a gas range with a stockpot, walnut uppers over a pale counter." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-31.jpg.webp" type="image/webp">
+<img width="1200" height="1193" src="assets/images/funko-ridge/funko-ridge-31.jpg" alt="Funko Ridge Residence appliance wall: stainless fridge doors close up beside stacked built-in ovens and a gas range with a stockpot, walnut uppers over a pale counter." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="881" src="assets/images/funko-ridge/funko-ridge-32.jpg" alt="Funko Ridge Residence lounge from the desk: black sectional and ottoman on the red shag rug, wall-mounted TV above a floating white shelf, cone floor lamp and sheer curtains to a terrace." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-32.jpg.webp" type="image/webp">
+<img width="1400" height="881" src="assets/images/funko-ridge/funko-ridge-32.jpg" alt="Funko Ridge Residence lounge from the desk: black sectional and ottoman on the red shag rug, wall-mounted TV above a floating white shelf, cone floor lamp and sheer curtains to a terrace." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="880" src="assets/images/funko-ridge/funko-ridge-33.jpg" alt="Funko Ridge Residence bedroom from the nightstand: low black bed on a striped rug, task lamp and book at the head, fiddle-leaf fig by frosted blinds, lounge chair at the glazed wall with a city view." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-33.jpg.webp" type="image/webp">
+<img width="1400" height="880" src="assets/images/funko-ridge/funko-ridge-33.jpg" alt="Funko Ridge Residence bedroom from the nightstand: low black bed on a striped rug, task lamp and book at the head, fiddle-leaf fig by frosted blinds, lounge chair at the glazed wall with a city view." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -342,23 +395,32 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="880" src="assets/images/funko-ridge/funko-ridge-35.jpg" alt="Funko Ridge Residence wardrobe wall: white sliding-door built-in with open bays of folded linens and hanging shirts, low black bed and leather ottoman in front, armchair at the window." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-35.jpg.webp" type="image/webp">
+<img width="1400" height="880" src="assets/images/funko-ridge/funko-ridge-35.jpg" alt="Funko Ridge Residence wardrobe wall: white sliding-door built-in with open bays of folded linens and hanging shirts, low black bed and leather ottoman in front, armchair at the window." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="1000" src="assets/images/funko-ridge/funko-ridge-37.jpg" alt="Funko Ridge Residence kitchen from the stools: pale island with four quilted bar stools and a lily vase under black disc pendants, perimeter run with dark shelving and a stainless fridge." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-37.jpg.webp" type="image/webp">
+<img width="1400" height="1000" src="assets/images/funko-ridge/funko-ridge-37.jpg" alt="Funko Ridge Residence kitchen from the stools: pale island with four quilted bar stools and a lily vase under black disc pendants, perimeter run with dark shelving and a stainless fridge." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1400" height="880" src="assets/images/funko-ridge/funko-ridge-38.jpg" alt="Funko Ridge Residence bedroom from the window: low black bed with a leather bench at the foot on a striped rug, backlit bird canvas above the headboard, sliding wardrobe open at one side." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/funko-ridge/funko-ridge-38.jpg.webp" type="image/webp">
+<img width="1400" height="880" src="assets/images/funko-ridge/funko-ridge-38.jpg" alt="Funko Ridge Residence bedroom from the window: low black bed with a leather bench at the foot on a striped rug, backlit bird canvas above the headboard, sliding wardrobe open at one side." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="frontier-filling-station.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/frontier-filling-station.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="frontier-filling-station.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/frontier-filling-station.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="frontier-filling-station.html" class="project-nav-link">&larr; Previous: Frontier Filling Station</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="naadei-villas.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/naadei-villas.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="naadei-villas.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/naadei-villas.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="naadei-villas.html" class="project-nav-link">Next: Naadei Villas &rarr;</a>
       </span>
     </nav>

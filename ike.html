@@ -83,11 +83,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -135,7 +136,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -144,7 +145,11 @@
     </header>
 
     <div class="project-hero-media">
-      <img src="assets/images/ike/ike-1.jpg" alt="Bedroom visualization: a deep red feature wall behind a brown-covered bed, dark timber panelling and heavy drapes either side, three framed prints above the headboard, table lamps at both ends and a glowing gold ceiling recess overhead." class="project-hero-img">
+      <picture>
+<source srcset="assets/images/ike/ike-1.jpg.640w.avif 640w, assets/images/ike/ike-1.jpg.1280w.avif 1280w, assets/images/ike/ike-1.jpg.1384w.avif 1384w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/ike/ike-1.jpg.640w.webp 640w, assets/images/ike/ike-1.jpg.1280w.webp 1280w, assets/images/ike/ike-1.jpg.1384w.webp 1384w" sizes="100vw" type="image/webp">
+<img src="assets/images/ike/ike-1.jpg" alt="Bedroom visualization: a deep red feature wall behind a brown-covered bed, dark timber panelling and heavy drapes either side, three framed prints above the headboard, table lamps at both ends and a glowing gold ceiling recess overhead." class="project-hero-img" width="1384" height="996" srcset="assets/images/ike/ike-1.jpg.640w.jpg 640w, assets/images/ike/ike-1.jpg.1280w.jpg 1280w, assets/images/ike/ike-1.jpg.1384w.jpg 1384w" sizes="100vw">
+      </picture>
     </div>
 
     <div class="project-content-grid">
@@ -196,13 +201,23 @@
 
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
-        <img width="1384" height="996" src="assets/images/ike/ike-1.jpg" alt="Bedroom visualization: a deep red feature wall behind a brown-covered bed, dark timber panelling and heavy drapes either side, three framed prints above the headboard, table lamps at both ends and a glowing gold ceiling recess overhead." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/ike/ike-1.jpg.640w.avif 640w, assets/images/ike/ike-1.jpg.1280w.avif 1280w, assets/images/ike/ike-1.jpg.1384w.avif 1384w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/ike/ike-1.jpg.640w.webp 640w, assets/images/ike/ike-1.jpg.1280w.webp 1280w, assets/images/ike/ike-1.jpg.1384w.webp 1384w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1384" height="996" src="assets/images/ike/ike-1.jpg" alt="Bedroom visualization: a deep red feature wall behind a brown-covered bed, dark timber panelling and heavy drapes either side, three framed prints above the headboard, table lamps at both ends and a glowing gold ceiling recess overhead." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/ike/ike-1.jpg.640w.jpg 640w, assets/images/ike/ike-1.jpg.1280w.jpg 1280w, assets/images/ike/ike-1.jpg.1384w.jpg 1384w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1386" height="772" src="assets/images/ike/ike-2.jpg" alt="Kitchen visualization in black gloss and lime green: a U of low cabinets with a green splashback and matching counter strip, white bar stools at a breakfast peninsula, glossy white tile floor and small windows onto foliage." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/ike/ike-2.jpg.webp" type="image/webp">
+<img width="1386" height="772" src="assets/images/ike/ike-2.jpg" alt="Kitchen visualization in black gloss and lime green: a U of low cabinets with a green splashback and matching counter strip, white bar stools at a breakfast peninsula, glossy white tile floor and small windows onto foliage." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1370" height="1424" src="assets/images/ike/ike-3.jpg" alt="Double-height living room visualization: a cream leather sofa and glass tables on herringbone parquet beneath a pitched timber roof with exposed trusses, a planted mezzanine ledge above, square recessed downlight clusters and a wall-mounted screen." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/ike/ike-3.jpg.webp" type="image/webp">
+<img width="1370" height="1424" src="assets/images/ike/ike-3.jpg" alt="Double-height living room visualization: a cream leather sofa and glass tables on herringbone parquet beneath a pitched timber roof with exposed trusses, a planted mezzanine ledge above, square recessed downlight clusters and a wall-mounted screen." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 

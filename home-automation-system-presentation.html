@@ -88,11 +88,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -140,7 +141,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -149,7 +150,11 @@
     </header>
 
     <div class="project-hero-media hero-fit-wide" style="aspect-ratio: 2400/1350;">
-      <img src="assets/images/senseble/senseble-hero.jpg" alt="Material study seen from the socket side: white body, oak cheek carrying the connectors, the switch wells moulded into the wedge and the dial laid into its slot." class="project-hero-img">
+      <picture>
+<source srcset="assets/images/senseble/senseble-hero.jpg.640w.avif 640w, assets/images/senseble/senseble-hero.jpg.1280w.avif 1280w, assets/images/senseble/senseble-hero.jpg.1920w.avif 1920w, assets/images/senseble/senseble-hero.jpg.2400w.avif 2400w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/senseble/senseble-hero.jpg.640w.webp 640w, assets/images/senseble/senseble-hero.jpg.1280w.webp 1280w, assets/images/senseble/senseble-hero.jpg.1920w.webp 1920w, assets/images/senseble/senseble-hero.jpg.2400w.webp 2400w" sizes="100vw" type="image/webp">
+<img src="assets/images/senseble/senseble-hero.jpg" alt="Material study seen from the socket side: white body, oak cheek carrying the connectors, the switch wells moulded into the wedge and the dial laid into its slot." class="project-hero-img" width="2400" height="1350" srcset="assets/images/senseble/senseble-hero.jpg.640w.jpg 640w, assets/images/senseble/senseble-hero.jpg.1280w.jpg 1280w, assets/images/senseble/senseble-hero.jpg.1920w.jpg 1920w, assets/images/senseble/senseble-hero.jpg.2400w.jpg 2400w" sizes="100vw">
+      </picture>
     </div>
 
     <div class="project-content-grid">
@@ -210,11 +215,17 @@
       </div>
       
       <div class="gallery-item">
-        <img width="2400" height="1349" src="assets/images/senseble/senseble-1.jpg" alt="Three-quarter view of the Senseble control panel from behind: a white body with solid oak cheeks, a wide touchscreen set into the sloped face, a rotary dial at the near corner and a bank of USB sockets recessed into the oak." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-1.jpg.webp" type="image/webp">
+<img width="2400" height="1349" src="assets/images/senseble/senseble-1.jpg" alt="Three-quarter view of the Senseble control panel from behind: a white body with solid oak cheeks, a wide touchscreen set into the sloped face, a rotary dial at the near corner and a bank of USB sockets recessed into the oak." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-3.jpg" alt="The assembled retail carton standing alone, its gold roofline and square mark reading as a house on an otherwise plain white surface." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-3.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-3.jpg" alt="The assembled retail carton standing alone, its gold roofline and square mark reading as a house on an otherwise plain white surface." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <!-- The Panel -->
@@ -224,59 +235,101 @@
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-4.jpg" alt="Unfinished clay model of the two housing shells laid open, showing the screen aperture, the dial well and the snap-fit ribs along the rim." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-4.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-4.jpg" alt="Unfinished clay model of the two housing shells laid open, showing the screen aperture, the dial well and the snap-fit ribs along the rim." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-5.jpg" alt="Clay model of the assembled panel from the front corner: the screen sits flush in the sloped face with the rotary dial raised at the left and the port openings moulded into the flank." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-5.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-5.jpg" alt="Clay model of the assembled panel from the front corner: the screen sits flush in the sloped face with the rotary dial raised at the left and the port openings moulded into the flank." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-6.jpg" alt="Rear three-quarter clay model showing the port bank moulded into the housing - HDMI, micro-USB and audio on the flank, three USB sockets behind." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-6.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-6.jpg" alt="Rear three-quarter clay model showing the port bank moulded into the housing - HDMI, micro-USB and audio on the flank, three USB sockets behind." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-7.jpg" alt="Clay model from the port side with a two-by-two grid of square switch openings moulded into the wedge, the dial raised at the far end and the screen catching a soft raking light." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-7.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-7.jpg" alt="Clay model from the port side with a two-by-two grid of square switch openings moulded into the wedge, the dial raised at the far end and the screen catching a soft raking light." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-8.jpg" alt="High clay study of a flatter variant: the dial swings in an elongated slot at the right, a two-by-two switch well sits at the left of the screen and the whole body tapers to the desk." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-8.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-8.jpg" alt="High clay study of a flatter variant: the dial swings in an elongated slot at the right, a two-by-two switch well sits at the left of the screen and the whole body tapers to the desk." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-9.jpg" alt="Flatter housing variant in clay, the dial recessed into a circular well and the screen tilted toward the viewer." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-9.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-9.jpg" alt="Flatter housing variant in clay, the dial recessed into a circular well and the screen tilted toward the viewer." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-10.jpg" alt="Material study seen from the socket side: white body, oak cheek carrying the connectors, the switch wells moulded into the wedge and the dial laid into its slot." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-10.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-10.jpg" alt="Material study seen from the socket side: white body, oak cheek carrying the connectors, the switch wells moulded into the wedge and the dial laid into its slot." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-11.jpg" alt="Close detail of the connection edge - HDMI, audio jack and the USB bank set into the oak flank, with the translucent port cover lifted away." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-11.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-11.jpg" alt="Close detail of the connection edge - HDMI, audio jack and the USB bank set into the oak flank, with the translucent port cover lifted away." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-12.jpg" alt="Low raking view along the oak base: the dial at one end, the screen reflecting a soft studio light, and the white housing curving down into the wood." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-12.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-12.jpg" alt="Low raking view along the oak base: the dial at one end, the screen reflecting a soft studio light, and the white housing curving down into the wood." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-13.jpg" alt="Close view along the mounting edge: a white port plate carrying HDMI, micro-USB and audio between the oak cheeks, with the switch wells running away to the right." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-13.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-13.jpg" alt="Close view along the mounting edge: a white port plate carrying HDMI, micro-USB and audio between the oak cheeks, with the switch wells running away to the right." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-14.jpg" alt="The panel clipped to a white steel wall bracket, showing how the unit hangs on the plate and the cable drops clear behind it." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-14.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-14.jpg" alt="The panel clipped to a white steel wall bracket, showing how the unit hangs on the plate and the cable drops clear behind it." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-15.jpg" alt="The rotary dial as a separate part: a turned cylinder on a short captive cable, rendered in clay against a grey ground." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-15.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-15.jpg" alt="The rotary dial as a separate part: a turned cylinder on a short captive cable, rendered in clay against a grey ground." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-16.jpg" alt="Clay model of the single-board computer the housing is built around, its GPIO header, HDMI and stacked USB ports visible on the board edge." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-16.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-16.jpg" alt="Clay model of the single-board computer the housing is built around, its GPIO header, HDMI and stacked USB ports visible on the board edge." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-17.jpg" alt="The display element alone, a dark rectangular panel standing on its edge against a grey studio ground." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-17.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-17.jpg" alt="The display element alone, a dark rectangular panel standing on its edge against a grey studio ground." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <!-- Charger and Cable -->
@@ -286,15 +339,24 @@
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-20.jpg" alt="Three square cable boxes in a row, each holding a coiled flat cable wound round a moulded clip." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-20.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-20.jpg" alt="Three square cable boxes in a row, each holding a coiled flat cable wound round a moulded clip." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-21.jpg" alt="The charger as a two-part stacking cube with the cable tail fed out through the slit between the halves." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-21.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-21.jpg" alt="The charger as a two-part stacking cube with the cable tail fed out through the slit between the halves." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="1400" src="assets/images/senseble/senseble-22.jpg" alt="The charger block plugged into a wall socket, its cable rising in a clean line to the panel above." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-22.jpg.webp" type="image/webp">
+<img width="1400" height="1400" src="assets/images/senseble/senseble-22.jpg" alt="The charger block plugged into a wall socket, its cable rising in a clean line to the panel above." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <!-- Packaging -->
@@ -304,15 +366,24 @@
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-23.jpg" alt="Primary package in clay: the moulded tray with a circular recess for the dial, its dimpled cushioning lid laid beside it." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-23.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-23.jpg" alt="Primary package in clay: the moulded tray with a circular recess for the dial, its dimpled cushioning lid laid beside it." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-24.jpg" alt="The primary tray stood on its edge with the dimpled liner and the end cap arranged around it, showing how the parts nest." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-24.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-24.jpg" alt="The primary tray stood on its edge with the dimpled liner and the end cap arranged around it, showing how the parts nest." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       
       <div class="gallery-item">
-        <img width="1400" height="787" src="assets/images/senseble/senseble-25.jpg" alt="Secondary packaging: two angular cartons that meet to form a pitched roofline, printed with a gold band and a small gold square." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/senseble/senseble-25.jpg.webp" type="image/webp">
+<img width="1400" height="787" src="assets/images/senseble/senseble-25.jpg" alt="Secondary packaging: two angular cartons that meet to form a pitched roofline, printed with a gold band and a small gold square." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <!-- Interface -->

@@ -86,11 +86,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -138,7 +139,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -148,8 +149,9 @@
 
     <div class="project-hero-media hero-fit-wide" style="aspect-ratio: 2400/1440;">
       <picture>
-<source srcset="assets/images/hfa/hfa-6.jpg.webp" type="image/webp">
-<img src="assets/images/hfa/hfa-6.jpg" alt="A rendered living space seen through an opening, a grey sofa against a dark feature wall with a timber cabinet above, and a white dining set to the left. A glass door reflects at the right, and recessed ceiling spots light the pale floor." class="project-hero-img">
+<source srcset="assets/images/hfa/hfa-6.jpg.640w.avif 640w, assets/images/hfa/hfa-6.jpg.1280w.avif 1280w, assets/images/hfa/hfa-6.jpg.1920w.avif 1920w, assets/images/hfa/hfa-6.jpg.2400w.avif 2400w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/hfa/hfa-6.jpg.640w.webp 640w, assets/images/hfa/hfa-6.jpg.1280w.webp 1280w, assets/images/hfa/hfa-6.jpg.1920w.webp 1920w, assets/images/hfa/hfa-6.jpg.2400w.webp 2400w" sizes="100vw" type="image/webp">
+<img src="assets/images/hfa/hfa-6.jpg" alt="A rendered living space seen through an opening, a grey sofa against a dark feature wall with a timber cabinet above, and a white dining set to the left. A glass door reflects at the right, and recessed ceiling spots light the pale floor." class="project-hero-img" width="2400" height="1440" srcset="assets/images/hfa/hfa-6.jpg.640w.jpg 640w, assets/images/hfa/hfa-6.jpg.1280w.jpg 1280w, assets/images/hfa/hfa-6.jpg.1920w.jpg 1920w, assets/images/hfa/hfa-6.jpg.2400w.jpg 2400w" sizes="100vw">
       </picture>
     </div>
 
@@ -207,12 +209,16 @@
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/hfa/hfa-6.jpg.webp" type="image/webp">
-<img width="2400" height="1440" src="assets/images/hfa/hfa-6.jpg" alt="A rendered living space seen through an opening, a grey sofa against a dark feature wall with a timber cabinet above, and a white dining set to the left. A glass door reflects at the right, and recessed ceiling spots light the pale floor." class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/hfa/hfa-6.jpg.640w.avif 640w, assets/images/hfa/hfa-6.jpg.1280w.avif 1280w, assets/images/hfa/hfa-6.jpg.1920w.avif 1920w, assets/images/hfa/hfa-6.jpg.2400w.avif 2400w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/hfa/hfa-6.jpg.640w.webp 640w, assets/images/hfa/hfa-6.jpg.1280w.webp 1280w, assets/images/hfa/hfa-6.jpg.1920w.webp 1920w, assets/images/hfa/hfa-6.jpg.2400w.webp 2400w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="2400" height="1440" src="assets/images/hfa/hfa-6.jpg" alt="A rendered living space seen through an opening, a grey sofa against a dark feature wall with a timber cabinet above, and a white dining set to the left. A glass door reflects at the right, and recessed ceiling spots light the pale floor." class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/hfa/hfa-6.jpg.640w.jpg 640w, assets/images/hfa/hfa-6.jpg.1280w.jpg 1280w, assets/images/hfa/hfa-6.jpg.1920w.jpg 1920w, assets/images/hfa/hfa-6.jpg.2400w.jpg 2400w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="2400" height="1520" src="assets/images/hfa/hfa-1.jpg" alt="A rendered modern bedroom with a low bed dressed in grey and taupe linens, against a chocolate-brown accent wall carrying a wall-mounted television above a floating white console. Sheer curtains frame a tall window, and a black ottoman sits at the foot." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/hfa/hfa-1.jpg.webp" type="image/webp">
+<img width="2400" height="1520" src="assets/images/hfa/hfa-1.jpg" alt="A rendered modern bedroom with a low bed dressed in grey and taupe linens, against a chocolate-brown accent wall carrying a wall-mounted television above a floating white console. Sheer curtains frame a tall window, and a black ottoman sits at the foot." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -221,7 +227,10 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="2400" height="1520" src="assets/images/hfa/hfa-2.jpg" alt="A rendered master bedroom, the bed facing a tall brown feature panel with a wall-mounted television and a low white console. An open walk-in wardrobe with hanging clothes is visible to the left, with a dark armchair, floor lamp and framed art." class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/hfa/hfa-2.jpg.webp" type="image/webp">
+<img width="2400" height="1520" src="assets/images/hfa/hfa-2.jpg" alt="A rendered master bedroom, the bed facing a tall brown feature panel with a wall-mounted television and a low white console. An open walk-in wardrobe with hanging clothes is visible to the left, with a dark armchair, floor lamp and framed art." class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
         <picture>
@@ -275,11 +284,11 @@
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="ela-b.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/ela-b.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="ela-b.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/ela-b.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="ela-b.html" class="project-nav-link">&larr; Previous: Ela B</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="margin.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/margin.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="margin.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/margin.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="margin.html" class="project-nav-link">Next: Margin &rarr;</a>
       </span>
     </nav>

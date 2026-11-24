@@ -85,11 +85,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261122b">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
 </head>
 <body>
 
   <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
@@ -137,7 +138,7 @@
     </div>
   </header>
 
-  <main class="project-detail-container">
+  <main id="main-content" class="project-detail-container" tabindex="-1">
     <a href="work.html" class="project-back-link">&larr; Back to all work</a>
 
     <header class="project-hero-header">
@@ -147,8 +148,9 @@
 
     <div class="project-hero-media hero-fit-wide" style="aspect-ratio: 1600/900;">
       <picture>
-<source srcset="assets/images/csm/csm-1-desktop.jpg.webp" type="image/webp">
-<img src="assets/images/csm/csm-1-desktop.jpg" alt="The office seen along its workstation run: an all-in-one computer on a long white desk beneath white floating cabinets and a dark photographic wainscot, a chrome-framed task chair drawn out over a dark marble floor, a second workstation and an oversized wall clock on the far wall, and a glass-topped meeting table ringed with black chairs before an orange photo-collage feature wall" class="project-hero-img">
+<source srcset="assets/images/csm/csm-1-desktop.jpg.640w.avif 640w, assets/images/csm/csm-1-desktop.jpg.1280w.avif 1280w, assets/images/csm/csm-1-desktop.jpg.1600w.avif 1600w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/csm/csm-1-desktop.jpg.640w.webp 640w, assets/images/csm/csm-1-desktop.jpg.1280w.webp 1280w, assets/images/csm/csm-1-desktop.jpg.1600w.webp 1600w" sizes="100vw" type="image/webp">
+<img src="assets/images/csm/csm-1-desktop.jpg" alt="The office seen along its workstation run: an all-in-one computer on a long white desk beneath white floating cabinets and a dark photographic wainscot, a chrome-framed task chair drawn out over a dark marble floor, a second workstation and an oversized wall clock on the far wall, and a glass-topped meeting table ringed with black chairs before an orange photo-collage feature wall" class="project-hero-img" width="1600" height="900" srcset="assets/images/csm/csm-1-desktop.jpg.640w.jpg 640w, assets/images/csm/csm-1-desktop.jpg.1280w.jpg 1280w, assets/images/csm/csm-1-desktop.jpg.1600w.jpg 1600w" sizes="100vw">
       </picture>
     </div>
 
@@ -202,8 +204,9 @@
     <section class="project-gallery-grid" aria-label="Project detail gallery">
       <div class="gallery-item">
         <picture>
-<source srcset="assets/images/csm/csm-1.jpg.webp" type="image/webp">
-<img width="1962" height="1701" src="assets/images/csm/csm-1.jpg" alt="The full floor from the workstation end: two all-in-one computers on white built-in desks beneath floating cabinets, a dark photographic dado along the wall, chrome task chairs on a dark marble floor, the glass meeting table to the right and an orange photo-collage wall beside a mirrored partition, with an oversized clock on the pale far wall" class="gallery-img" loading="lazy" decoding="async">
+<source srcset="assets/images/csm/csm-1.jpg.640w.avif 640w, assets/images/csm/csm-1.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/csm/csm-1.jpg.640w.webp 640w, assets/images/csm/csm-1.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1962" height="1701" src="assets/images/csm/csm-1.jpg" alt="The full floor from the workstation end: two all-in-one computers on white built-in desks beneath floating cabinets, a dark photographic dado along the wall, chrome task chairs on a dark marble floor, the glass meeting table to the right and an orange photo-collage wall beside a mirrored partition, with an oversized clock on the pale far wall" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/csm/csm-1.jpg.640w.jpg 640w, assets/images/csm/csm-1.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
         </picture>
       </div>
       <div class="gallery-item">
@@ -219,20 +222,26 @@
         </picture>
       </div>
       <div class="gallery-item">
-        <img width="1962" height="1701" src="assets/images/csm/csm-5.jpg" alt="The waiting corner: a two-seat grey leather sofa set against a full-height wall of archival photographs overprinted in orange duotone, a tall planter of green at the right, dark marble floor, and a frosted-band glass partition with the meeting chairs visible beyond" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/csm/csm-5.jpg.webp" type="image/webp">
+<img width="1962" height="1701" src="assets/images/csm/csm-5.jpg" alt="The waiting corner: a two-seat grey leather sofa set against a full-height wall of archival photographs overprinted in orange duotone, a tall planter of green at the right, dark marble floor, and a frosted-band glass partition with the meeting chairs visible beyond" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
       <div class="gallery-item">
-        <img width="1962" height="2158" src="assets/images/csm/csm-3.jpg" alt="The corridor: an oversized dark wall clock lettered only at the twelve, nine and six on a pale wall, a black ceiling baffle studded with downlights running toward a copier at the far end, grey marble floor tiles, and a frosted-band glass partition looking into the office" class="gallery-img" loading="lazy">
+        <picture>
+<source srcset="assets/images/csm/csm-3.jpg.webp" type="image/webp">
+<img width="1962" height="2158" src="assets/images/csm/csm-3.jpg" alt="The corridor: an oversized dark wall clock lettered only at the twelve, nine and six on a pale wall, a black ceiling baffle studded with downlights running toward a copier at the far end, grey marble floor tiles, and a frosted-band glass partition looking into the office" class="gallery-img" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
 
     <nav class="project-nav-footer" aria-label="Project pagination">
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="ppa-ghana-competition.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/ppa-ghana-competition.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="ppa-ghana-competition.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/ppa-ghana-competition.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="ppa-ghana-competition.html" class="project-nav-link">&larr; Previous: PPA Ghana Competition</a>
       </span>
       <span class="project-nav-item">
-        <a class="project-nav-thumb" href="avalon.html" tabindex="-1" aria-hidden="true"><img src="assets/nav-thumbs/avalon.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
+        <a class="project-nav-thumb" href="avalon.html" tabindex="-1" aria-hidden="true"><img class="project-nav-thumb-img" src="assets/nav-thumbs/avalon.jpg" width="320" height="200" alt="" loading="lazy" decoding="async"></a>
         <a href="avalon.html" class="project-nav-link">Next: Avalon &rarr;</a>
       </span>
     </nav>
