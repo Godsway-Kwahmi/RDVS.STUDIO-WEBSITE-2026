@@ -89,6 +89,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     'gh-phot-awards.html': ['design', 'cgi'],
     'giffard-park.html': ['design', 'cgi'],
     'glow-in-the-dark.html': ['design', 'cgi'],
+    'haustalks.html': ['design'],
     'hfa.html': ['design', 'cgi'],
     'hfc-tvc.html': ['design', 'vfx'],
     'hola.html': ['cgi'],
@@ -1526,26 +1527,6 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
       },
       {
-        id: 'enda-accra-mall-plate10',
-        title: 'Enda - Accra Mall',
-        category: 'Interior Design, Industrial & Furniture Design, Graphic Design & Architectural Visualization — 2014',
-        service: 'Interior Design, Industrial & Furniture Design, Graphic Design & Architectural Visualization',
-        discipline: 'interiors',
-        imageUrl: 'assets/images/enda-accra-mall/enda-accra-mall-11.jpg',
-        fit: 'contain',
-        desktopWidth: 800,
-        mobilePosition: 'center',
-        projectUrl: 'enda-accra-mall.html',
-        desc: 'Curved glass pastry counter detail showcasing baked goods with clean interior lighting.',
-        specs: {
-          client: 'ENDA Foods',
-          scope: 'Detail of the curved glass pastry counter and its internal lighting.',
-          team: 'Jude Abbey, Jude Nyoagbe, Kuukuwa Manful, Winfred Atieku, Randy Biney',
-          year: '2014',
-          disciplines: ['Interior Design', 'Industrial & Furniture Design', 'Graphic Design', 'Architectural Visualization']
-        }
-      },
-      {
         id: 'enda-accra-mall-plate11',
         title: 'Enda - Accra Mall',
         category: 'Interior Design, Industrial & Furniture Design, Graphic Design & Architectural Visualization — 2014',
@@ -1960,25 +1941,6 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
       },
       {
-        id: 'el-dor-7',
-        title: 'El Dor',
-        category: 'Interior Design & Architectural Visualization — 2018',
-        service: 'Interior Design & Architectural Visualization',
-        discipline: 'interiors',
-        imageUrl: 'assets/images/el-dor/el-dor-7.jpg',
-        mobilePosition: 'center',
-        mobileFit: 'contain',
-        projectUrl: 'el-dor.html',
-        desc: 'A fifteen-plate interior design and 3D visualization set from 2018 for El D Or, a boutique hotel in the Cantonments area of Accra, moving from a sculptural lounge and marble lobby to dark jewel-toned guest suites.',
-        specs: {
-          client: 'Private Client',
-          scope: 'Interior design and photorealistic 3D visualization for a hotel presentation.',
-          team: 'RDVS. DESIGN',
-          year: '2018',
-          disciplines: '[\'Interior Design   Architectural Visualization\']'
-        }
-      },
-      {
         id: 'afg-4',
         title: 'AFG Offices',
         category: 'Interior Design, 3D Visualization, Graphic Design, Industrial & Furniture Design & Construction — 2019',
@@ -2288,29 +2250,6 @@ document.addEventListener('DOMContentLoaded', async () => {
         imageUrl: 'assets/images/la-beach-towers/608305180_18551338825012667_1648170342465681991_n.jpg',
         fit: 'cover',
         mobilePosition: 'center',
-        projectUrl: 'la-beach-towers.html',
-        desc: 'Interior design and 3D visualization for La Beach Towers, a seaside development in Ghana — modeling and rendering the living, dining, and private quarters in photoreal detail.',
-        specs: {
-          client: 'Private Client',
-          scope: 'Interior Design & 3D Visualization (Modeling & Rendering)',
-          team: 'RDVS Team',
-          year: '2013',
-          disciplines: ['3D Visualization']
-        }
-      },
-      {
-        id: 'la-beach-towers-plate5',
-        title: 'La Beach Towers',
-        category: '3D Visualization — 2013',
-        service: '3D Visualization',
-        discipline: 'interiors',
-        imageUrl: 'assets/images/la-beach-towers/G_1R3UmbUAITQo5.jpg',
-        fit: 'contain',
-        desktopWidth: 1200,
-        desktopShiftX: 60,
-        desktopShiftY: 50,
-        mobilePosition: 'center',
-        mobileFit: 'contain',
         projectUrl: 'la-beach-towers.html',
         desc: 'Interior design and 3D visualization for La Beach Towers, a seaside development in Ghana — modeling and rendering the living, dining, and private quarters in photoreal detail.',
         specs: {
@@ -6206,6 +6145,46 @@ document.addEventListener('DOMContentLoaded', async () => {
           team: 'Modelling: Winfred Atieku, Jude Abbey + Jude Nyoagbe | Texturing + Lighting + Shading: Jude Nyoagbe | Rendering: Jude Nyoagbe | Post Processing: Randy Biney',
           year: '2015',
           disciplines: '[\'3D Visualization\']'
+        }
+      },
+      {
+        id: 'haustalks',
+        title: 'Haustalks',
+        category: 'Brand Identity / Graphic Design — 2019',
+        service: 'Brand Identity & Graphic Design',
+        discipline: 'graphic',
+        imageUrl: 'assets/images/haustalks/haustalks-1.jpg',
+        mobilePosition: 'center',
+        mobileFit: 'contain',
+        projectUrl: 'haustalks.html',
+        desc: 'Identity and campaign plates for Haustalks, an advice service that puts a client in touch with a named building professional — a red speech-bubble monogram set into rendered scenes of steel and stone.',
+        specs: {
+          client: 'Haustalks',
+          scope: 'Brand Identity & Graphic Design',
+          team: 'RDVS Team',
+          location: 'Accra, Ghana',
+          year: '2019',
+          disciplines: ['Graphic Design']
+        }
+      },
+      {
+        id: 'haustalks-plate2',
+        title: 'Haustalks',
+        category: 'Brand Identity / Graphic Design — 2019',
+        service: 'Brand Identity & Graphic Design',
+        discipline: 'graphic',
+        imageUrl: 'assets/images/haustalks/haustalks-2.jpg',
+        mobilePosition: 'center',
+        mobileFit: 'contain',
+        projectUrl: 'haustalks.html',
+        desc: 'Identity and campaign plates for Haustalks, an advice service that puts a client in touch with a named building professional — a red speech-bubble monogram set into rendered scenes of steel and stone.',
+        specs: {
+          client: 'Haustalks',
+          scope: 'Brand Identity & Graphic Design',
+          team: 'RDVS Team',
+          location: 'Accra, Ghana',
+          year: '2019',
+          disciplines: ['Graphic Design']
         }
       },
       {
