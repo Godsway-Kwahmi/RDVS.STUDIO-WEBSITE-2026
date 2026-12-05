@@ -8830,7 +8830,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       // on this slide, so what both routes mirror now is that film and the film's own frames.
       ...NEWS_FILMS['we-have-updated-our-website.html'],
       projectUrl: 'we-have-updated-our-website.html',
-      desc: 'RDVS Studios launches an updated digital platform documenting our multidisciplinary architecture, interior design, 3D visualization, visual effects, and turnkey build practices.',
+      desc: 'RDVS Studios launches an updated digital platform documenting our multidisciplinary design, interior spatial design, 3D architectural visualization, visual effects, and design + build work — including collaborations with partner architects.',
       specs: {
         client: 'RDVS Studios',
         scope: 'News / Editorial',

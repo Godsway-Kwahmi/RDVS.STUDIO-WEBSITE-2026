@@ -49,6 +49,29 @@ ORG_SCHEMA = {
     "name": "RDVS Studios",
     "alternateName": ["RDVS", "RDVS Studio"],
     "url": f"{SITE_URL}/",
+    "description": (
+        "Revival Design + VFX Studios (RDVS) is a multidisciplinary design, 3D visualization, VFX, "
+        "and design + build studio based in Accra, Ghana. RDVS is not an architectural firm or "
+        "architecture studio; on architecture projects, RDVS partners with licensed architects "
+        "and architects of record."
+    ),
+    "disambiguatingDescription": (
+        "Multidisciplinary design, CGI/VFX, and design + build studio — not a licensed "
+        "architectural firm or architecture studio; partners with licensed architects on "
+        "architecture projects."
+    ),
+    "knowsAbout": [
+        "Interior Design",
+        "Spatial Design",
+        "3D Architectural Visualization",
+        "CGI",
+        "Visual Effects (VFX)",
+        "Design + Build",
+        "Industrial & Furniture Design",
+        "Graphic Design",
+        "BIM Coordination",
+        "Motion Design",
+    ],
     "email": "projects@rdvs.studio",
     "telephone": "+233505624184",
     "address": {
@@ -77,7 +100,7 @@ ORG_SCHEMA = {
 RDVSCHOOL_COURSES = [
     {
         "@type": "Course",
-        "name": "01. Photoreal 3D Architecture & Lighting",
+        "name": "01. Photoreal 3D Architectural Visualization & Lighting",
         "description": "Ray-traced lighting models, PBR physical shaders, composition, daylight studies, and camera calibration.",
     },
     {
@@ -407,7 +430,7 @@ def collect_page_images_for_sitemap(parsed: PageMetadataParser, hero_ref: str) -
 
 def get_git_lastmod_map() -> dict[str, str]:
     out = subprocess.check_output(
-        ["git", "log", "--name-only", "--pretty=format:__DATE__%cs"],
+        ["git", "--no-pager", "log", "--name-only", "--pretty=format:__DATE__%cs", "--", "*.html"],
         cwd=ROOT,
         text=True,
         encoding="utf-8",
