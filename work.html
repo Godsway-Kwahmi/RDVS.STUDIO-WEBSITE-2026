@@ -63,6 +63,20 @@
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css?v=20261124a">
+  <style>
+    .filter-link {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 0;
+      transition: color var(--transition-speed) var(--transition-ease);
+    }
+    .filter-link:hover {
+      color: var(--foreground);
+    }
+  </style>
 </head>
 <body>
 
@@ -125,7 +139,7 @@
       <h1 class="page-title">Work</h1>
       <p class="page-subtitle">A curated set of our works from over the years &mdash; across interior and spatial design, 3D visualization, VFX, brand, product, and build, including architecture collaborations with partner architects.</p>
       <p class="page-sublinks">
-        <a href="archive.html">Full Archive (2008&ndash;2025) &rarr;</a>
+        <a href="archive.html">Full Archive (2008&ndash;2026) &rarr;</a>
         <span class="meta-sep">&middot;</span>
         <a href="expertise.html">Services &amp; Expertise &rarr;</a>
       </p>
@@ -200,6 +214,8 @@
             <button type="button" class="filter-btn filter-subbtn" data-filter="tracking">Tracking</button>
           </div>
         </div>
+
+        <a href="archive.html" class="filter-link">Archive</a>
       </div>
 
       <!-- Sort Controls (Typology, Date, Discipline) -->

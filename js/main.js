@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const ABBREVIATIONS_SET = new Set([
     'AFG', 'DYV', 'ABL', 'MTN', 'PURC', 'HFC', 'WCIGL', 'HQ', 'VFX', 'TVC', 'VR',
     'AV', 'IGL', 'NPA', 'RLG', '2GS', '5AAP', 'BFA', 'SMSGH', 'C25', 'B1', 'DRW',
-    'EHR', 'RDVS', 'CGI', '3D', 'AI', 'LED', 'FDR', 'US', 'UK', 'CEO', 'UCC', 'GT', 'MIG'
+    'EHR', 'RDVS', 'CGI', '3D', 'AI', 'LED', 'FDR', 'US', 'UK', 'CEO', 'UCC', 'GT', 'MIG', 'GDS'
   ]);
 
   function formatServiceOrTitle(text) {

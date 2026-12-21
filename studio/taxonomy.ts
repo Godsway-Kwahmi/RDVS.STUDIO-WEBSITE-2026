@@ -123,6 +123,7 @@ export const TYPOLOGIES: string[] = [
   'Commercial / TVC',
   'Corporate Profile',
   'Corporate Reception',
+  'Design System',
   'Desk',
   'Educational',
   'Event Design',

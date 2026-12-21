@@ -2008,6 +2008,15 @@
       "onWorkPage": false,
       "onArchivePage": true,
       "plates": 1
+    },
+    "ghana-design-system.html": {
+      "slug": "ghana-design-system",
+      "title": "Ghana Design System",
+      "year": "2026",
+      "visibility": "archived",
+      "onWorkPage": false,
+      "onArchivePage": true,
+      "plates": 9
     }
   }
 }

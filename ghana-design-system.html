@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('rdvs-theme');
+        var theme = savedTheme || 'light';   // light is the default (owner, 2026-11-06); the toggle still offers dark and a saved choice still wins
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <title>Ghana Design System — RDVS Studios</title>
+  <meta name="description" content="Ghana Design System (GDS) — RDVS Studios RND concept note (GDS-CN-001 · V.2.3): a 24-page open-source, fractal-rooted national digital design system proposal for Government of Ghana websites.">
+  <!-- RDVS-SEO:BEGIN -->
+  <link rel="canonical" href="https://rdvs.studio/ghana-design-system.html">
+  <meta property="og:site_name" content="RDVS Studios">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ghana Design System — RDVS Studios">
+  <meta property="og:description" content="Ghana Design System (GDS) — RDVS Studios RND concept note (GDS-CN-001 · V.2.3): a 24-page open-source, fractal-rooted national digital design system proposal for Government of Ghana websites.">
+  <meta property="og:url" content="https://rdvs.studio/ghana-design-system.html">
+  <meta property="og:image" content="https://rdvs.studio/assets/images/ghana-design-system/gds-hero.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:image:alt" content="Ghana Design System">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ghana Design System — RDVS Studios">
+  <meta name="twitter:description" content="Ghana Design System (GDS) — RDVS Studios RND concept note (GDS-CN-001 · V.2.3): a 24-page open-source, fractal-rooted national digital design system proposal for Government of Ghana websites.">
+  <meta name="twitter:image" content="https://rdvs.studio/assets/images/ghana-design-system/gds-hero.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "@id": "https://rdvs.studio/ghana-design-system.html#work",
+    "url": "https://rdvs.studio/ghana-design-system.html",
+    "name": "Ghana Design System",
+    "headline": "Ghana Design System — RDVS Studios",
+    "description": "Ghana Design System (GDS) — RDVS Studios RND concept note (GDS-CN-001 · V.2.3): a 24-page open-source, fractal-rooted national digital design system proposal for Government of Ghana websites.",
+    "image": [
+      "https://rdvs.studio/assets/images/ghana-design-system/gds-hero.jpg",
+      "https://rdvs.studio/assets/images/ghana-design-system/gds-p01.jpg",
+      "https://rdvs.studio/assets/images/ghana-design-system/gds-p05.jpg",
+      "https://rdvs.studio/assets/images/ghana-design-system/gds-p06.jpg",
+      "https://rdvs.studio/assets/images/ghana-design-system/gds-p15.jpg",
+      "https://rdvs.studio/assets/images/ghana-design-system/gds-p16.jpg",
+      "https://rdvs.studio/assets/images/ghana-design-system/gds-p17.jpg",
+      "https://rdvs.studio/assets/images/ghana-design-system/gds-p19.jpg"
+    ],
+    "creator": {
+      "@type": "Organization",
+      "@id": "https://rdvs.studio/#organization",
+      "name": "RDVS Studios",
+      "url": "https://rdvs.studio/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://rdvs.studio/#organization",
+      "name": "RDVS Studios",
+      "url": "https://rdvs.studio/"
+    },
+    "isPartOf": {
+      "@id": "https://rdvs.studio/#website"
+    },
+    "dateCreated": "2026",
+    "locationCreated": {
+      "@type": "Place",
+      "name": "Accra, Ghana"
+    },
+    "genre": "Design System",
+    "keywords": "RND·",
+    "accountablePerson": {
+      "@type": "Organization",
+      "name": "RDVS Studios"
+    }
+  }
+  </script>
+  <!-- RDVS-SEO:END -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css?v=20261124a">
+  <style>
+    .gds-pdf-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .gds-pdf-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      font-size: 0.875rem;
+      line-height: 1.2;
+      color: var(--foreground);
+      background-color: transparent;
+      border: 1px solid var(--border-hairline);
+      text-decoration: none;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+    .gds-pdf-btn:hover {
+      border-color: var(--foreground);
+      background-color: var(--surface-subtle);
+    }
+    .gds-pdf-btn--primary {
+      background-color: var(--foreground);
+      color: var(--background);
+      border-color: var(--foreground);
+    }
+    .gds-pdf-btn--primary:hover {
+      opacity: 0.88;
+      background-color: var(--foreground);
+      color: var(--background);
+    }
+    .gds-pdf-section {
+      margin: 56px 0;
+      padding-top: 32px;
+      border-top: 1px solid var(--border-hairline);
+    }
+    .gds-pdf-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px 24px;
+      margin-bottom: 16px;
+    }
+    .gds-pdf-bar h2 {
+      font-size: 1.125rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: var(--foreground);
+      margin: 0;
+    }
+    .gds-pdf-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+    .gds-pdf-meta a {
+      color: var(--foreground);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border-hairline);
+      padding-bottom: 1px;
+    }
+    .gds-pdf-meta a:hover {
+      border-bottom-color: var(--foreground);
+    }
+    .gds-pdf-frame {
+      display: block;
+      width: 100%;
+      height: min(85vh, 960px);
+      min-height: 520px;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--surface-subtle);
+    }
+    .gds-pdf-note {
+      margin: 12px 0 0 0;
+      font-size: 0.8125rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+    .gds-pdf-note a {
+      color: var(--foreground);
+    }
+    .gds-gallery-heading {
+      font-size: 1.125rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: var(--foreground);
+      margin: 0 0 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="header-container">
+      <a href="index.html" class="brand-link" aria-label="RDVS Studios">RDVS</a>
+
+      <div class="header-right">
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="our-process.html" class="nav-link">Our Process</a>
+          <a href="work.html" class="nav-link">Work</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="expertise.html" class="nav-link">Expertise</a>
+          <a href="rdvschool.html" class="nav-link nav-school">RDVSchool</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <form class="search-form" action="work.html" method="GET" role="search">
+          <input type="search" name="q" placeholder="Search..." aria-label="Search site" class="search-input" autocomplete="off">
+          <button type="submit" class="search-submit-btn" aria-label="Submit search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16" y2="16"></line>
+            </svg>
+          </button>
+        </form>
+
+        <!-- Dark / Light Mode Toggle Button -->
+        <button class="theme-toggle-btn" id="themeToggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+          <svg class="theme-icon-dark" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon-light" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="mobile-toggle" aria-label="Menu" id="mobileMenuBtn">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="project-detail-container" tabindex="-1">
+    <a href="archive.html" class="project-back-link">&larr; Back to archive</a>
+
+    <header class="project-hero-header">
+      <span class="project-meta-line">Design System / RND, Graphic Design &amp; Digital &amp; Web Design &mdash; 2026 &middot; RDVS Studios</span>
+      <h1 class="project-page-title">Ghana Design System</h1>
+    </header>
+
+    <div class="project-hero-media">
+      <picture>
+<source srcset="assets/images/ghana-design-system/gds-hero.jpg.640w.avif 640w, assets/images/ghana-design-system/gds-hero.jpg.1280w.avif 1280w, assets/images/ghana-design-system/gds-hero.jpg.1920w.avif 1920w" sizes="100vw" type="image/avif">
+<source srcset="assets/images/ghana-design-system/gds-hero.jpg.640w.webp 640w, assets/images/ghana-design-system/gds-hero.jpg.1280w.webp 1280w, assets/images/ghana-design-system/gds-hero.jpg.1920w.webp 1920w" sizes="100vw" type="image/webp">
+<img src="assets/images/ghana-design-system/gds-hero.jpg" alt="Ghana Design System Concept Note V.2.3 — monochrome cover and recursive web grid comparison spread by RDVS Studios" class="project-hero-img" fetchpriority="high" width="1920" height="1200" srcset="assets/images/ghana-design-system/gds-hero.jpg.640w.jpg 640w, assets/images/ghana-design-system/gds-hero.jpg.1280w.jpg 1280w, assets/images/ghana-design-system/gds-hero.jpg.1920w.jpg 1920w" sizes="100vw">
+      </picture>
+    </div>
+
+    <div class="project-content-grid">
+      <div class="project-story">
+        <p class="project-lead-text">A concept note proposing the adoption of fractal-rooted idea for the national digital design system for the Government of Ghana (gov.gh, MDAs, and MMDAs) &mdash; moving from surface textile metaphor to generative spatial, grid, and typographic origin.</p>
+
+        <div class="project-body-text">
+          <p>Issued as Document GDS-CN-001 &middot; V.2.3 (Iteration _007, 21 December 2026, Open Source), this 24-page A4 publication is authored by Jude Nyoagbe under Revival Design + VFX Studios (RDVS). Rather than decorating an imported 12-column web template with national motifs, it anchors Ghana&rsquo;s digital identity in the self-similar fractal geometry shared across Ghanaian settlements, textiles, games, storytelling, and community organization &mdash; expanded across an inclusive Pan-Ghanaian and Continental African Fractal Atlas honoring Akan and Asante traditions alongside every region of Ghana (pages 04&ndash;06).</p>
+          <p>The tightened master edition pairs four comparative recursive web grids (DIN &radic;2 Recursive Canon, Vignelli 3&times;6 Octave, Kente 1:2:4 Binary Strip-Weave, and 1:3:1 Courtyard Compound) with live Government of Ghana civic specimens &mdash; a Ministry of Health Policy Brief, Republic of Ghana DPI Monograph, Statutory Fee &amp; SLA Registry, and gov.gh Standard Passport Renewal interface &mdash; alongside epigraphic research on Latin alphabet and numeral origins, prototype GDS master glyph geometry (A, &#400;, &#390;, 0, 1, GH&#8373;), and six multi-sensory design elements with true-color swatches on page 20.</p>
+          <p>Closing chapters define six auditable core principles, institutional rollout across Ministries, Departments &amp; Agencies (MDAs) and MMDAs, a four-phase implementation roadmap, leadership alignment questions, documentary provenance, and the complete revision ledger (_001 &rarr; _007). The full 24-page open-source PDF is hosted below for inline reading and direct download.</p>
+        </div>
+
+        <div class="gds-pdf-actions">
+          <a href="assets/docs/ghana-design-system/GDS_CONCEPT_NOTE_007.pdf" download="GDS_CONCEPT_NOTE_007.pdf" class="gds-pdf-btn gds-pdf-btn--primary">Download PDF (23.6 MB) &darr;</a>
+          <a href="assets/docs/ghana-design-system/GDS_CONCEPT_NOTE_007.pdf" target="_blank" rel="noopener noreferrer" class="gds-pdf-btn">Open PDF in New Tab &rarr;</a>
+        </div>
+      </div>
+
+      <aside class="project-specs-panel">
+        <div class="project-specs-grid">
+          <div class="project-spec-item">
+            <span class="project-spec-label">Client</span>
+            <span class="project-spec-val">RDVS Studios</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-label">Location</span>
+            <span class="project-spec-val">Accra, Ghana</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-label">Completion</span>
+            <span class="project-spec-val">2026</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-label">Typology</span>
+            <span class="project-spec-val">Design System</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-label">Services</span>
+            <span class="project-spec-val project-services"><a class="project-service" href="work.html?service=studio-projects">RND</a><span class="project-service-sep">&middot;</span><a class="project-service" href="work.html?service=graphic-design">Graphic Design</a><span class="project-service-sep">&middot;</span><a class="project-service" href="work.html?service=web-design">Digital &amp; Web Design</a></span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-label">Document</span>
+            <span class="project-spec-val">GDS-CN-001 &middot; V.2.3 (_007)</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-label">Author</span>
+            <span class="project-spec-val">Jude Nyoagbe</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-label">Status</span>
+            <span class="project-spec-val">Open Source &middot; For Public &amp; Team Review</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-label">Format</span>
+            <span class="project-spec-val">24-page A4 monochrome PDF (P20 color swatches) &middot; 23.6 MB &middot; 8 preview plates</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="gds-pdf-section" id="concept-note-pdf" aria-labelledby="gds-pdf-heading">
+      <div class="gds-pdf-bar">
+        <h2 id="gds-pdf-heading">Concept Note PDF &mdash; V.2.3 (24 Pages)</h2>
+        <div class="gds-pdf-meta">
+          <a href="assets/docs/ghana-design-system/GDS_CONCEPT_NOTE_007.pdf" target="_blank" rel="noopener noreferrer">Open in new tab &rarr;</a>
+          <a href="assets/docs/ghana-design-system/GDS_CONCEPT_NOTE_007.pdf" download="GDS_CONCEPT_NOTE_007.pdf">Download (23.6 MB) &darr;</a>
+        </div>
+      </div>
+      <iframe class="gds-pdf-frame" src="assets/docs/ghana-design-system/GDS_CONCEPT_NOTE_007.pdf#view=FitH" title="Ghana Design System Concept Note V.2.3 PDF" loading="lazy"></iframe>
+      <p class="gds-pdf-note">Viewing on mobile or prefer a standalone reader? <a href="assets/docs/ghana-design-system/GDS_CONCEPT_NOTE_007.pdf" target="_blank" rel="noopener noreferrer">Open GDS_CONCEPT_NOTE_007.pdf directly</a> or inspect the selected pages below.</p>
+    </section>
+
+    <h2 class="gds-gallery-heading">Selected Pages</h2>
+    <section class="project-gallery-grid" aria-label="Selected pages from the Ghana Design System Concept Note">
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/ghana-design-system/gds-p01.jpg.640w.avif 640w, assets/images/ghana-design-system/gds-p01.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/ghana-design-system/gds-p01.jpg.640w.webp 640w, assets/images/ghana-design-system/gds-p01.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1400" height="1981" src="assets/images/ghana-design-system/gds-p01.jpg" alt="Ghana Design System Concept Note V.2.3 page 01 — monochrome cover sheet displaying document ID GDS-CN-001, core thesis, author Jude Nyoagbe, and issue date 21 December 2026" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/ghana-design-system/gds-p01.jpg.640w.jpg 640w, assets/images/ghana-design-system/gds-p01.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
+      </div>
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/ghana-design-system/gds-p05.jpg.640w.avif 640w, assets/images/ghana-design-system/gds-p05.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/ghana-design-system/gds-p05.jpg.640w.webp 640w, assets/images/ghana-design-system/gds-p05.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1400" height="1981" src="assets/images/ghana-design-system/gds-p05.jpg" alt="Ghana Design System Concept Note V.2.3 page 05 — Section 02.1 Pan-Ghanaian fractal traditions honoring Akan and Asante heritage alongside every region of Ghana with documentary photography" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/ghana-design-system/gds-p05.jpg.640w.jpg 640w, assets/images/ghana-design-system/gds-p05.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
+      </div>
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/ghana-design-system/gds-p06.jpg.640w.avif 640w, assets/images/ghana-design-system/gds-p06.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/ghana-design-system/gds-p06.jpg.640w.webp 640w, assets/images/ghana-design-system/gds-p06.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1400" height="1981" src="assets/images/ghana-design-system/gds-p06.jpg" alt="Ghana Design System Concept Note V.2.3 page 06 — Section 02.2 Continental African Fractal Atlas illustrating pan-African computational heritage" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/ghana-design-system/gds-p06.jpg.640w.jpg 640w, assets/images/ghana-design-system/gds-p06.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
+      </div>
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/ghana-design-system/gds-p15.jpg.640w.avif 640w, assets/images/ghana-design-system/gds-p15.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/ghana-design-system/gds-p15.jpg.640w.webp 640w, assets/images/ghana-design-system/gds-p15.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1400" height="1981" src="assets/images/ghana-design-system/gds-p15.jpg" alt="Ghana Design System Concept Note V.2.3 page 15 — live gov.gh Standard Passport Renewal UI specimen set on the 1:3:1 Courtyard Compound grid" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/ghana-design-system/gds-p15.jpg.640w.jpg 640w, assets/images/ghana-design-system/gds-p15.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
+      </div>
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/ghana-design-system/gds-p16.jpg.640w.avif 640w, assets/images/ghana-design-system/gds-p16.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/ghana-design-system/gds-p16.jpg.640w.webp 640w, assets/images/ghana-design-system/gds-p16.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1400" height="1981" src="assets/images/ghana-design-system/gds-p16.jpg" alt="Ghana Design System Concept Note V.2.3 page 16 — Four Recursive Iterations Compared decision matrix with thumbnails and recommended three-register hybrid architecture" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/ghana-design-system/gds-p16.jpg.640w.jpg 640w, assets/images/ghana-design-system/gds-p16.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
+      </div>
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/ghana-design-system/gds-p17.jpg.640w.avif 640w, assets/images/ghana-design-system/gds-p17.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/ghana-design-system/gds-p17.jpg.640w.webp 640w, assets/images/ghana-design-system/gds-p17.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1400" height="1981" src="assets/images/ghana-design-system/gds-p17.jpg" alt="Ghana Design System Concept Note V.2.3 page 17 — Section 04.1 epigraphic origins of the Latin alphabet from African mimesis to Ghanaian typography" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/ghana-design-system/gds-p17.jpg.640w.jpg 640w, assets/images/ghana-design-system/gds-p17.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
+      </div>
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/ghana-design-system/gds-p19.jpg.640w.avif 640w, assets/images/ghana-design-system/gds-p19.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/ghana-design-system/gds-p19.jpg.640w.webp 640w, assets/images/ghana-design-system/gds-p19.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1400" height="1981" src="assets/images/ghana-design-system/gds-p19.jpg" alt="Ghana Design System Concept Note V.2.3 page 19 — Section 04.3 original GDS typeface construction geometry for A, Ɛ, Ɔ, 0, 1, and GH₵" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/ghana-design-system/gds-p19.jpg.640w.jpg 640w, assets/images/ghana-design-system/gds-p19.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
+      </div>
+      <div class="gallery-item">
+        <picture>
+<source srcset="assets/images/ghana-design-system/gds-p20.jpg.640w.avif 640w, assets/images/ghana-design-system/gds-p20.jpg.1280w.avif 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/avif">
+<source srcset="assets/images/ghana-design-system/gds-p20.jpg.640w.webp 640w, assets/images/ghana-design-system/gds-p20.jpg.1280w.webp 1280w" sizes="(max-width: 768px) 100vw, 90vw" type="image/webp">
+<img width="1400" height="1981" src="assets/images/ghana-design-system/gds-p20.jpg" alt="Ghana Design System Concept Note V.2.3 page 20 — Section 04.4 Gestalt science, shapes, imagery, motion, and true-color WCAG palette swatches" class="gallery-img" loading="lazy" decoding="async" srcset="assets/images/ghana-design-system/gds-p20.jpg.640w.jpg 640w, assets/images/ghana-design-system/gds-p20.jpg.1280w.jpg 1280w" sizes="(max-width: 768px) 100vw, 90vw">
+        </picture>
+      </div>
+    </section>
+
+    <nav class="project-nav-footer" aria-label="Project pagination">
+      <a href="dyv.html" class="project-nav-link">&larr; Previous: DYV</a>
+    </nav>
+    <section class="project-cta" aria-labelledby="project-cta-heading">
+      <h2 class="project-cta-heading" id="project-cta-heading">Start a conversation about your next project</h2>
+      <form class="contact-form project-cta-form" action="https://formsubmit.co/48e0aa4a66eb4ff68c80d949f8cda072" method="POST">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <div class="form-group">
+          <label for="pi-name" class="form-label">Full Name</label>
+          <input type="text" id="pi-name" name="name" required class="form-input" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="pi-email" class="form-label">Email Address</label>
+          <input type="email" id="pi-email" name="email" required class="form-input" placeholder="name@domain.com">
+        </div>
+        <div class="form-group">
+          <label for="pi-discipline" class="form-label">Area of Interest</label>
+          <select id="pi-discipline" name="discipline" class="form-select">
+              <option value="" selected>Choose an area of interest</option>
+              <option value="art">Art</option>
+              <option value="bim">BIM</option>
+              <option value="competitions">Competitions</option>
+              <optgroup label="Design">
+                <option value="architecture-planning">Architectural Design</option>
+                <option value="art-direction">Art Direction</option>
+                <option value="web-design">Digital & Web Design</option>
+                <option value="graphic-design">Graphic Design</option>
+                <option value="illustration">Illustration</option>
+                <option value="industrial-design">Industrial & Furniture Design</option>
+                <option value="interior-design">Interior Design</option>
+                <option value="motion-design">Motion Design</option>
+              </optgroup>
+              <optgroup label="Design + Build">
+                <option value="cost-engineering">Cost Engineering</option>
+                <option value="product-material-sourcing">Product and Material Sourcing</option>
+              </optgroup>
+              <option value="studio-projects">RND</option>
+              <optgroup label="Photography">
+                <option value="architectural-photography">Architectural Photography</option>
+                <option value="drone-photography">Drone Photography</option>
+                <option value="principal-photography">Principal Photography</option>
+              </optgroup>
+              <optgroup label="CGI">
+                <option value="3d-animation">3D Animation</option>
+                <option value="architectural-visualization">Architectural Visualization</option>
+                <option value="augmented-reality">Augmented Reality (AR)</option>
+                <option value="modeling">Modeling</option>
+                <option value="product-visualization">Product Visualization</option>
+                <option value="rendering">Rendering</option>
+                <option value="virtual-reality">Virtual Reality (VR)</option>
+              </optgroup>
+              <optgroup label="VFX">
+                <option value="match-moving">Match-moving</option>
+                <option value="tracking">Tracking</option>
+                <option value="vfx">Visual Effects (VFX)</option>
+              </optgroup>
+              <option value="rdvschool">RDVSchool Masterclasses</option>
+            </select>
+        </div>
+        <div class="form-group">
+          <label for="pi-message" class="form-label">Project Brief or Message</label>
+          <textarea id="pi-message" name="message" required class="form-textarea" placeholder="Describe project scale, location, scope, or desired timeline..."></textarea>
+        </div>
+        <button type="submit" class="form-submit-btn">Send inquiry</button>
+        <div class="project-cta-success" role="status" style="display:none; color: var(--foreground); font-size: 0.9375rem; margin-top: 12px; padding: 12px; border: 1px solid var(--border-color);">
+          Thank you! Your enquiry has been sent directly to <a href="mailto:projects@rdvs.studio" style="color: var(--foreground);">projects@rdvs.studio</a>. We will get back to you shortly.
+        </div>
+      </form>
+      <p class="project-cta-intro">Prefer to talk it through? Call <a href="tel:+233505624184">050 562 4184</a> or message the same number on <a href="https://wa.me/233505624184" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p>
+    </section>
+
+  </main>
+
+  <svg class="site-tagline" viewBox="0 0 1872 150" preserveAspectRatio="xMidYMid meet" role="img" aria-label="design . visualize . make" focusable="false"><text x="936" y="106" text-anchor="middle" textLength="1872" lengthAdjust="spacingAndGlyphs"><tspan class="st-w st-w1">design</tspan><tspan>&#160;.&#160;</tspan><tspan class="st-w st-w2">visualize</tspan><tspan>&#160;.&#160;</tspan><tspan class="st-w st-w3">make</tspan></text></svg>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <span>RDVS &copy; 2026. All rights reserved.</span>
+      <div class="footer-right">
+        <div class="footer-social-links" aria-label="Social media channels">
+          <a href="https://www.instagram.com/rdvs.studio/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://x.com/RDVS_DESIGN" target="_blank" rel="noopener noreferrer">Twitter</a>
+          <a href="https://www.facebook.com/RDVS.DESIGN/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.youtube.com/@rdvs.studio" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </div>
+        <div class="footer-links">
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="expertise.html">Expertise</a>
+          <a href="archive.html">Archive</a>
+          <a href="news.html">News</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/lightbox.js?v=4fff69d"></script>
+  <script src="js/nav.js?v=1a3d4fe"></script>
+  <script src="js/sanity-taxonomy.js?v=f86cb24"></script>
+  <script src="js/sanity-client.js?v=e15560f"></script>
+  <script src="js/sanity-render.js?v=f7a16fd"></script>
+  <script src="js/inquiry-form.js?v=48e0aa4"></script>
+  <script src="js/analytics.js?v=20261122" defer></script>
+</body>
+</html>

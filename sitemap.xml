@@ -287,7 +287,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/about.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -691,7 +691,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/alexander-signage.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -841,7 +841,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/archive.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -963,7 +963,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/b1-hq-lagos-ave.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -1433,7 +1433,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/contact.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2035,7 +2035,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/empire-tower.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2129,7 +2129,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/enda-whm.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2181,7 +2181,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/expertise.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2291,7 +2291,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/funko-ridge.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -2385,6 +2385,44 @@
     <image:image>
       <image:loc>https://rdvs.studio/assets/images/ghana-bbq-beer-festival/ghana-bbq-beer-festival-3.jpg</image:loc>
       <image:title>Ghana BBQ &amp; Beer Festival</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://rdvs.studio/ghana-design-system.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://rdvs.studio/assets/images/ghana-design-system/gds-hero.jpg</image:loc>
+      <image:title>Ghana Design System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rdvs.studio/assets/images/ghana-design-system/gds-p01.jpg</image:loc>
+      <image:title>Ghana Design System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rdvs.studio/assets/images/ghana-design-system/gds-p05.jpg</image:loc>
+      <image:title>Ghana Design System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rdvs.studio/assets/images/ghana-design-system/gds-p06.jpg</image:loc>
+      <image:title>Ghana Design System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rdvs.studio/assets/images/ghana-design-system/gds-p15.jpg</image:loc>
+      <image:title>Ghana Design System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rdvs.studio/assets/images/ghana-design-system/gds-p16.jpg</image:loc>
+      <image:title>Ghana Design System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rdvs.studio/assets/images/ghana-design-system/gds-p17.jpg</image:loc>
+      <image:title>Ghana Design System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rdvs.studio/assets/images/ghana-design-system/gds-p19.jpg</image:loc>
+      <image:title>Ghana Design System</image:title>
     </image:image>
   </url>
   <url>
@@ -2661,7 +2699,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/his-grace-garden-presentation.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -2907,7 +2945,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -3607,7 +3645,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/news.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -3885,7 +3923,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/our-process.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -4037,7 +4075,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/poconos-bar-grill.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -4105,7 +4143,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/premier-lodge-2.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -4465,7 +4503,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/rdvschool.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -5413,7 +5451,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/we-have-updated-our-website.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -5625,7 +5663,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/work.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>

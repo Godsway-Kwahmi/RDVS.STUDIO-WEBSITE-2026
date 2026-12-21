@@ -29,6 +29,7 @@ Options -Indexes
   AddType video/webm .webm
   AddType video/mp4 .mp4
   AddType application/font-woff2 .woff2
+  AddType application/pdf .pdf
 </IfModule>
 
 # Security & sniffing protection (Header always set for LiteSpeed compatibility)
@@ -62,6 +63,7 @@ Options -Indexes
   ExpiresByType text/css "access plus 1 year"
   ExpiresByType application/javascript "access plus 1 year"
   ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/pdf "access plus 1 day"
 </IfModule>
 
 <IfModule mod_headers.c>
