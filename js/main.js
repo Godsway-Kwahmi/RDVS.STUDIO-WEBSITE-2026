@@ -8961,16 +8961,20 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Owner order, 2026-11-02: "let's not force slideshow on the homepage to serve exact number of slides from
   // all different project categories in one cycle but rather random projects irrespective of the category."
-  // So the per-service quotas are gone. Every service pool is merged into ONE pool of works, and a deck is a
-  // uniform random draw of distinct works from it -- a cycle can lean on interiors one load and on films the
-  // next, exactly as chance falls. The freshness rules the owner asked for on 2026-10-29 still hold, now over
-  // the whole pool rather than per service:
-  //   1. no work repeats until every work in the pool has been shown (one global round);
-  //   2. the previous deck's works are held out even when the round resets, so consecutive decks share none;
-  //   3. the ENTRY of a work (its film, a GIF, one of its plates) is re-drawn every cycle.
+  // Owner order, 2026-12-22: show images more frequently than videos, with the frequency matching the actual
+  // ratio of images to videos in the pool (currently 450:25 = 18:1 -> 18 images + 1 project video per 19
+  // project slots, plus the fixed closing news slide).
+  // So the per-service quotas are gone. Every service pool is merged into ONE pool of works, partitioned into
+  // images vs videos by `entry.videoUrl` (matching the renderer). Stochastic rounding keeps the long-run ratio
+  // unbiased if the pool counts change later. Freshness rules still hold:
+  //   1. no video repeats until every video in the pool has been shown, and no image work repeats until every
+  //      image work has been shown;
+  //   2. the previous deck's works are held out even when a round resets, so consecutive decks share none;
+  //   3. a work appears at most once per deck, and the image entry of a multi-plate work is re-drawn each cycle.
   // A work pooled under two services is ONE work here, so it is no likelier to show than any other.
   const slideKey = (entry) => entry.projectUrl || entry.id || entry.title;
   const mediaKey = (entry) => entry.videoUrl || entry.imageUrl || entry.id || entry.title;
+  const isVideoEntry = (entry) => Boolean(entry && entry.videoUrl);
   const newsKeys = new Set(newsSlides.map(entry => slideKey(entry)));
 
   const works = new Map();
@@ -8985,52 +8989,121 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
   const workIds = [...works.keys()];
 
+  const videoEntries = [];
+  const imageWorks = new Map();
+  for (const [id, group] of works.entries()) {
+    const vids = group.filter(isVideoEntry);
+    const imgs = group.filter(entry => !isVideoEntry(entry));
+    for (const v of vids) videoEntries.push(v);
+    if (imgs.length) imageWorks.set(id, imgs);
+  }
+  const imageWorkIds = [...imageWorks.keys()];
+  const videoWorkIds = [...new Set(videoEntries.map(slideKey))];
+  const videoMediaKeys = new Set(videoEntries.map(mediaKey));
+
+  const poolVideoCount = videoEntries.length;
+  let poolImageCount = 0;
+  for (const imgs of imageWorks.values()) poolImageCount += imgs.length;
+  const poolTotalCount = poolImageCount + poolVideoCount;
+  const expectedVideoSlots = poolTotalCount > 0 ? (projectSlotBudget * poolVideoCount) / poolTotalCount : 0;
+  const baseVideoSlots = Math.floor(expectedVideoSlots);
+  const rawVideoSlots = baseVideoSlots + (Math.random() < (expectedVideoSlots - baseVideoSlots) ? 1 : 0);
+  const maxVideoSlots = Math.min(projectSlotBudget, videoWorkIds.length);
+  const minVideoSlots = Math.max(0, projectSlotBudget - imageWorkIds.length);
+  const targetVideoSlots = Math.max(minVideoSlots, Math.min(maxVideoSlots, rawVideoSlots));
+  const targetImageSlots = projectSlotBudget - targetVideoSlots;
+
   const DECK_ROTATION_KEY = 'rdvs-deck-rotation-v3';
   const rotation = (() => {
     try {
       const stored = JSON.parse(localStorage.getItem(DECK_ROTATION_KEY) || 'null');
       if (stored && Array.isArray(stored.seen)) {
-        return { seen: stored.seen, previous: Array.isArray(stored.previous) ? stored.previous : [] };
+        return {
+          seen: stored.seen,
+          seenVideos: Array.isArray(stored.seenVideos) ? stored.seenVideos : [],
+          previous: Array.isArray(stored.previous) ? stored.previous : []
+        };
       }
     } catch (e) {
       // storage blocked: a plain draw, never a blank deck
     }
-    return { seen: [], previous: [] };
+    return { seen: [], seenVideos: [], previous: [] };
   })();
   function saveRotation() {
     try { localStorage.setItem(DECK_ROTATION_KEY, JSON.stringify(rotation)); } catch (e) {}
   }
 
   // Stale names -- works archived or renamed since they were shown -- are pruned against the pool that exists now.
-  const known = list => list.filter(id => works.has(id));
-  let round = known(rotation.seen);
-  const previousDeck = known(rotation.previous);
-  const picks = [];
-  const take = (from) => {
-    for (const id of shuffled(from)) {
-      if (picks.length >= projectSlotBudget) break;
-      picks.push(id);
+  const previousDeck = rotation.previous.filter(id => works.has(id));
+  const previousSet = new Set(previousDeck);
+  const pickedWorkSet = new Set();
+  const drawnProjects = [];
+
+  // 1. Draw ratio-proportional video slides.
+  let videoRound = rotation.seenVideos.filter(k => videoMediaKeys.has(k));
+  const takeVideos = (candidates) => {
+    for (const entry of shuffled(candidates)) {
+      if (drawnProjects.length >= targetVideoSlots) break;
+      const wId = slideKey(entry);
+      if (pickedWorkSet.has(wId)) continue;
+      pickedWorkSet.add(wId);
+      drawnProjects.push(entry);
+      videoRound.push(mediaKey(entry));
+    }
+  };
+  takeVideos(videoEntries.filter(entry => !videoRound.includes(mediaKey(entry)) && !previousSet.has(slideKey(entry))));
+  if (drawnProjects.length < targetVideoSlots) {
+    // The video round is complete: open a new one while still keeping the previous deck's works out.
+    videoRound = drawnProjects.map(mediaKey);
+    takeVideos(videoEntries.filter(entry => !videoRound.includes(mediaKey(entry)) && !previousSet.has(slideKey(entry))));
+  }
+  if (drawnProjects.length < targetVideoSlots) {
+    // Backstop only (a pool smaller than two decks): never leave a video slot empty.
+    takeVideos(videoEntries.filter(entry => !pickedWorkSet.has(slideKey(entry))));
+  }
+
+  // 2. Draw remaining slots from image works.
+  let round = rotation.seen.filter(id => imageWorks.has(id));
+  const imagePicks = [];
+  const takeImages = (fromIds) => {
+    for (const id of shuffled(fromIds)) {
+      if (imagePicks.length >= targetImageSlots) break;
+      if (pickedWorkSet.has(id)) continue;
+      pickedWorkSet.add(id);
+      imagePicks.push(id);
       round.push(id);
     }
   };
-  take(workIds.filter(id => !round.includes(id) && !previousDeck.includes(id)));
-  if (picks.length < projectSlotBudget) {
-    // The round is complete: open a new one with the deck the visitor just watched held at its back.
-    round = [...previousDeck, ...picks];
-    take(workIds.filter(id => !round.includes(id)));
+  takeImages(imageWorkIds.filter(id => !round.includes(id) && !previousSet.has(id) && !pickedWorkSet.has(id)));
+  if (imagePicks.length < targetImageSlots) {
+    // The image round is complete: open a new one with the deck the visitor just watched held at its back.
+    round = [...previousDeck.filter(id => imageWorks.has(id)), ...imagePicks];
+    takeImages(imageWorkIds.filter(id => !round.includes(id) && !pickedWorkSet.has(id)));
   }
-  if (picks.length < projectSlotBudget) {
+  if (imagePicks.length < targetImageSlots) {
     // Backstop only (a pool smaller than two decks): never leave a slot empty.
-    take(workIds.filter(id => !picks.includes(id)));
+    takeImages(imageWorkIds.filter(id => !pickedWorkSet.has(id)));
+  }
+  for (const id of imagePicks) {
+    const imgs = imageWorks.get(id);
+    drawnProjects.push(imgs[Math.floor(Math.random() * imgs.length)]);
   }
 
-  const drawnProjects = picks.map(id => {
-    const group = works.get(id);
-    return group[Math.floor(Math.random() * group.length)];
-  });
+  // Final safety backstop (only reachable on an extreme tiny pool).
+  if (drawnProjects.length < projectSlotBudget) {
+    for (const id of shuffled(workIds)) {
+      if (drawnProjects.length >= projectSlotBudget) break;
+      if (pickedWorkSet.has(id)) continue;
+      const group = works.get(id);
+      if (!group || !group.length) continue;
+      pickedWorkSet.add(id);
+      drawnProjects.push(group[Math.floor(Math.random() * group.length)]);
+    }
+  }
 
   rotation.seen = round;
-  rotation.previous = picks;
+  rotation.seenVideos = videoRound;
+  rotation.previous = drawnProjects.map(slideKey);
   // The draw time is part of the record: a probe (and the visitor's own history) can see that
   // the deck was drawn on this load rather than restored from the last one.
   rotation.at = Date.now();
@@ -9064,10 +9137,36 @@ document.addEventListener('DOMContentLoaded', async () => {
     return list;
   }
 
+  // Keep the closing news tail anchored while separating any adjacent video slides
+  // (including a project video landing immediately before a trailing video news slide).
+  function spreadVideos(list, lockedTailCount = 0) {
+    const projectLen = Math.max(0, list.length - lockedTailCount);
+    const isVidAt = (idx) => idx >= 0 && idx < list.length && isVideoEntry(list[idx]);
+    for (let i = 1; i < Math.min(list.length, projectLen + 1); i++) {
+      if (!isVidAt(i) || !isVidAt(i - 1)) continue;
+      const moveIdx = i < projectLen ? i : i - 1;
+      const candidates = [];
+      for (let j = 0; j < projectLen; j++) {
+        if (j === moveIdx || isVidAt(j)) continue;
+        const leftIdx = j - 1;
+        const rightIdx = j + 1;
+        const leftOk = leftIdx === moveIdx ? !isVidAt(j) : !isVidAt(leftIdx);
+        const rightOk = rightIdx === moveIdx ? !isVidAt(j) : !isVidAt(rightIdx);
+        if (leftOk && rightOk) candidates.push(j);
+      }
+      if (!candidates.length) continue;
+      const target = candidates[Math.floor(Math.random() * candidates.length)];
+      const tmp = list[moveIdx];
+      list[moveIdx] = list[target];
+      list[target] = tmp;
+    }
+    return list;
+  }
+
   const urlParams = new URLSearchParams(window.location.search);
   const isWalkthrough = urlParams.has('walkthrough');
 
-  const projects = spreadRepeats([...shuffled(drawnProjects), ...newsSlides]);
+  const projects = spreadVideos(spreadRepeats([...shuffled(drawnProjects), ...newsSlides]), newsSlides.length);
 
   if (isWalkthrough) {
     projects.splice(0, projects.length);
