@@ -841,7 +841,7 @@
   </url>
   <url>
     <loc>https://rdvs.studio/archive.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -2368,8 +2368,8 @@
   <url>
     <loc>https://rdvs.studio/ghana-bbq-beer-festival.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     <image:image>
       <image:loc>https://rdvs.studio/assets/images/ghana-bbq-beer-festival/ghana-bbq-beer-festival-desktop.jpg</image:loc>
       <image:title>Ghana BBQ &amp; Beer Festival</image:title>

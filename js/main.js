@@ -87,6 +87,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     'frontier-filling-station.html': ['design', 'cgi'],
     'funko-ridge.html': ['design'],
     'gh-phot-awards.html': ['design', 'cgi'],
+    'ghana-bbq-beer-festival.html': ['design'],
     'giffard-park.html': ['design', 'cgi'],
     'glow-in-the-dark.html': ['design', 'cgi'],
     'haustalks.html': ['design'],
@@ -6190,6 +6191,69 @@ document.addEventListener('DOMContentLoaded', async () => {
           team: 'RDVS Team',
           location: 'Accra, Ghana',
           year: '2019',
+          disciplines: ['Graphic Design']
+        }
+      },
+      {
+        id: 'ghana-bbq-beer-festival',
+        title: 'Ghana BBQ & Beer Festival',
+        category: 'Event Poster / Graphic Design — 2017',
+        service: 'Graphic Design',
+        discipline: 'graphic',
+        imageUrl: 'assets/images/ghana-bbq-beer-festival/ghana-bbq-beer-festival-2.jpg',
+        fit: 'contain',
+        mobilePosition: 'center',
+        mobileFit: 'contain',
+        projectUrl: 'ghana-bbq-beer-festival.html',
+        desc: 'Poster for a barbecue and beer festival held at Bermuda Gardens in Accra on 30 September 2017, built as a street plan torn open under the title.',
+        specs: {
+          client: 'Private Client',
+          scope: 'Event Poster & Graphic Design',
+          team: 'RDVS Team',
+          location: 'Accra, Ghana',
+          year: '2017',
+          disciplines: ['Graphic Design']
+        }
+      },
+      {
+        id: 'ghana-bbq-beer-festival-plate1',
+        title: 'Ghana BBQ & Beer Festival',
+        category: 'Event Poster / Graphic Design — 2017',
+        service: 'Graphic Design',
+        discipline: 'graphic',
+        imageUrl: 'assets/images/ghana-bbq-beer-festival/ghana-bbq-beer-festival-1.jpg',
+        fit: 'contain',
+        mobilePosition: 'center',
+        mobileFit: 'contain',
+        projectUrl: 'ghana-bbq-beer-festival.html',
+        desc: 'Poster for a barbecue and beer festival held at Bermuda Gardens in Accra on 30 September 2017, built as a street plan torn open under the title.',
+        specs: {
+          client: 'Private Client',
+          scope: 'Event Poster & Graphic Design',
+          team: 'RDVS Team',
+          location: 'Accra, Ghana',
+          year: '2017',
+          disciplines: ['Graphic Design']
+        }
+      },
+      {
+        id: 'ghana-bbq-beer-festival-plate3',
+        title: 'Ghana BBQ & Beer Festival',
+        category: 'Event Poster / Graphic Design — 2017',
+        service: 'Graphic Design',
+        discipline: 'graphic',
+        imageUrl: 'assets/images/ghana-bbq-beer-festival/ghana-bbq-beer-festival-3.jpg',
+        fit: 'contain',
+        mobilePosition: 'center',
+        mobileFit: 'contain',
+        projectUrl: 'ghana-bbq-beer-festival.html',
+        desc: 'Poster for a barbecue and beer festival held at Bermuda Gardens in Accra on 30 September 2017, built as a street plan torn open under the title.',
+        specs: {
+          client: 'Private Client',
+          scope: 'Event Poster & Graphic Design',
+          team: 'RDVS Team',
+          location: 'Accra, Ghana',
+          year: '2017',
           disciplines: ['Graphic Design']
         }
       },
